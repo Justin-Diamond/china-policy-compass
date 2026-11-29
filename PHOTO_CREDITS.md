@@ -335,3 +335,9 @@ License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
 - Emmanuel Macron: [Source](https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg), Nebojša Tejić; Public domain.
 - Friedrich Merz: [Source](https://commons.wikimedia.org/wiki/File:2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_(3x4_cropped).jpg), Steffen Prößdorf; CC BY-SA 4.0.
 - Sanae Takaichi: [Source](https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg), Immediate source: MOFA/Japanese Embassy to South Africa, probable source: Cabinet Public Affairs Office; CC BY 4.0.
+
+## Added November 29, 2026
+
+- Bonnie Glaser: Makoto Lin / Office of the President, Taiwan. [Wikimedia source](https://commons.wikimedia.org/wiki/File:03.11_總統接見華府學者代表團_(cropped).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized; circular crop in the interface.
+- Bernie Sanders: Office of Senator Bernie Sanders, [official Senate press portrait](https://www.sanders.senate.gov/about-bernie/press-package/). Resized; circular crop in the interface.
+- I-Chung Lai: Voice of America, [Wikimedia source](https://commons.wikimedia.org/wiki/File:Voa_chinese_Lai_I-chung_29jan07.jpg), public domain. Historical photograph; circular crop in the interface.

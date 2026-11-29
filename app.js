@@ -1,10 +1,12 @@
 import {prominentFigureIds,selectMapFigures} from './figure-selection.js?v=12';
 import {axes,questions as allQuestions,questionsForMode,shortQuestionIds,sections,choices} from './questions.js?v=29';
-import {figures,excludedProfiles,archivedFigures} from './figures.js?v=36';
+import {figures,excludedProfiles,archivedFigures} from './figures.js?v=47';
 import {score,classify,families,subtypes,rankFigures,rankAxisProfiles,questionMatches,agreement,validAnswers} from './scoring.js?v=29';
 import {encodeResult,decodeResult,saveImage,shareResult,shareCard,prepareShareCard} from './result-sharing.js?v=46';
 import {icon} from './icons.js?v=12';
-import {portraits} from './portraits.js?v=12';
+import {portraits as basePortraits} from './portraits.js?v=12';
+import {additionalPortraits} from './additional-portraits.js?v=47';
+const portraits={...basePortraits,...additionalPortraits};
 let mode=50,questions=questionsForMode(50);
 const main=document.querySelector('#main'),dialog=document.querySelector('#profile');
 const storageKey='china-compass-v1';

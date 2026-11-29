@@ -168,6 +168,46 @@ export const estimateSources={
     "title": "Schneider: own remarks on deterrence as insurance",
     "url": "https://www.chinatalk.media/p/how-to-break-beijing",
     "date": "2025-04-15"
+  },
+  "glaserDiplomacy": {
+    "title": "Bonnie Glaser: The role of diplomacy in US management of cross-Strait relations",
+    "url": "https://www.brookings.edu/articles/the-role-of-diplomacy-in-us-management-of-cross-strait-relations/",
+    "date": "2026-03-20"
+  },
+  "glaserArms": {
+    "title": "Glaser and Munk: A Holdup of US Arms for Taiwan",
+    "url": "https://www.gmfus.org/download/article/26472",
+    "date": "2026-11-09"
+  },
+  "sandersChina": {
+    "title": "Bernie Sanders: Washington’s Dangerous New Consensus on China",
+    "url": "https://www.sanders.senate.gov/op-eds/washingtons-dangerous-new-consensus-on-china/",
+    "date": "2021-06-17"
+  },
+  "sandersTariffs": {
+    "title": "Sanders statement on Trump’s escalating trade war",
+    "url": "https://www.sanders.senate.gov/press-releases/news-sanders-statement-on-trumps-escalating-trade-war-with-the-world/",
+    "date": "2025-04-04"
+  },
+  "sandersAI": {
+    "title": "Sanders statement on upcoming US-China AI talks",
+    "url": "https://www.sanders.senate.gov/press-releases/news-sanders-statement-on-upcoming-u-s-china-ai-talks/",
+    "date": "2026-05-11"
+  },
+  "laiStrategy": {
+    "title": "I-Chung Lai: Taiwan’s strategic options, Part III",
+    "url": "https://ketagalanmedia.com/2024/11/27/trump-2-0s-strong-comeback-and-taiwans-strategic-options-part-iii/",
+    "date": "2024-11-27"
+  },
+  "laiEV": {
+    "title": "Interview: I-Chung Lai on Chinese connected-vehicle security risks",
+    "url": "https://thehub.ca/2026/09/22/canadas-chinese-ev-imports-pose-weaponized-security-and-industrial-threat-taiwanese-think-tank/",
+    "date": "2026-09-22"
+  },
+  "laiBio": {
+    "title": "ISDP: I-Chung Lai biography and publications",
+    "url": "https://www.isdp.eu/people/i-chung-lai/",
+    "date": "Accessed 2026-11-29"
   }
 };
 export const axisEstimates={
@@ -1525,6 +1565,136 @@ export const axisEstimates={
     "sourceIds": [
       "takaichiSummit",
       "takaichiTaiwan"
+    ]
+  },
+  "figure-50": {
+    "categories": [
+      "Academics",
+      "Commentators"
+    ],
+    "values": [
+      48,
+      -20,
+      52,
+      40,
+      28,
+      -72,
+      56,
+      -48,
+      -36
+    ],
+    "confidence": [
+      "H",
+      "L",
+      "M",
+      "M",
+      "L",
+      "H",
+      "H",
+      "L",
+      "L"
+    ],
+    "reasons": [
+      "Taiwan deterrence and arms sales paired with reassurance and opposition to unilateral status-quo changes. More security-forward than Rudd, less confrontational than containment advocates.",
+      "Working economic relations coexist with resistance to coercion. Modest integration lean; a low-confidence estimate, not a claim about a specific tariff schedule.",
+      "US credibility and coalitions of like-minded partners anchor regional stability; stronger US-led-order orientation than accommodationists.",
+      "Taiwan’s democratic consent and opposition to coercion matter. Moderate rights orientation, without inferring blanket human-rights sanctions.",
+      "Strategic resilience suggests selective safeguards, but these sources do not establish a detailed chip-export policy. Low-confidence, modest restriction estimate.",
+      "Sustained dialogue, reassurance and allied coordination are central to her approach, rather than trading Taiwan policy for concessions.",
+      "Chinese coercion is a serious security risk, but conflict is neither imminent nor inevitable. Below systemic-threat hardliners.",
+      "Criticism of coercion and interference supports a critical lean. A broad inference, not a documented position on every domestic institution.",
+      "Diplomatic reassurance and workable coexistence weigh against cultural fatalism. Low-confidence estimate; security competition is not cultural incompatibility."
+    ],
+    "sourceIds": [
+      "glaserDiplomacy",
+      "glaserArms"
+    ]
+  },
+  "figure-51": {
+    "categories": [
+      "Politicians"
+    ],
+    "values": [
+      -58,
+      52,
+      -42,
+      48,
+      -18,
+      -82,
+      -28,
+      -72,
+      -60
+    ],
+    "confidence": [
+      "H",
+      "H",
+      "M",
+      "H",
+      "M",
+      "H",
+      "H",
+      "H",
+      "M"
+    ],
+    "reasons": [
+      "Rejects a new Cold War and a zero-sum military struggle while criticizing threats toward Taiwan. Strong engagement lean, not endorsement of Chinese coercion.",
+      "Opposes unfettered trade and offshoring; endorses targeted tariffs while rejecting Trump’s blanket tariffs. Protectionist, below broad economic-separation advocates.",
+      "Prioritizes international cooperation on shared problems over great-power primacy; not support for Chinese regional dominance.",
+      "Condemns repression of Uyghurs, workers, Tibet and Hong Kong and supports bilateral and multilateral pressure. Cooperation remains possible despite rights disputes.",
+      "Supports US-China scientific exchange and joint AI-safety rules. Modest openness estimate; not unrestricted technology transfers or opposition to all export controls.",
+      "Cooperation through international institutions and negotiated agreements dominates his approach, including proposed AI treaties.",
+      "Explicitly rejects treating China as an existential threat while acknowledging aggressive policies. Competition is manageable through cooperation and pressure.",
+      "Explicitly criticizes authoritarianism and repression. His democratic socialism is not evidence of support for CCP governance.",
+      "Shared global interests and opposition to anti-Asian fearmongering support coexistence. Cultural differences are not treated as an inherent barrier."
+    ],
+    "sourceIds": [
+      "sandersChina",
+      "sandersTariffs",
+      "sandersAI"
+    ]
+  },
+  "figure-52": {
+    "categories": [
+      "Academics",
+      "Commentators"
+    ],
+    "values": [
+      72,
+      -18,
+      70,
+      60,
+      62,
+      -58,
+      80,
+      -74,
+      -18
+    ],
+    "confidence": [
+      "H",
+      "M",
+      "H",
+      "M",
+      "H",
+      "H",
+      "H",
+      "M",
+      "L"
+    ],
+    "reasons": [
+      "Calls for stronger Taiwanese defense and international security partnerships against Chinese coercion. Clearly hawkish, while focused on deterrence rather than preventive war.",
+      "Favors regional trade agreements and economic partnerships. Only modestly globalist: diversification and China-specific safeguards limit integration; CPTPP support alone does not imply unrestricted trade with China.",
+      "US and allied support, G7 engagement and internationalized Taiwan Strait security underpin his strategy; a strong liberal-order orientation.",
+      "Taiwanese democratic self-government and opposition to authoritarian coercion support a rights-oriented estimate; detailed sanctions preferences are less established.",
+      "Explicitly warns against Chinese connected-vehicle imports on security grounds. Strong technology safeguards coexist with international economic partnerships.",
+      "Institutional security cooperation and sustained partnerships are preferred to making Taiwan a bilateral bargaining chip.",
+      "Describes an escalating Chinese threat and calls for materially stronger defenses; closer to high-threat assessments than managed-competition moderates.",
+      "Opposition to authoritarian coercion and defense of Taiwanese democracy imply a strongly critical view; not a record of every domestic-policy position.",
+      "Political differences and national identity do not establish inherent cultural incompatibility. Low-confidence, modest coexistence lean."
+    ],
+    "sourceIds": [
+      "laiStrategy",
+      "laiEV",
+      "laiBio"
     ]
   }
 };

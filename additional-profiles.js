@@ -54,5 +54,26 @@ export const additionalProfiles=[
     "role": "Japan · Prime Minister",
     "group": "Politicians",
     "records": {}
+  },
+  {
+    "id": "figure-50",
+    "name": "Bonnie Glaser",
+    "role": "German Marshall Fund · Indo-Pacific policy expert",
+    "group": "Academics",
+    "records": {}
+  },
+  {
+    "id": "figure-51",
+    "name": "Bernie Sanders",
+    "role": "United States · Senator for Vermont",
+    "group": "Politicians",
+    "records": {}
+  },
+  {
+    "id": "figure-52",
+    "name": "I-Chung Lai",
+    "role": "Taiwan · Prospect Foundation president and scholar",
+    "group": "Academics",
+    "records": {}
   }
 ];

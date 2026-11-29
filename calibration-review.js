@@ -2206,5 +2206,212 @@ export const calibrationReview=[
         "reason": "National conservatism alone does not establish a deep China-West cultural divide; near-center low-confidence estimate. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
+  },
+  {
+    "id": "figure-50",
+    "name": "Bonnie Glaser",
+    "axes": [
+      {
+        "axis": "security",
+        "before": null,
+        "after": 48,
+        "confidence": "H",
+        "reason": "Taiwan deterrence and arms sales paired with reassurance and opposition to unilateral status-quo changes. More security-forward than Rudd, less confrontational than containment advocates."
+      },
+      {
+        "axis": "economy",
+        "before": null,
+        "after": -20,
+        "confidence": "L",
+        "reason": "Working economic relations coexist with resistance to coercion. Modest integration lean; a low-confidence estimate, not a claim about a specific tariff schedule."
+      },
+      {
+        "axis": "order",
+        "before": null,
+        "after": 52,
+        "confidence": "M",
+        "reason": "US credibility and coalitions of like-minded partners anchor regional stability; stronger US-led-order orientation than accommodationists."
+      },
+      {
+        "axis": "values",
+        "before": null,
+        "after": 40,
+        "confidence": "M",
+        "reason": "Taiwan’s democratic consent and opposition to coercion matter. Moderate rights orientation, without inferring blanket human-rights sanctions."
+      },
+      {
+        "axis": "technology",
+        "before": null,
+        "after": 28,
+        "confidence": "L",
+        "reason": "Strategic resilience suggests selective safeguards, but these sources do not establish a detailed chip-export policy. Low-confidence, modest restriction estimate."
+      },
+      {
+        "axis": "diplomacy",
+        "before": null,
+        "after": -72,
+        "confidence": "H",
+        "reason": "Sustained dialogue, reassurance and allied coordination are central to her approach, rather than trading Taiwan policy for concessions."
+      },
+      {
+        "axis": "threat",
+        "before": null,
+        "after": 56,
+        "confidence": "H",
+        "reason": "Chinese coercion is a serious security risk, but conflict is neither imminent nor inevitable. Below systemic-threat hardliners."
+      },
+      {
+        "axis": "domestic",
+        "before": null,
+        "after": -48,
+        "confidence": "L",
+        "reason": "Criticism of coercion and interference supports a critical lean. A broad inference, not a documented position on every domestic institution."
+      },
+      {
+        "axis": "civilization",
+        "before": null,
+        "after": -36,
+        "confidence": "L",
+        "reason": "Diplomatic reassurance and workable coexistence weigh against cultural fatalism. Low-confidence estimate; security competition is not cultural incompatibility."
+      }
+    ]
+  },
+  {
+    "id": "figure-51",
+    "name": "Bernie Sanders",
+    "axes": [
+      {
+        "axis": "security",
+        "before": null,
+        "after": -58,
+        "confidence": "H",
+        "reason": "Rejects a new Cold War and a zero-sum military struggle while criticizing threats toward Taiwan. Strong engagement lean, not endorsement of Chinese coercion."
+      },
+      {
+        "axis": "economy",
+        "before": null,
+        "after": 52,
+        "confidence": "H",
+        "reason": "Opposes unfettered trade and offshoring; endorses targeted tariffs while rejecting Trump’s blanket tariffs. Protectionist, below broad economic-separation advocates."
+      },
+      {
+        "axis": "order",
+        "before": null,
+        "after": -42,
+        "confidence": "M",
+        "reason": "Prioritizes international cooperation on shared problems over great-power primacy; not support for Chinese regional dominance."
+      },
+      {
+        "axis": "values",
+        "before": null,
+        "after": 48,
+        "confidence": "H",
+        "reason": "Condemns repression of Uyghurs, workers, Tibet and Hong Kong and supports bilateral and multilateral pressure. Cooperation remains possible despite rights disputes."
+      },
+      {
+        "axis": "technology",
+        "before": null,
+        "after": -18,
+        "confidence": "M",
+        "reason": "Supports US-China scientific exchange and joint AI-safety rules. Modest openness estimate; not unrestricted technology transfers or opposition to all export controls."
+      },
+      {
+        "axis": "diplomacy",
+        "before": null,
+        "after": -82,
+        "confidence": "H",
+        "reason": "Cooperation through international institutions and negotiated agreements dominates his approach, including proposed AI treaties."
+      },
+      {
+        "axis": "threat",
+        "before": null,
+        "after": -28,
+        "confidence": "H",
+        "reason": "Explicitly rejects treating China as an existential threat while acknowledging aggressive policies. Competition is manageable through cooperation and pressure."
+      },
+      {
+        "axis": "domestic",
+        "before": null,
+        "after": -72,
+        "confidence": "H",
+        "reason": "Explicitly criticizes authoritarianism and repression. His democratic socialism is not evidence of support for CCP governance."
+      },
+      {
+        "axis": "civilization",
+        "before": null,
+        "after": -60,
+        "confidence": "M",
+        "reason": "Shared global interests and opposition to anti-Asian fearmongering support coexistence. Cultural differences are not treated as an inherent barrier."
+      }
+    ]
+  },
+  {
+    "id": "figure-52",
+    "name": "I-Chung Lai",
+    "axes": [
+      {
+        "axis": "security",
+        "before": null,
+        "after": 72,
+        "confidence": "H",
+        "reason": "Calls for stronger Taiwanese defense and international security partnerships against Chinese coercion. Clearly hawkish, while focused on deterrence rather than preventive war."
+      },
+      {
+        "axis": "economy",
+        "before": null,
+        "after": -18,
+        "confidence": "M",
+        "reason": "Favors regional trade agreements and economic partnerships. Only modestly globalist: diversification and China-specific safeguards limit integration; CPTPP support alone does not imply unrestricted trade with China."
+      },
+      {
+        "axis": "order",
+        "before": null,
+        "after": 70,
+        "confidence": "H",
+        "reason": "US and allied support, G7 engagement and internationalized Taiwan Strait security underpin his strategy; a strong liberal-order orientation."
+      },
+      {
+        "axis": "values",
+        "before": null,
+        "after": 60,
+        "confidence": "M",
+        "reason": "Taiwanese democratic self-government and opposition to authoritarian coercion support a rights-oriented estimate; detailed sanctions preferences are less established."
+      },
+      {
+        "axis": "technology",
+        "before": null,
+        "after": 62,
+        "confidence": "H",
+        "reason": "Explicitly warns against Chinese connected-vehicle imports on security grounds. Strong technology safeguards coexist with international economic partnerships."
+      },
+      {
+        "axis": "diplomacy",
+        "before": null,
+        "after": -58,
+        "confidence": "H",
+        "reason": "Institutional security cooperation and sustained partnerships are preferred to making Taiwan a bilateral bargaining chip."
+      },
+      {
+        "axis": "threat",
+        "before": null,
+        "after": 80,
+        "confidence": "H",
+        "reason": "Describes an escalating Chinese threat and calls for materially stronger defenses; closer to high-threat assessments than managed-competition moderates."
+      },
+      {
+        "axis": "domestic",
+        "before": null,
+        "after": -74,
+        "confidence": "M",
+        "reason": "Opposition to authoritarian coercion and defense of Taiwanese democracy imply a strongly critical view; not a record of every domestic-policy position."
+      },
+      {
+        "axis": "civilization",
+        "before": null,
+        "after": -18,
+        "confidence": "L",
+        "reason": "Political differences and national identity do not establish inherent cultural incompatibility. Low-confidence, modest coexistence lean."
+      }
+    ]
   }
 ];
