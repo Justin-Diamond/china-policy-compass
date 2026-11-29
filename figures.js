@@ -1,9 +1,11 @@
-import {questions,axes} from './questions.js?v=5';
-import {sources,auditedProfiles,excludedProfiles as earlierExcluded} from './evidence.js?v=5';
-import {axisEstimates,estimateSources} from './axis-estimates.js?v=5';
+import {additionalProfiles} from './additional-profiles.js?v=8';
+export {archivedFigures} from './archived-profiles.js?v=8';
+import {questions,axes} from './questions.js?v=8';
+import {sources,auditedProfiles,excludedProfiles as earlierExcluded} from './evidence.js?v=8';
+import {axisEstimates,estimateSources} from './axis-estimates.js?v=8';
 export const excludedProfiles=earlierExcluded.filter(p=>!axisEstimates[p.id]);
 const contextSources={...sources,...estimateSources};
-const roster=[...auditedProfiles,...earlierExcluded.filter(p=>axisEstimates[p.id])].sort((a,b)=>Number(a.id.split('-')[1])-Number(b.id.split('-')[1]));
+const roster=[...auditedProfiles,...earlierExcluded,...additionalProfiles].filter(p=>axisEstimates[p.id]).sort((a,b)=>Number(a.id.split('-')[1])-Number(b.id.split('-')[1]));
 export const figures=roster.map(p=>{
  const records=p.records||{},estimate=axisEstimates[p.id],keys=[...new Set([...Object.values(records).flatMap(r=>r.sourceIds),...estimate.sourceIds])];
  return {...p,categories:estimate.categories,records,answers:Object.fromEntries(questions.map(q=>[q.id,records[q.id]?.value??null])),

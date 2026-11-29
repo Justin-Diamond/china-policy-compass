@@ -321,3 +321,17 @@ Source: https://commons.wikimedia.org/wiki/File:MPEI_Headshot.jpg
 Creator: Minxin Pei
 
 License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+## Added commentators
+
+- Noah Smith: [Werner Zagrebbi](https://commons.wikimedia.org/wiki/File:Noah_Smith.jpg); CC BY-SA 4.0.
+- Kyle Chan: [Official author site](https://www.kyleichan.com/); Rights retained; license unspecified.
+- Arnaud Bertrand: [Official author profile](https://arnaudbertrand.substack.com/about); Rights retained; license unspecified.
+- Jordan Schneider: [Official author profile](https://substack.com/@chinatalk); Rights retained; license unspecified.
+- Tanner Greer: [Official author site](https://scholars-stage.org/about-the-author/); All rights reserved.
+
+## Foreign leaders
+
+- Mark Carney: [Source](https://commons.wikimedia.org/wiki/File:Mark_Carney_Argentina_v_Spain_19_July_2026-303_(3x4_close_up_cropped).jpg), Bryan Berlin; CC BY-SA 4.0.
+- Emmanuel Macron: [Source](https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg), Nebojša Tejić; Public domain.
+- Friedrich Merz: [Source](https://commons.wikimedia.org/wiki/File:2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_(3x4_cropped).jpg), Steffen Prößdorf; CC BY-SA 4.0.
+- Sanae Takaichi: [Source](https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg), Immediate source: MOFA/Japanese Embassy to South Africa, probable source: Cabinet Public Affairs Office; CC BY 4.0.

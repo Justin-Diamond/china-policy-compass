@@ -12,7 +12,7 @@ Justin Diamond’s static China-policy quiz: 50 core questions or 90 questions a
 
 Red/yellow theme, individual unclustered map points, outside axis labels, any pair of nine axes, and overlapping occupation filters. Generic landing-page sections removed. The origin has no centrist circle or special region.
 
-All 26 figures have nine independently authored axis estimates, each with confidence and reasoning. This includes the 20 previously retained figures plus John Mearsheimer, Graham Allison, David Shambaugh, Wang Jisi, Zheng Yongnian, and Keyu Jin. These broad estimates do not come from the sparse question-answer matrix. Context sources inform the portrait; they do not verify exact numeric scores. Lower-confidence extrapolations are explicitly identified.
+All 32 active figures have nine editorial axis estimates with confidence and reasoning. Four online commentators have been added: Noah Smith, Kyle Chan, Arnaud Bertrand, and Jordan Schneider. Zhang Weiwei remains active. Yan Xuetong and Zheng Yongnian are archived with their original evidence. See CALIBRATION_REVIEW.md for all placements and changes. Estimates are not measured beliefs or fabricated question answers.
 
 The 198 source-linked question estimates remain intact in `data/evidence.js`. Unsupported answers stay null. The new estimates never fabricate additional question answers. Review pages show up to three exact sourced matches, with portraits and access to evidence.
 
@@ -28,7 +28,7 @@ Security describes preferences for US policy toward China, not a figure’s univ
 
 ## Calibration
 
-Every profile contains nine separate rationales. Automated ordering checks cover all nine dimensions, including Pottinger > Rubio > Biden > Trump > Rudd > Allison > Mahbubani on security; Navarro > Vance > Trump > Sullivan > Yellen > Huang on economic separation. These are editorial hypotheses, not empirical ground truth. Mearsheimer’s containment view is separated from his opposition to rights intervention; Huang’s commercial openness does not establish a military doctrine.
+Every profile contains nine separate rationales. Automated ordering checks cover all nine dimensions, including Pottinger > Rubio > Biden > Rudd > Trump > Allison > Bessent > Mahbubani on security; Navarro > Vance > Trump > Sullivan > Yellen > Huang on economic separation. These are editorial hypotheses, not empirical ground truth. Mearsheimer’s containment view is separated from his opposition to rights intervention; Huang’s commercial openness does not establish a military doctrine.
 
 ## Run and deploy
 
@@ -47,4 +47,10 @@ No runtime dependencies or backend. Run `npm test`, `npm run build`, then `node 
 - `scripts/export-data.mjs`: generates question, estimate and evidence CSVs. Editing CSV files alone does not modify the application.
 - `PHOTO_CREDITS.md`: portrait licenses and attribution.
 
-24 automated tests pass. Browser checks cover both test lengths, incomplete results, all 26 map points and ranking rows, axis swaps, occupation filtering, profile reasoning, and question badges. Responsive layouts checked from 320 to 1280 pixels; physical iOS and Android devices were not tested.
+Automated tests cover scoring and data integrity. Earlier browser checks covered both test lengths, incomplete results, the previous 26 map points and ranking rows, axis swaps, occupation filtering, profile reasoning, and question badges. Responsive layouts checked from 320 to 1280 pixels; physical iOS and Android devices were not tested.
+
+Security calibration update (November 29, 2026): Trump −12 and Bessent −26, with economics unchanged at +68 and +25. Both classify as Transactional Nationalists. Added October CRS Taiwan review and November Treasury gala remarks as context. These are editorial estimates, with lower confidence on Bessent’s military stance; the scale and user scoring are unchanged. Surname map labels use nearby collision-free positions, suppressing crowded labels until hover/focus.
+
+Current update: 32 profiles. Vance security +48; Rudd remains +32. Broad commerce preferences no longer imply extreme military accommodation. Ideological disagreement is separated from cultural incompatibility. New profiles carry explicit lower confidence where evidence is thin. This revision has not yet been deployed.
+
+Roster update: Tanner Greer archived; Mark Carney, Emmanuel Macron, Friedrich Merz and Sanae Takaichi added. Trump and Bessent remain engagement/protectionist on the same scale used by every figure and user.

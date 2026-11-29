@@ -8,6 +8,151 @@ export const estimateSources={
     "title": "Keyu Jin: The New China Playbook, LSE discussion",
     "url": "https://www.lse.ac.uk/lse-player/the-new-china-playbook-beyond-socialism-and-capitalism",
     "date": "2024-02-20"
+  },
+  "trumpTaiwan2026": {
+    "title": "CRS: Taiwan—Background and U.S. Relations (October 2026)",
+    "url": "https://www.everycrsreport.com/files/2026-10-20_IF10275_e23faaff617ad2458e8532b67e52e9f951a4ccf8.html",
+    "date": "2026-10-20"
+  },
+  "bessentGala2026": {
+    "title": "Treasury: Bessent remarks at National Committee on U.S.-China Relations Gala",
+    "url": "https://home.treasury.gov/news/press-releases/sb0688",
+    "date": "2026-11-11"
+  },
+  "vanceReview": {
+    "title": "Vance: China and Taiwan policy statements",
+    "url": "https://www.uts.edu.au/news/2024/07/jd-vance-and-prc",
+    "date": "2024-07"
+  },
+  "ruddReview": {
+    "title": "Rudd: deterrence and managed competition",
+    "url": "https://mrkrudd.substack.com/p/what-americans-need-to-understand",
+    "date": "2026"
+  },
+  "allisonReview": {
+    "title": "Allison: US–China relations transcript",
+    "url": "https://podcast.uctv.tv/transcripts/41703.pdf",
+    "date": "2026-08-06"
+  },
+  "rubioPeople": {
+    "title": "State guidance distinguishes CCP from Chinese people",
+    "url": "https://www.voanews.com/a/voa-exclusive-state-department-guidance-distinguishes-ccp-from-chinese-people/7996193.html",
+    "date": "2025-03-03"
+  },
+  "muskTaiwan": {
+    "title": "Musk Taiwan accommodation statements",
+    "url": "https://www.taipeitimes.com/News/taiwan/archives/2025/01/05/2003829675",
+    "date": "2025-01-05"
+  },
+  "peiReview": {
+    "title": "Pei: new Cold War conversation",
+    "url": "https://caprifoundation.org/capri-conversation-with-minxin-pei-on-new-cold-war-between-us-and-china/",
+    "date": "2026-05-26"
+  },
+  "noahContain": {
+    "title": "Smith: How we can beat China",
+    "url": "https://www.noahpinion.blog/p/how-we-can-beat-china",
+    "date": "2026-09-20"
+  },
+  "noahTrade": {
+    "title": "Smith: European trade barriers",
+    "url": "https://www.noahpinion.blog/p/why-europe-should-put-up-trade-barriers",
+    "date": "2026-06-06"
+  },
+  "noahChips": {
+    "title": "Smith: chip export controls",
+    "url": "https://www.noahpinion.blog/p/americas-chip-export-controls-are",
+    "date": "2026-01-02"
+  },
+  "chanRisk": {
+    "title": "Chan: risk framework for Chinese technology",
+    "url": "https://www.brookings.edu/articles/a-new-risk-framework-for-chinese-technology-products-and-investments/",
+    "date": "2026-07-09"
+  },
+  "chanIndustry": {
+    "title": "Chan: strengthening American clean-tech industries",
+    "url": "https://bpb-us-w2.wpmucdn.com/web.sas.upenn.edu/dist/b/732/files/2026/02/Kyle-Chan-Strengthening-Americas-Clean-Tech-Industries_Working-Paper.pdf",
+    "date": "2026-02"
+  },
+  "bertrandOrder": {
+    "title": "Bertrand interview: China and the NSS",
+    "url": "https://pacificpolarity.substack.com/p/arnaud-bertrand-china-the-nss-and",
+    "date": "2025-12-15"
+  },
+  "bertrandRights": {
+    "title": "Bertrand: Xinjiang narrative criticism",
+    "url": "https://arnaudbertrand.substack.com/p/the-most-lied-about-place-on-earth",
+    "date": "2026-08-24"
+  },
+  "schneiderChips": {
+    "title": "Schneider: export-control assessment",
+    "url": "https://www.chinatalk.media/p/more-export-controls-foundry-dram",
+    "date": "2025-01-16"
+  },
+  "schneiderCaution": {
+    "title": "Schneider: costs and uncertainty of controls",
+    "url": "https://www.chinatalk.media/p/export-controls-xis-s-and-t-dreams",
+    "date": "2022-10-15"
+  },
+  "schneiderTaiwan": {
+    "title": "ChinaTalk: deterrence discussion",
+    "url": "https://www.chinatalk.media/p/deterring-a-taiwan-invasion",
+    "date": "2024-06-03"
+  },
+  "greerTaiwan": {
+    "title": "Greer: Losing Taiwan means losing Japan",
+    "url": "https://scholars-stage.org/losing-taiwan-means-losing-japan/",
+    "date": "2020-02-26"
+  },
+  "greerTrump": {
+    "title": "Greer: Did Taiwan lose Trump?",
+    "url": "https://scholars-stage.org/did-taiwan-lose-trump/",
+    "date": "2025-08-16"
+  },
+  "carneyTrade": {
+    "title": "Carney: China strategic partnership and EV arrangement",
+    "url": "https://www.pm.gc.ca/en/news/news-releases/2026/01/16/prime-minister-carney-forges-new-strategic-partnership-peoples",
+    "date": "2026-01-16"
+  },
+  "carneyNov": {
+    "title": "Carney: expanded China partnership",
+    "url": "https://www.pm.gc.ca/en/news/news-releases/2026/11/17/prime-minister-carney-advances-canadas-strategic-partnership-china",
+    "date": "2026-11-17"
+  },
+  "macronGreece": {
+    "title": "Macron: European sovereignty and China de-risking",
+    "url": "https://www.elysee.fr/emmanuel-macron/2026/04/24/deplacement-en-grece-premiere-journee",
+    "date": "2026-04-24"
+  },
+  "macronMalaysia": {
+    "title": "Macron: strategic autonomy and multilateralism",
+    "url": "https://www.elysee.fr/en/emmanuel-macron/2026/11/17/official-visit-to-malaysia",
+    "date": "2026-11-17"
+  },
+  "franceTaiwan": {
+    "title": "French government: Taiwan status quo",
+    "url": "https://www.senat.fr/questions/base/2025/qSEQ251207102.html",
+    "date": "2026-02-05"
+  },
+  "merzVisit": {
+    "title": "Merz: partnership and competition with China",
+    "url": "https://www.bundesregierung.de/breg-en/news/chancellor-trip-china-2408804",
+    "date": "2026-02-26"
+  },
+  "merzAsia": {
+    "title": "Merz: Singapore Lecture",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/rede-von-bundeskanzler-merz-bei-der-singapore-lecture-beim-yusof-ishak-institute-iseas-am-27-oktober-2026-2458892",
+    "date": "2026-10-27"
+  },
+  "takaichiSummit": {
+    "title": "Takaichi-Xi summit: security, trade and rights",
+    "url": "https://www.mofa.go.jp/a_o/c_m1/cn/pageite_000001_01352.html",
+    "date": "2025-10-31"
+  },
+  "takaichiTaiwan": {
+    "title": "Takaichi clarifies Taiwan crisis and alliance stance",
+    "url": "https://www.investing.com/news/world-news/japanus-alliance-would-crumble-if-tokyo-ignored-taiwan-crisis-pm-takaichi-says-4466361",
+    "date": "2026-01-27"
   }
 };
 export const axisEstimates={
@@ -16,7 +161,7 @@ export const axisEstimates={
       "Politicians"
     ],
     "values": [
-      45,
+      -12,
       68,
       35,
       -15,
@@ -38,7 +183,7 @@ export const axisEstimates={
       "L"
     ],
     "reasons": [
-      "Deterrence plus dealmaking, below Rubio's containment preference",
+      "Slight engagement lean: 2026 Taiwan remarks resist a war over independence and treat arms sales as negotiable. Deterrence and military leverage remain counterweights, so this is a near-center estimate rather than a consistently dovish doctrine; more confrontational than Allison and Bessent, less than Rudd",
       "Broad tariffs, below Navarro's decoupling endpoint",
       "US advantage but less alliance-centered than Biden",
       "Rights subordinated to bargaining, unlike Rubio",
@@ -52,7 +197,9 @@ export const axisEstimates={
       "trumpnss",
       "summit",
       "students",
-      "tariffs"
+      "tariffs",
+      "trumpTaiwan2026",
+      "bessentGala2026"
     ]
   },
   "figure-2": {
@@ -61,14 +208,14 @@ export const axisEstimates={
       "Businesspeople"
     ],
     "values": [
-      22,
+      -26,
       25,
       40,
       -10,
       30,
       48,
       30,
-      -15,
+      -8,
       -25
     ],
     "confidence": [
@@ -83,18 +230,19 @@ export const axisEstimates={
       "L"
     ],
     "reasons": [
-      "Economic-risk focus, less military confrontation than Trump",
+      "Engagement inferred from bilateral negotiation and joint risk management, not an established military doctrine. Between Trump and Allison; substantially less accommodating than Mahbubani.",
       "De-risking and negotiated commerce, far below Navarro",
       "Dollar-centered order, without treating every institution as essential",
       "Tentatively prioritizes economic management over conditionality",
       "Targeted controls rather than Huang's open-access position",
       "Negotiation and leverage coexist",
       "Concentration risk without comprehensive decoupling",
-      "Weak evidence on domestic legitimacy",
+      "Weakly evidenced broad governance estimate. Economic performance, engagement, or realist non-interference does not establish approval of one-party rule; keep well short of explicit advocates and critics.",
       "Managed coexistence is more plausible than cultural incompatibility"
     ],
     "sourceIds": [
-      "bessent"
+      "bessent",
+      "bessentGala2026"
     ]
   },
   "figure-3": {
@@ -111,7 +259,7 @@ export const axisEstimates={
       35,
       90,
       -88,
-      30
+      -20
     ],
     "confidence": [
       "H",
@@ -133,11 +281,12 @@ export const axisEstimates={
       "Diplomacy backed by leverage, below Trump's transactional extreme",
       "Systemic rival rather than ordinary competitor",
       "Strongly critical of Party repression",
-      "Ideological divide, but not a claim that all Chinese people share it"
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
     ],
     "sourceIds": [
       "rubiohearing",
-      "rubioforced"
+      "rubioforced",
+      "rubioPeople"
     ]
   },
   "figure-4": {
@@ -145,7 +294,7 @@ export const axisEstimates={
       "Politicians"
     ],
     "values": [
-      60,
+      48,
       75,
       42,
       25,
@@ -167,7 +316,7 @@ export const axisEstimates={
       "L"
     ],
     "reasons": [
-      "Asia prioritization inferred, below Rubio's broad containment",
+      "Prioritizes China and weapons for Taiwan over other theaters. Stronger deterrence lean than Rudd, but below Biden and Rubio: this does not establish an unconditional US combat commitment.",
       "Industrial protection close to Trump, below Navarro",
       "National-interest primacy with selective commitments",
       "Low-confidence rights estimate, below Rubio",
@@ -179,7 +328,8 @@ export const axisEstimates={
     ],
     "sourceIds": [
       "vance",
-      "trumpnss"
+      "trumpnss",
+      "vanceReview"
     ]
   },
   "figure-7": {
@@ -195,7 +345,7 @@ export const axisEstimates={
       78,
       96,
       -85,
-      55
+      25
     ],
     "confidence": [
       "M",
@@ -206,7 +356,7 @@ export const axisEstimates={
       "H",
       "H",
       "M",
-      "M"
+      "L"
     ],
     "reasons": [
       "Economic-security hawk, below Pottinger on military posture",
@@ -217,7 +367,7 @@ export const axisEstimates={
       "Tariff pressure and structural concessions",
       "Near the systemic-threat endpoint",
       "Severe criticism of Party governance",
-      "Deep regime distrust, not a biological or ethnic claim"
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
     ],
     "sourceIds": [
       "navarro"
@@ -228,40 +378,41 @@ export const axisEstimates={
       "Businesspeople"
     ],
     "values": [
-      -48,
+      -62,
       -78,
       -15,
       -35,
-      -60,
+      -45,
       40,
       -45,
       25,
       -55
     ],
     "confidence": [
-      "L",
+      "M",
       "H",
       "M",
       "L",
-      "M",
+      "L",
       "L",
       "L",
       "L",
       "L"
     ],
     "reasons": [
-      "Tentative accommodation preference, less doctrinal than Mahbubani",
+      "Taiwan special-administrative-zone proposal supports a substantial accommodation lean, beyond commercial integration alone; less doctrinally anti-containment than Mahbubani.",
       "Integrated manufacturing and markets anchor",
       "Low-confidence pragmatic multipolar accommodation",
       "Commercial pragmatism tentatively outweighs conditionality",
-      "Commercial openness, less categorical than Huang on chips",
+      "Commercial integration supports openness, but is not evidence of opposing every strategic technology restriction. Less open than Huang’s explicit chip-market advocacy.",
       "Personal bargaining rather than institution-led diplomacy",
       "Tentatively manageable economic competitor",
       "Positive performance assessment inferred, not a view on every repression question",
       "Cross-border practical cooperation suggests limited cultural fatalism"
     ],
     "sourceIds": [
-      "musk"
+      "musk",
+      "muskTaiwan"
     ]
   },
   "figure-12": {
@@ -269,14 +420,14 @@ export const axisEstimates={
       "Businesspeople"
     ],
     "values": [
-      -38,
-      -92,
+      -20,
+      -82,
       -10,
       -25,
-      -94,
+      -78,
       5,
-      -35,
-      15,
+      -8,
+      5,
       -50
     ],
     "confidence": [
@@ -284,21 +435,21 @@ export const axisEstimates={
       "H",
       "L",
       "L",
-      "H",
+      "M",
       "H",
       "L",
       "L",
       "L"
     ],
     "reasons": [
-      "No military doctrine established: tentative commercial restraint",
-      "Strongest commercial integration anchor",
+      "Commercial engagement suggests a modest restraint lean. No clear military doctrine: less accommodation is inferred than for Musk, who has made explicit Taiwan proposals.",
+      "Strong commercial integration preference, without assuming opposition to every safeguard. Close to Keyu Jin and Mahbubani; far from Navarro.",
       "Low-confidence order estimate",
       "Low-confidence rights estimate, not inferred approval of abuses",
-      "Opposition to broad exclusion from Chinese AI markets",
+      "Strong opposition to broad Chinese AI-market exclusion, while acknowledging national-security constraints. Less absolute than unrestricted technology access.",
       "Engagement with both governments, little basis for an extreme",
-      "Competitive capability acknowledged without treating exchange as inherently hostile",
-      "Low-confidence performance-oriented placement",
+      "Chinese AI capability is a serious commercial challenge; that does not itself establish a systemic military threat assessment. Broad threat estimate remains weak.",
+      "Weakly evidenced broad governance estimate. Economic performance, engagement, or realist non-interference does not establish approval of one-party rule; keep well short of explicit advocates and critics.",
       "Tentative shared technological ground"
     ],
     "sourceIds": [
@@ -318,7 +469,7 @@ export const axisEstimates={
       -38,
       64,
       -72,
-      12
+      -20
     ],
     "confidence": [
       "H",
@@ -329,7 +480,7 @@ export const axisEstimates={
       "H",
       "H",
       "M",
-      "M"
+      "L"
     ],
     "reasons": [
       "Alliance deterrence, below Rubio and Pottinger",
@@ -340,7 +491,7 @@ export const axisEstimates={
       "Structured dialogue and alliances rather than tariff bargaining",
       "Systemic competition with room for cooperation",
       "Critical of authoritarian governance",
-      "Regime divide does not erase people-to-people ties"
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
     ],
     "sourceIds": [
       "bidennss",
@@ -360,7 +511,7 @@ export const axisEstimates={
       -32,
       62,
       -65,
-      8
+      -15
     ],
     "confidence": [
       "M",
@@ -382,7 +533,7 @@ export const axisEstimates={
       "Institutional management of rivalry",
       "Serious strategic threat with bounded cooperation",
       "Critical placement inferred from democratic-security framing",
-      "Low-confidence cultural estimate: ideology is not culture"
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
     ],
     "sourceIds": [
       "sullivan"
@@ -402,7 +553,7 @@ export const axisEstimates={
       -62,
       58,
       -76,
-      5
+      -45
     ],
     "confidence": [
       "H",
@@ -424,7 +575,7 @@ export const axisEstimates={
       "Strong dialogue and alliance-coordination anchor",
       "Systemic challenge with cooperation still possible",
       "Critical of repression and authoritarian governance",
-      "Distinguishes government differences from Chinese people"
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
     ],
     "sourceIds": [
       "blinken"
@@ -436,7 +587,7 @@ export const axisEstimates={
       "Academics"
     ],
     "values": [
-      15,
+      -18,
       -42,
       52,
       30,
@@ -458,7 +609,7 @@ export const axisEstimates={
       "L"
     ],
     "reasons": [
-      "Low-confidence military estimate: below Blinken",
+      "Economic engagement with narrow security exceptions suggests restraint, but military doctrine is weakly evidenced. Near Trump and Bessent, rather than inferring hawkishness from economic safeguards.",
       "Rejects broad decoupling, above Huang on restrictions",
       "Rules-based economic order and US leadership",
       "Rights concerns, less conditionality than Rubio",
@@ -485,7 +636,7 @@ export const axisEstimates={
       25,
       96,
       -95,
-      48
+      -12
     ],
     "confidence": [
       "H",
@@ -496,7 +647,7 @@ export const axisEstimates={
       "H",
       "H",
       "M",
-      "M"
+      "L"
     ],
     "reasons": [
       "Strongest containment anchor with Gallagher",
@@ -507,7 +658,7 @@ export const axisEstimates={
       "Pressure-oriented but less transactional than Trump",
       "Near maximum systemic rivalry",
       "Party rule viewed as a central problem",
-      "Strong ideological conflict, not an ethnic judgment"
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
     ],
     "sourceIds": [
       "victory"
@@ -527,7 +678,7 @@ export const axisEstimates={
       30,
       94,
       -93,
-      42
+      -18
     ],
     "confidence": [
       "H",
@@ -538,7 +689,7 @@ export const axisEstimates={
       "H",
       "H",
       "M",
-      "M"
+      "L"
     ],
     "reasons": [
       "Hard containment, slightly below Pottinger",
@@ -549,7 +700,7 @@ export const axisEstimates={
       "Coalition pressure more than institution-first accommodation",
       "Systemic rivalry near Pottinger",
       "Strongly critical of Party rule",
-      "Ideological distance moderated by distinction between people and Party"
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
     ],
     "sourceIds": [
       "victory"
@@ -567,7 +718,7 @@ export const axisEstimates={
       62,
       15,
       88,
-      -35,
+      -10,
       -48
     ],
     "confidence": [
@@ -589,7 +740,7 @@ export const axisEstimates={
       "Tentative strategic denial from relative-power logic",
       "Balance-of-power bargaining rather than rights conditionality",
       "Structural security competition is severe",
-      "Low-confidence domestic criticism: regime type is not his main causal claim",
+      "Weakly evidenced broad governance estimate. Economic performance, engagement, or realist non-interference does not establish approval of one-party rule; keep well short of explicit advocates and critics.",
       "Structural rivalry does not require cultural incompatibility"
     ],
     "sourceIds": [
@@ -601,14 +752,14 @@ export const axisEstimates={
       "Academics"
     ],
     "values": [
-      -18,
+      -32,
       -40,
       -8,
       -25,
       15,
       -58,
       38,
-      -25,
+      -8,
       -42
     ],
     "confidence": [
@@ -623,18 +774,19 @@ export const axisEstimates={
       "L"
     ],
     "reasons": [
-      "War avoidance more accommodating than Rudd's deterrence balance",
+      "Competitive coexistence and avoiding catastrophic war take priority. More accommodation-oriented than Rudd and slightly beyond Bessent; far from Mahbubani’s opposition to containment.",
       "Interdependence makes broad separation costly",
       "Some accommodation of power shifts",
       "Tentative priority to stability over domestic conditionality",
       "Room for narrow controls and cooperation",
       "Managed coexistence and communication",
       "Severe rivalry risk does not imply maximal containment",
-      "Low-confidence domestic assessment",
+      "Weakly evidenced broad governance estimate. Economic performance, engagement, or realist non-interference does not establish approval of one-party rule; keep well short of explicit advocates and critics.",
       "Potential cooperation despite different systems"
     ],
     "sourceIds": [
-      "allison"
+      "allison",
+      "allisonReview"
     ]
   },
   "figure-28": {
@@ -655,7 +807,7 @@ export const axisEstimates={
       -22
     ],
     "confidence": [
-      "H",
+      "M",
       "H",
       "M",
       "M",
@@ -666,7 +818,7 @@ export const axisEstimates={
       "M"
     ],
     "reasons": [
-      "Managed competition, below Biden's deterrence intensity",
+      "Retained: sustained deterrence and Taiwan status quo, paired with explicit red lines and dialogue. Less containment-oriented than Vance; more deterrence-oriented than Trump or Allison.",
       "Preserves commerce with strategic safeguards",
       "Allied order with accommodation of some Chinese interests",
       "Critical but less conditional than Rubio",
@@ -677,7 +829,8 @@ export const axisEstimates={
       "Understanding China enables management despite ideological differences"
     ],
     "sourceIds": [
-      "rudd"
+      "rudd",
+      "ruddReview"
     ]
   },
   "figure-29": {
@@ -685,7 +838,7 @@ export const axisEstimates={
       "Academics"
     ],
     "values": [
-      42,
+      36,
       -8,
       45,
       58,
@@ -693,10 +846,10 @@ export const axisEstimates={
       -55,
       62,
       -72,
-      10
+      -12
     ],
     "confidence": [
-      "H",
+      "M",
       "M",
       "M",
       "M",
@@ -707,7 +860,7 @@ export const axisEstimates={
       "L"
     ],
     "reasons": [
-      "Comprehensive competition, explicitly short of adversarial containment",
+      "Enduring comprehensive competition with managed relations, short of maximal containment. Close to Rudd, below Vance and substantially below Pottinger.",
       "Tentative selective restrictions with continued exchange",
       "US competition without an unlimited primacy program",
       "Critical governance analysis supports moderate rights pressure",
@@ -715,7 +868,7 @@ export const axisEstimates={
       "Dialogue is necessary to manage enduring rivalry",
       "Persistent broad rivalry, below Pottinger's threat endpoint",
       "Critical of authoritarian tightening",
-      "Competition spans ideology, without assuming permanent cultural hostility"
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
     ],
     "sourceIds": [
       "shambaugh",
@@ -777,7 +930,7 @@ export const axisEstimates={
       -30,
       -90,
       98,
-      42
+      -18
     ],
     "confidence": [
       "H",
@@ -788,7 +941,7 @@ export const axisEstimates={
       "H",
       "H",
       "H",
-      "H"
+      "M"
     ],
     "reasons": [
       "Rejects US containment: this does not mean opposition to Chinese coercion",
@@ -799,7 +952,7 @@ export const axisEstimates={
       "Institutional rhetoric alongside coercive bargaining",
       "Rejects framing China as a systemic threat",
       "Strongest affirmative Party-governance anchor",
-      "Distinct civilizational model without ruling out coexistence"
+      "Distinct political systems and Chinese traditions coexist with explicit shared-ground diplomacy. System difference alone does not establish an irreconcilable cultural divide."
     ],
     "sourceIds": [
       "xireport",
@@ -820,7 +973,7 @@ export const axisEstimates={
       -55,
       -88,
       90,
-      28
+      -25
     ],
     "confidence": [
       "H",
@@ -842,7 +995,7 @@ export const axisEstimates={
       "Multilateral diplomacy mixed with forceful bilateral pressure",
       "Rejects systemic-threat narrative",
       "Strong defense of the Party-state model",
-      "Distinct systems can coexist in diplomatic framing"
+      "Distinct political systems and Chinese traditions coexist with explicit shared-ground diplomacy. System difference alone does not establish an irreconcilable cultural divide."
     ],
     "sourceIds": [
       "wangyi"
@@ -860,7 +1013,7 @@ export const axisEstimates={
       -45,
       -82,
       -48,
-      22,
+      8,
       -62
     ],
     "confidence": [
@@ -882,52 +1035,11 @@ export const axisEstimates={
       "Tentative openness linked to exchange",
       "Strong dialogue and mutual-understanding anchor",
       "Distrust is serious but not destiny",
-      "Low-confidence mixed assessment: no blanket Party endorsement",
+      "Weakly evidenced broad governance estimate. Economic performance, engagement, or realist non-interference does not establish approval of one-party rule; keep well short of explicit advocates and critics.",
       "People-to-people understanding weighs against cultural fatalism"
     ],
     "sourceIds": [
       "wangjisi"
-    ]
-  },
-  "figure-34": {
-    "categories": [
-      "Academics"
-    ],
-    "values": [
-      -52,
-      -38,
-      -65,
-      -50,
-      -25,
-      -12,
-      -35,
-      48,
-      10
-    ],
-    "confidence": [
-      "H",
-      "M",
-      "M",
-      "M",
-      "L",
-      "L",
-      "M",
-      "M",
-      "M"
-    ],
-    "reasons": [
-      "Opposes US containment while recognizing power competition",
-      "Pragmatic exchange alongside national capability",
-      "Greater accommodation of Chinese power",
-      "Tentative realist sovereignty preference",
-      "Tentative balance between exchange and autonomy",
-      "More competitive realism than Wang Jisi's dialogue emphasis",
-      "Competition acknowledged without US systemic-threat framing",
-      "Moderately favorable but not Xi's endorsement endpoint",
-      "Political leadership and power matter more than fixed culture"
-    ],
-    "sourceIds": [
-      "yan"
     ]
   },
   "figure-36": {
@@ -972,60 +1084,19 @@ export const axisEstimates={
       "zhang"
     ]
   },
-  "figure-37": {
-    "categories": [
-      "Academics"
-    ],
-    "values": [
-      -55,
-      -64,
-      -52,
-      -65,
-      -42,
-      -52,
-      -42,
-      68,
-      35
-    ],
-    "confidence": [
-      "M",
-      "M",
-      "H",
-      "M",
-      "M",
-      "M",
-      "M",
-      "M",
-      "M"
-    ],
-    "reasons": [
-      "Against a separate confrontational bloc",
-      "Continued opening rather than a separate economic system",
-      "Reform and pluralization of order rather than wholesale exit",
-      "Sovereignty and institution-specific governance",
-      "Selective autonomy within continuing exchange",
-      "Pragmatic institutional coexistence",
-      "Manageable competition despite strategic pressure",
-      "Favorable toward China-specific governance, below Zhang",
-      "Distinct governance traditions with shared modernization"
-    ],
-    "sourceIds": [
-      "zheng"
-    ]
-  },
   "figure-38": {
     "categories": [
       "Academics"
     ],
     "values": [
-      -42,
+      -22,
       -86,
       -30,
       -28,
       -58,
       -45,
       -45,
-      42,
+      24,
       -12
     ],
     "confidence": [
@@ -1036,18 +1107,18 @@ export const axisEstimates={
       "L",
       "L",
       "M",
-      "M",
+      "L",
       "L"
     ],
     "reasons": [
-      "Low-confidence restraint estimate from integration perspective",
+      "Integration-oriented economics suggests a modest restraint lean, but does not establish opposition to military deterrence. Less accommodating than Allison or Mahbubani.",
       "Strong integration anchor among economists",
       "Tentative accommodation within global economic institutions",
       "Low-confidence conditionality estimate",
       "Tentative technology openness from economic integration",
       "Tentative cooperative rather than coercive approach",
       "Pushes back against simplistic collapse or threat models",
-      "Favorable but nuanced assessment of state-market development",
+      "Weakly evidenced broad governance estimate. Economic performance, engagement, or realist non-interference does not establish approval of one-party rule; keep well short of explicit advocates and critics.",
       "Cultural context matters without necessarily implying an unbridgeable divide"
     ],
     "sourceIds": [
@@ -1059,7 +1130,7 @@ export const axisEstimates={
       "Academics"
     ],
     "values": [
-      55,
+      42,
       20,
       42,
       88,
@@ -1081,7 +1152,7 @@ export const axisEstimates={
       "M"
     ],
     "reasons": [
-      "Competition preference, below Pottinger's containment",
+      "Authoritarian rivalry and deterrence matter, but criticism of CCP governance alone does not establish maximal military containment. Between Rudd and Vance.",
       "Tentative selective de-risking rather than total separation",
       "Democratic order with practical limits",
       "Strong rights and accountability emphasis",
@@ -1093,7 +1164,349 @@ export const axisEstimates={
     ],
     "sourceIds": [
       "pei",
-      "peiterms"
+      "peiterms",
+      "peiReview"
+    ]
+  },
+  "figure-41": {
+    "categories": [
+      "Commentators"
+    ],
+    "values": [
+      78,
+      56,
+      72,
+      62,
+      80,
+      -42,
+      84,
+      -72,
+      -25
+    ],
+    "confidence": [
+      "H",
+      "H",
+      "M",
+      "L",
+      "H",
+      "M",
+      "M",
+      "M",
+      "L"
+    ],
+    "reasons": [
+      "Explicit containment and allied deterrence advocacy; below Pottinger’s maximal competition posture.",
+      "Targeted barriers against Chinese high-tech imports, rather than Navarro’s economy-wide separation.",
+      "Allied US leadership and coordinated competition, not unilateral transactional dominance.",
+      "Liberal-democratic commitments suggest rights concern; specific trade conditionality is less directly evidenced.",
+      "Explicitly supports advanced AI-chip export controls to preserve strategic advantages.",
+      "Coalition coordination suggests an institutional preference over Trump-style bilateral bargains.",
+      "China is presented as a major strategic competitor requiring a coordinated response.",
+      "Critical liberal assessment of Party governance; precise domestic questionnaire responses remain unknown.",
+      "Opposition to civilizational bloc framing supports shared ground despite geopolitical competition."
+    ],
+    "sourceIds": [
+      "noahContain",
+      "noahTrade",
+      "noahChips"
+    ]
+  },
+  "figure-42": {
+    "categories": [
+      "Commentators",
+      "Academics"
+    ],
+    "values": [
+      -8,
+      8,
+      20,
+      5,
+      18,
+      -40,
+      12,
+      5,
+      -25
+    ],
+    "confidence": [
+      "L",
+      "H",
+      "L",
+      "L",
+      "M",
+      "L",
+      "L",
+      "L",
+      "L"
+    ],
+    "reasons": [
+      "Limited military evidence. Modest restraint inference from selective cooperation; not a documented Taiwan intervention stance.",
+      "Temporary targeted protection and US industrial capacity alongside Chinese investment; mild protection rather than broad decoupling.",
+      "US industrial competitiveness matters, but evidence does not establish a comprehensive primacy doctrine.",
+      "Rights conditionality is weakly evidenced; small positive estimate is tentative, not a documented answer.",
+      "Risk-specific safeguards while preserving access to Chinese technology and investment; much less restrictive than Sullivan.",
+      "Cooperative investment and rules-based risk management suggest structured engagement rather than coercive deals.",
+      "Significant industrial and security risks can be managed; not evidence of a comprehensive existential threat view.",
+      "Analysis of Chinese industrial success is not endorsement of one-party governance; weak directional estimate.",
+      "Practical cross-border learning suggests shared ground, with limited explicit cultural-policy evidence."
+    ],
+    "sourceIds": [
+      "chanRisk",
+      "chanIndustry"
+    ]
+  },
+  "figure-43": {
+    "categories": [
+      "Commentators",
+      "Businesspeople"
+    ],
+    "values": [
+      -90,
+      -76,
+      -88,
+      -80,
+      -74,
+      -48,
+      -82,
+      78,
+      -32
+    ],
+    "confidence": [
+      "H",
+      "H",
+      "H",
+      "M",
+      "M",
+      "L",
+      "M",
+      "M",
+      "L"
+    ],
+    "reasons": [
+      "Strong coexistence and opposition to US containment, close to Mahbubani and below conventional engagement pragmatists.",
+      "Support for cross-border commerce and opposition to economic blocs; below Kyle Chan on protection.",
+      "Explicit preference for multipolar balance over US hegemony.",
+      "Rejects much Western rights-pressure framing; reflects his position, not verification of disputed factual claims.",
+      "Opposition to containment suggests technology openness; specific dual-use exceptions less clearly established.",
+      "Coexistence suggests institutional accommodation, though a complete diplomatic doctrine is not documented.",
+      "Strongly disputes dominant China-threat narratives; not an independent validation of those disputed claims.",
+      "Favorable account of Chinese governance and development, below Zhang’s systematic China-model advocacy.",
+      "Support for coexistence weighs against an unbridgeable cultural divide, despite emphasis on different systems."
+    ],
+    "sourceIds": [
+      "bertrandOrder",
+      "bertrandRights"
+    ]
+  },
+  "figure-44": {
+    "categories": [
+      "Commentators"
+    ],
+    "values": [
+      44,
+      24,
+      46,
+      36,
+      66,
+      -48,
+      56,
+      -48,
+      -38
+    ],
+    "confidence": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "M",
+      "L",
+      "L",
+      "L",
+      "L"
+    ],
+    "reasons": [
+      "Provisional deterrence lean from his own Taiwan discussion framing. Guest recommendations are not treated as his positions; below Smith’s explicit containment advocacy.",
+      "Targeted strategic competition inferred from technology coverage, not a broad tariff or decoupling platform.",
+      "Provisional allied-leadership lean; no comprehensive world-order platform established in the reviewed material.",
+      "Tentative liberal-rights orientation; interviews do not establish specific sanctions commitments.",
+      "His positive assessment of strengthened 2025 chip controls supports selective restriction; his 2022 essay also stresses costs and uncertainty.",
+      "Provisional preference for coordinated policy and detailed institutional implementation over personal bargaining.",
+      "Serious strategic-technology competition in his own framing; below explicit systemic-threat hardliners.",
+      "Tentatively critical of Party rule, but specific domestic-governance beliefs are less evidenced than technology policy.",
+      "Emphasis on understanding China suggests common ground; a low-confidence estimate rather than a documented cultural doctrine."
+    ],
+    "sourceIds": [
+      "schneiderChips",
+      "schneiderCaution",
+      "schneiderTaiwan"
+    ]
+  },
+  "figure-46": {
+    "categories": [
+      "Politicians"
+    ],
+    "values": [
+      -24,
+      -34,
+      -24,
+      18,
+      -12,
+      -62,
+      12,
+      -28,
+      -42
+    ],
+    "confidence": [
+      "M",
+      "H",
+      "H",
+      "L",
+      "L",
+      "H",
+      "L",
+      "L",
+      "M"
+    ],
+    "reasons": [
+      "Engagement lean from renewed security cooperation and sustained dialogue; close to Bessent, not an explicit rejection of allied deterrence.",
+      "Chinese EV access and tariff relief support integration, but quotas and domestic manufacturing goals keep him well above Huang’s openness.",
+      "Diversified partnerships and multilateral governance reduce exclusive reliance on US leadership; less autonomy-focused than Macron.",
+      "Pragmatic cooperation alongside democratic commitments suggests modest rights concern; China-specific conditionality weakly evidenced.",
+      "Clean-tech cooperation suggests selective openness, not unrestricted access to strategic technology.",
+      "Structured bilateral dialogues and multilateral governance; more institutional than Trump or Bessent.",
+      "Security problems treated as manageable alongside partnership; weaker evidence on a comprehensive military threat doctrine.",
+      "Democratic orientation suggests a critical lean, but partnership is not evidence of approving CCP rule.",
+      "Cultural, educational and scientific exchange supports shared ground rather than cultural incompatibility."
+    ],
+    "sourceIds": [
+      "carneyTrade",
+      "carneyNov"
+    ]
+  },
+  "figure-47": {
+    "categories": [
+      "Politicians"
+    ],
+    "values": [
+      -6,
+      32,
+      -48,
+      42,
+      36,
+      -58,
+      34,
+      -46,
+      -28
+    ],
+    "confidence": [
+      "M",
+      "H",
+      "H",
+      "M",
+      "M",
+      "H",
+      "M",
+      "L",
+      "M"
+    ],
+    "reasons": [
+      "Near-center engagement lean: strategic dialogue and opposition to bloc dependence coexist with Indo-Pacific security commitments. Less accommodating than Carney and Bessent.",
+      "European industrial preferences and action against subsidized EV competition, while rejecting broad decoupling; slightly more protective than Bessent, below Trump.",
+      "Explicit European strategic autonomy from both the US and China; substantially less US-primacy-oriented than Merz or Biden.",
+      "Democratic differences and rights concerns coexist with engagement; less conditional than Rubio’s pressure orientation.",
+      "Reducing critical technology dependencies and targeted safeguards, not blanket technology separation.",
+      "Multilateral order and sustained dialogue outweigh personal bargaining, despite willingness to use economic leverage.",
+      "Dependencies and coercion present significant risks, but are not framed as reasons for total decoupling.",
+      "Explicit value differences suggest criticism of Party governance; precise domestic-policy positions remain uncertain.",
+      "Different political values do not imply an unbridgeable cultural divide; practical cooperation remains central."
+    ],
+    "sourceIds": [
+      "macronGreece",
+      "macronMalaysia",
+      "franceTaiwan"
+    ]
+  },
+  "figure-48": {
+    "categories": [
+      "Politicians"
+    ],
+    "values": [
+      26,
+      -12,
+      26,
+      38,
+      44,
+      -54,
+      46,
+      -48,
+      -24
+    ],
+    "confidence": [
+      "M",
+      "M",
+      "M",
+      "L",
+      "M",
+      "M",
+      "L",
+      "L",
+      "M"
+    ],
+    "reasons": [
+      "Alliances and Indo-Pacific security paired with dialogue: somewhat less security-forward than Rudd, more so than Macron or Bessent.",
+      "Continued open, fair trade with China and industrial safeguards; below Macron’s protectionism but above Carney’s recent opening.",
+      "Allied rules-based order with stronger European and middle-power networks; not unconditional US primacy.",
+      "Values-based partnerships and concerns about sanctions evasion suggest conditionality, but specific rights tradeoffs are less established.",
+      "Critical-infrastructure resilience and secure networks support targeted restrictions; below Sullivan’s advanced-chip denial emphasis.",
+      "Explicit alliances, international order and diplomacy indicate an institutional preference.",
+      "Chinese sanctions circumvention and regional security risks matter, alongside continued economic partnership.",
+      "Critical democratic orientation inferred; detailed views on China’s domestic arrangements are less directly evidenced.",
+      "Competition and different values coexist with partnership; no strong evidence of cultural fatalism."
+    ],
+    "sourceIds": [
+      "merzVisit",
+      "merzAsia"
+    ]
+  },
+  "figure-49": {
+    "categories": [
+      "Politicians"
+    ],
+    "values": [
+      76,
+      28,
+      66,
+      54,
+      62,
+      -26,
+      78,
+      -58,
+      8
+    ],
+    "confidence": [
+      "H",
+      "M",
+      "M",
+      "M",
+      "L",
+      "M",
+      "M",
+      "M",
+      "L"
+    ],
+    "reasons": [
+      "Strong Taiwan and regional deterrence orientation, below Rubio and Pottinger. Conditional collective-defense language is not an automatic promise to enter every Taiwan conflict.",
+      "Economic-security safeguards coexist with demands for trade access and practical cooperation; far below Trump or Navarro on broad separation.",
+      "US-Japan alliance and regional status quo anchor her approach, more US-aligned than Macron or Carney.",
+      "Explicit concern about Hong Kong and Xinjiang, while continuing dialogue; below Rubio on rights conditionality.",
+      "Economic-security orientation suggests strategic technology controls; objection to Chinese rare-earth curbs is not proof of support for every US chip restriction.",
+      "Alliance coordination and crisis communication coexist with a firm stance; less transactional than Trump or Bessent.",
+      "Chinese military activity near Japan and Taiwan raises serious security concerns; stronger threat assessment than Rudd or Merz.",
+      "Criticism of repression supports a critical placement, without inventing answers on every CCP governance question.",
+      "National conservatism alone does not establish a deep China-West cultural divide; near-center low-confidence estimate."
+    ],
+    "sourceIds": [
+      "takaichiSummit",
+      "takaichiTaiwan"
     ]
   }
 };
