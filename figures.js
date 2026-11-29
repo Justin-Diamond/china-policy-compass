@@ -2,7 +2,7 @@ import {additionalProfiles} from './additional-profiles.js?v=11';
 export {archivedFigures} from './archived-profiles.js?v=11';
 import {questions,axes} from './questions.js?v=29';
 import {sources,auditedProfiles,excludedProfiles as earlierExcluded} from './evidence.js?v=11';
-import {axisEstimates,estimateSources} from './axis-estimates.js?v=11';
+import {axisEstimates,estimateSources} from './axis-estimates.js?v=36';
 export const excludedProfiles=earlierExcluded.filter(p=>!axisEstimates[p.id]);
 const contextSources={...sources,...estimateSources};
 const roster=[...auditedProfiles,...earlierExcluded,...additionalProfiles].filter(p=>axisEstimates[p.id]).sort((a,b)=>Number(a.id.split('-')[1])-Number(b.id.split('-')[1]));

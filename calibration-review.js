@@ -62,9 +62,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": 5,
-        "after": 5,
+        "after": 6,
         "confidence": "L",
-        "reason": "Little basis for a fixed civilizational divide"
+        "reason": "Little basis for a fixed civilizational divide Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -131,9 +131,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -25,
-        "after": -25,
+        "after": -30,
         "confidence": "L",
-        "reason": "Managed coexistence is more plausible than cultural incompatibility"
+        "reason": "Managed coexistence is more plausible than cultural incompatibility Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -200,9 +200,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -20,
-        "after": -20,
+        "after": -24,
         "confidence": "M",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -269,9 +269,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": 25,
-        "after": 25,
+        "after": 30,
         "confidence": "L",
-        "reason": "Low-confidence divide estimate, not nationality-based"
+        "reason": "Low-confidence divide estimate, not nationality-based Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -338,9 +338,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": 25,
-        "after": 25,
+        "after": 30,
         "confidence": "L",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -407,9 +407,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -55,
-        "after": -55,
+        "after": -66,
         "confidence": "L",
-        "reason": "Cross-border practical cooperation suggests limited cultural fatalism"
+        "reason": "Cross-border practical cooperation suggests limited cultural fatalism Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -476,9 +476,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -50,
-        "after": -50,
+        "after": -60,
         "confidence": "L",
-        "reason": "Tentative shared technological ground"
+        "reason": "Tentative shared technological ground Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -545,9 +545,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -20,
-        "after": -20,
+        "after": -24,
         "confidence": "L",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -614,9 +614,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -15,
-        "after": -15,
+        "after": -18,
         "confidence": "L",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -683,9 +683,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -45,
-        "after": -45,
+        "after": -54,
         "confidence": "M",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -752,9 +752,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -28,
-        "after": -28,
+        "after": -34,
         "confidence": "L",
-        "reason": "Economic interdependence favors coexistence"
+        "reason": "Economic interdependence favors coexistence Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -821,9 +821,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -12,
-        "after": -12,
+        "after": -14,
         "confidence": "L",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -890,9 +890,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -18,
-        "after": -18,
+        "after": -22,
         "confidence": "L",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -959,9 +959,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -48,
-        "after": -48,
+        "after": -58,
         "confidence": "L",
-        "reason": "Structural rivalry does not require cultural incompatibility"
+        "reason": "Structural rivalry does not require cultural incompatibility Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1028,9 +1028,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -42,
-        "after": -42,
+        "after": -50,
         "confidence": "L",
-        "reason": "Potential cooperation despite different systems"
+        "reason": "Potential cooperation despite different systems Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1097,9 +1097,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -22,
-        "after": -22,
+        "after": -26,
         "confidence": "M",
-        "reason": "Understanding China enables management despite ideological differences"
+        "reason": "Understanding China enables management despite ideological differences Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1166,9 +1166,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -12,
-        "after": -12,
+        "after": -14,
         "confidence": "L",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1235,9 +1235,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -38,
-        "after": -38,
+        "after": -46,
         "confidence": "M",
-        "reason": "Civilizational difference can coexist with shared interests"
+        "reason": "Civilizational difference can coexist with shared interests Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1304,9 +1304,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -18,
-        "after": -18,
+        "after": -22,
         "confidence": "M",
-        "reason": "Distinct political systems and Chinese traditions coexist with explicit shared-ground diplomacy. System difference alone does not establish an irreconcilable cultural divide."
+        "reason": "Distinct political systems and Chinese traditions coexist with explicit shared-ground diplomacy. System difference alone does not establish an irreconcilable cultural divide. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1373,9 +1373,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -25,
-        "after": -25,
+        "after": -30,
         "confidence": "M",
-        "reason": "Distinct political systems and Chinese traditions coexist with explicit shared-ground diplomacy. System difference alone does not establish an irreconcilable cultural divide."
+        "reason": "Distinct political systems and Chinese traditions coexist with explicit shared-ground diplomacy. System difference alone does not establish an irreconcilable cultural divide. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1442,9 +1442,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -62,
-        "after": -62,
+        "after": -74,
         "confidence": "M",
-        "reason": "People-to-people understanding weighs against cultural fatalism"
+        "reason": "People-to-people understanding weighs against cultural fatalism Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1511,9 +1511,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": 85,
-        "after": 85,
+        "after": 95,
         "confidence": "H",
-        "reason": "Strongest distinct-civilization anchor"
+        "reason": "Strongest distinct-civilization anchor Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1580,9 +1580,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -12,
-        "after": -12,
+        "after": -14,
         "confidence": "L",
-        "reason": "Cultural context matters without necessarily implying an unbridgeable divide"
+        "reason": "Cultural context matters without necessarily implying an unbridgeable divide Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1649,9 +1649,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": 8,
-        "after": 8,
+        "after": 10,
         "confidence": "M",
-        "reason": "Regime criticism is not presumed cultural incompatibility"
+        "reason": "Regime criticism is not presumed cultural incompatibility Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1717,10 +1717,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -25,
-        "after": -38,
+        "before": -38,
+        "after": -46,
         "confidence": "M",
-        "reason": "Explicitly rejects Sinophobia and civilizational-war motives. Political and military competition is not treated as inherent cultural incompatibility."
+        "reason": "Explicitly rejects Sinophobia and civilizational-war motives. Political and military competition is not treated as inherent cultural incompatibility. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1787,9 +1787,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -25,
-        "after": -25,
+        "after": -30,
         "confidence": "L",
-        "reason": "Practical cross-border learning suggests shared ground, with limited explicit cultural-policy evidence."
+        "reason": "Practical cross-border learning suggests shared ground, with limited explicit cultural-policy evidence. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1856,9 +1856,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -32,
-        "after": -32,
+        "after": -38,
         "confidence": "L",
-        "reason": "Support for coexistence weighs against an unbridgeable cultural divide, despite emphasis on different systems."
+        "reason": "Support for coexistence weighs against an unbridgeable cultural divide, despite emphasis on different systems. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1925,9 +1925,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -38,
-        "after": -38,
+        "after": -46,
         "confidence": "L",
-        "reason": "Emphasis on understanding China suggests common ground; a low-confidence estimate rather than a documented cultural doctrine."
+        "reason": "Emphasis on understanding China suggests common ground; a low-confidence estimate rather than a documented cultural doctrine. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -1994,9 +1994,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -42,
-        "after": -42,
+        "after": -50,
         "confidence": "M",
-        "reason": "Cultural, educational and scientific exchange supports shared ground rather than cultural incompatibility."
+        "reason": "Cultural, educational and scientific exchange supports shared ground rather than cultural incompatibility. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -2063,9 +2063,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -28,
-        "after": -28,
+        "after": -34,
         "confidence": "M",
-        "reason": "Different political values do not imply an unbridgeable cultural divide; practical cooperation remains central."
+        "reason": "Different political values do not imply an unbridgeable cultural divide; practical cooperation remains central. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -2132,9 +2132,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": -24,
-        "after": -24,
+        "after": -29,
         "confidence": "M",
-        "reason": "Competition and different values coexist with partnership; no strong evidence of cultural fatalism."
+        "reason": "Competition and different values coexist with partnership; no strong evidence of cultural fatalism. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   },
@@ -2201,9 +2201,9 @@ export const calibrationReview=[
       {
         "axis": "civilization",
         "before": 8,
-        "after": 8,
+        "after": 10,
         "confidence": "L",
-        "reason": "National conservatism alone does not establish a deep China-West cultural divide; near-center low-confidence estimate."
+        "reason": "National conservatism alone does not establish a deep China-West cultural divide; near-center low-confidence estimate. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
       }
     ]
   }

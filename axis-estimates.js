@@ -184,7 +184,7 @@ export const axisEstimates={
       92,
       48,
       5,
-      5
+      6
     ],
     "confidence": [
       "M",
@@ -206,7 +206,7 @@ export const axisEstimates={
       "Strongest bilateral bargaining anchor",
       "Threat language tempered by negotiated accommodation",
       "Low-confidence mixed assessment, not endorsement inferred from praise",
-      "Little basis for a fixed civilizational divide"
+      "Little basis for a fixed civilizational divide Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "trumpnss",
@@ -231,7 +231,7 @@ export const axisEstimates={
       48,
       30,
       -8,
-      -25
+      -30
     ],
     "confidence": [
       "L",
@@ -253,7 +253,7 @@ export const axisEstimates={
       "Negotiation and leverage coexist",
       "Concentration risk without comprehensive decoupling",
       "Weakly evidenced broad governance estimate. Economic performance, engagement, or realist non-interference does not establish approval of one-party rule; keep well short of explicit advocates and critics.",
-      "Managed coexistence is more plausible than cultural incompatibility"
+      "Managed coexistence is more plausible than cultural incompatibility Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "bessent",
@@ -274,7 +274,7 @@ export const axisEstimates={
       35,
       90,
       -88,
-      -20
+      -24
     ],
     "confidence": [
       "H",
@@ -296,7 +296,7 @@ export const axisEstimates={
       "Diplomacy backed by leverage, below Trump's transactional extreme",
       "Systemic rival rather than ordinary competitor",
       "Strongly critical of Party repression",
-      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "rubiohearing",
@@ -317,7 +317,7 @@ export const axisEstimates={
       72,
       70,
       -50,
-      25
+      30
     ],
     "confidence": [
       "M",
@@ -339,7 +339,7 @@ export const axisEstimates={
       "Bargaining-oriented rather than institutionalist",
       "China-focused rivalry inferred from industrial-security framing",
       "Low-confidence critical placement",
-      "Low-confidence divide estimate, not nationality-based"
+      "Low-confidence divide estimate, not nationality-based Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "vance",
@@ -360,7 +360,7 @@ export const axisEstimates={
       78,
       96,
       -85,
-      25
+      30
     ],
     "confidence": [
       "M",
@@ -382,7 +382,7 @@ export const axisEstimates={
       "Tariff pressure and structural concessions",
       "Near the systemic-threat endpoint",
       "Severe criticism of Party governance",
-      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "navarro"
@@ -401,7 +401,7 @@ export const axisEstimates={
       40,
       -45,
       25,
-      -55
+      -66
     ],
     "confidence": [
       "M",
@@ -423,7 +423,7 @@ export const axisEstimates={
       "Personal bargaining rather than institution-led diplomacy",
       "Tentatively manageable economic competitor",
       "Positive performance assessment inferred, not a view on every repression question",
-      "Cross-border practical cooperation suggests limited cultural fatalism"
+      "Cross-border practical cooperation suggests limited cultural fatalism Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "musk",
@@ -443,7 +443,7 @@ export const axisEstimates={
       5,
       -8,
       5,
-      -50
+      -60
     ],
     "confidence": [
       "L",
@@ -465,7 +465,7 @@ export const axisEstimates={
       "Engagement with both governments, little basis for an extreme",
       "Chinese AI capability is a serious commercial challenge; that does not itself establish a systemic military threat assessment. Broad threat estimate remains weak.",
       "Weakly evidenced broad governance estimate. Economic performance, engagement, or realist non-interference does not establish approval of one-party rule; keep well short of explicit advocates and critics.",
-      "Tentative shared technological ground"
+      "Tentative shared technological ground Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "huang"
@@ -484,7 +484,7 @@ export const axisEstimates={
       -38,
       64,
       -72,
-      -20
+      -24
     ],
     "confidence": [
       "H",
@@ -506,7 +506,7 @@ export const axisEstimates={
       "Structured dialogue and alliances rather than tariff bargaining",
       "Systemic competition with room for cooperation",
       "Critical of authoritarian governance",
-      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "bidennss",
@@ -526,7 +526,7 @@ export const axisEstimates={
       -32,
       62,
       -65,
-      -15
+      -18
     ],
     "confidence": [
       "M",
@@ -548,7 +548,7 @@ export const axisEstimates={
       "Institutional management of rivalry",
       "Serious strategic threat with bounded cooperation",
       "Critical placement inferred from democratic-security framing",
-      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "sullivan"
@@ -568,7 +568,7 @@ export const axisEstimates={
       -62,
       58,
       -76,
-      -45
+      -54
     ],
     "confidence": [
       "H",
@@ -590,7 +590,7 @@ export const axisEstimates={
       "Strong dialogue and alliance-coordination anchor",
       "Systemic challenge with cooperation still possible",
       "Critical of repression and authoritarian governance",
-      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "blinken"
@@ -610,7 +610,7 @@ export const axisEstimates={
       -58,
       28,
       -35,
-      -28
+      -34
     ],
     "confidence": [
       "L",
@@ -632,7 +632,7 @@ export const axisEstimates={
       "Institutional economic communication",
       "Manageable risks, well below Navarro's existential framing",
       "Low-confidence criticism rather than a complete domestic theory",
-      "Economic interdependence favors coexistence"
+      "Economic interdependence favors coexistence Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "yellen"
@@ -651,7 +651,7 @@ export const axisEstimates={
       25,
       96,
       -95,
-      -12
+      -14
     ],
     "confidence": [
       "H",
@@ -673,7 +673,7 @@ export const axisEstimates={
       "Pressure-oriented but less transactional than Trump",
       "Near maximum systemic rivalry",
       "Party rule viewed as a central problem",
-      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "victory"
@@ -693,7 +693,7 @@ export const axisEstimates={
       30,
       94,
       -93,
-      -18
+      -22
     ],
     "confidence": [
       "H",
@@ -715,7 +715,7 @@ export const axisEstimates={
       "Coalition pressure more than institution-first accommodation",
       "Systemic rivalry near Pottinger",
       "Strongly critical of Party rule",
-      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "victory"
@@ -734,7 +734,7 @@ export const axisEstimates={
       15,
       88,
       -10,
-      -48
+      -58
     ],
     "confidence": [
       "H",
@@ -756,7 +756,7 @@ export const axisEstimates={
       "Balance-of-power bargaining rather than rights conditionality",
       "Structural security competition is severe",
       "Weakly evidenced broad governance estimate. Economic performance, engagement, or realist non-interference does not establish approval of one-party rule; keep well short of explicit advocates and critics.",
-      "Structural rivalry does not require cultural incompatibility"
+      "Structural rivalry does not require cultural incompatibility Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "mears"
@@ -775,7 +775,7 @@ export const axisEstimates={
       -58,
       38,
       -8,
-      -42
+      -50
     ],
     "confidence": [
       "M",
@@ -797,7 +797,7 @@ export const axisEstimates={
       "Managed coexistence and communication",
       "Severe rivalry risk does not imply maximal containment",
       "Weakly evidenced broad governance estimate. Economic performance, engagement, or realist non-interference does not establish approval of one-party rule; keep well short of explicit advocates and critics.",
-      "Potential cooperation despite different systems"
+      "Potential cooperation despite different systems Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "allison",
@@ -819,7 +819,7 @@ export const axisEstimates={
       -70,
       54,
       -55,
-      -22
+      -26
     ],
     "confidence": [
       "M",
@@ -841,7 +841,7 @@ export const axisEstimates={
       "Strongest managed-competition emphasis among Western policymakers",
       "Serious strategic risk, not inevitable war",
       "Critical of centralized Party control",
-      "Understanding China enables management despite ideological differences"
+      "Understanding China enables management despite ideological differences Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "rudd",
@@ -861,7 +861,7 @@ export const axisEstimates={
       -55,
       62,
       -72,
-      -12
+      -14
     ],
     "confidence": [
       "M",
@@ -883,7 +883,7 @@ export const axisEstimates={
       "Dialogue is necessary to manage enduring rivalry",
       "Persistent broad rivalry, below Pottinger's threat endpoint",
       "Critical of authoritarian tightening",
-      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis."
+      "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "shambaugh",
@@ -904,7 +904,7 @@ export const axisEstimates={
       -72,
       -74,
       58,
-      -38
+      -46
     ],
     "confidence": [
       "H",
@@ -926,7 +926,7 @@ export const axisEstimates={
       "Institutional coexistence rather than coercive bargains",
       "Rejects dominant Western threat framing",
       "Relatively favorable development assessment, below Xi's self-legitimation",
-      "Civilizational difference can coexist with shared interests"
+      "Civilizational difference can coexist with shared interests Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "mahb"
@@ -945,7 +945,7 @@ export const axisEstimates={
       -30,
       -90,
       98,
-      -18
+      -22
     ],
     "confidence": [
       "H",
@@ -967,7 +967,7 @@ export const axisEstimates={
       "Institutional rhetoric alongside coercive bargaining",
       "Rejects framing China as a systemic threat",
       "Strongest affirmative Party-governance anchor",
-      "Distinct political systems and Chinese traditions coexist with explicit shared-ground diplomacy. System difference alone does not establish an irreconcilable cultural divide."
+      "Distinct political systems and Chinese traditions coexist with explicit shared-ground diplomacy. System difference alone does not establish an irreconcilable cultural divide. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "xireport",
@@ -988,7 +988,7 @@ export const axisEstimates={
       -55,
       -88,
       90,
-      -25
+      -30
     ],
     "confidence": [
       "H",
@@ -1010,7 +1010,7 @@ export const axisEstimates={
       "Multilateral diplomacy mixed with forceful bilateral pressure",
       "Rejects systemic-threat narrative",
       "Strong defense of the Party-state model",
-      "Distinct political systems and Chinese traditions coexist with explicit shared-ground diplomacy. System difference alone does not establish an irreconcilable cultural divide."
+      "Distinct political systems and Chinese traditions coexist with explicit shared-ground diplomacy. System difference alone does not establish an irreconcilable cultural divide. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "wangyi"
@@ -1029,7 +1029,7 @@ export const axisEstimates={
       -82,
       -48,
       8,
-      -62
+      -74
     ],
     "confidence": [
       "H",
@@ -1051,7 +1051,7 @@ export const axisEstimates={
       "Strong dialogue and mutual-understanding anchor",
       "Distrust is serious but not destiny",
       "Weakly evidenced broad governance estimate. Economic performance, engagement, or realist non-interference does not establish approval of one-party rule; keep well short of explicit advocates and critics.",
-      "People-to-people understanding weighs against cultural fatalism"
+      "People-to-people understanding weighs against cultural fatalism Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "wangjisi"
@@ -1071,7 +1071,7 @@ export const axisEstimates={
       -22,
       -82,
       96,
-      85
+      95
     ],
     "confidence": [
       "M",
@@ -1093,7 +1093,7 @@ export const axisEstimates={
       "Tentative coexistence preference rather than pure bargaining",
       "Rejects China-as-threat framework",
       "Near strongest affirmative China-model anchor",
-      "Strongest distinct-civilization anchor"
+      "Strongest distinct-civilization anchor Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "zhang"
@@ -1112,7 +1112,7 @@ export const axisEstimates={
       -45,
       -45,
       24,
-      -12
+      -14
     ],
     "confidence": [
       "L",
@@ -1134,7 +1134,7 @@ export const axisEstimates={
       "Tentative cooperative rather than coercive approach",
       "Pushes back against simplistic collapse or threat models",
       "Weakly evidenced broad governance estimate. Economic performance, engagement, or realist non-interference does not establish approval of one-party rule; keep well short of explicit advocates and critics.",
-      "Cultural context matters without necessarily implying an unbridgeable divide"
+      "Cultural context matters without necessarily implying an unbridgeable divide Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "keyu"
@@ -1153,7 +1153,7 @@ export const axisEstimates={
       -20,
       70,
       -98,
-      8
+      10
     ],
     "confidence": [
       "M",
@@ -1175,7 +1175,7 @@ export const axisEstimates={
       "Engagement still useful within rivalry",
       "Authoritarian rivalry and surveillance concerns",
       "Strongest critical Party-governance anchor",
-      "Regime criticism is not presumed cultural incompatibility"
+      "Regime criticism is not presumed cultural incompatibility Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "pei",
@@ -1196,7 +1196,7 @@ export const axisEstimates={
       -42,
       84,
       -72,
-      -38
+      -46
     ],
     "confidence": [
       "H",
@@ -1218,7 +1218,7 @@ export const axisEstimates={
       "Coalition coordination suggests an institutional preference over Trump-style bilateral bargains.",
       "China is presented as a major strategic competitor requiring a coordinated response.",
       "Critical liberal assessment of Party governance; precise domestic questionnaire responses remain unknown.",
-      "Explicitly rejects Sinophobia and civilizational-war motives. Political and military competition is not treated as inherent cultural incompatibility."
+      "Explicitly rejects Sinophobia and civilizational-war motives. Political and military competition is not treated as inherent cultural incompatibility. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "noahContain",
@@ -1241,7 +1241,7 @@ export const axisEstimates={
       -40,
       12,
       5,
-      -25
+      -30
     ],
     "confidence": [
       "L",
@@ -1263,7 +1263,7 @@ export const axisEstimates={
       "His own framework calls for coordinated government action and allied collaboration. Supports an institutional lean on economic policy; broader military diplomacy remains less evidenced.",
       "Significant industrial and security risks can be managed; not evidence of a comprehensive existential threat view.",
       "Analysis of Chinese industrial success is not endorsement of one-party governance; weak directional estimate.",
-      "Practical cross-border learning suggests shared ground, with limited explicit cultural-policy evidence."
+      "Practical cross-border learning suggests shared ground, with limited explicit cultural-policy evidence. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "chanRisk",
@@ -1285,7 +1285,7 @@ export const axisEstimates={
       -48,
       -82,
       78,
-      -32
+      -38
     ],
     "confidence": [
       "H",
@@ -1307,7 +1307,7 @@ export const axisEstimates={
       "Coexistence suggests institutional accommodation, though a complete diplomatic doctrine is not documented.",
       "Strongly disputes dominant China-threat narratives; not an independent validation of those disputed claims.",
       "Retained: in his own interview he explicitly describes the CCP governing system as admirable and impressive. Favorable but below Zhang’s systematic China-model advocacy; not independent verification of his claims.",
-      "Support for coexistence weighs against an unbridgeable cultural divide, despite emphasis on different systems."
+      "Support for coexistence weighs against an unbridgeable cultural divide, despite emphasis on different systems. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "bertrandOrder",
@@ -1327,7 +1327,7 @@ export const axisEstimates={
       -48,
       56,
       -48,
-      -38
+      -46
     ],
     "confidence": [
       "M",
@@ -1349,7 +1349,7 @@ export const axisEstimates={
       "Provisional preference for coordinated policy and detailed institutional implementation over personal bargaining.",
       "Serious strategic-technology competition in his own framing; below explicit systemic-threat hardliners.",
       "Tentatively critical of Party rule, but specific domestic-governance beliefs are less evidenced than technology policy.",
-      "Emphasis on understanding China suggests common ground; a low-confidence estimate rather than a documented cultural doctrine."
+      "Emphasis on understanding China suggests common ground; a low-confidence estimate rather than a documented cultural doctrine. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "schneiderChips",
@@ -1371,7 +1371,7 @@ export const axisEstimates={
       -62,
       12,
       -28,
-      -42
+      -50
     ],
     "confidence": [
       "M",
@@ -1393,7 +1393,7 @@ export const axisEstimates={
       "Structured bilateral dialogues and multilateral governance; more institutional than Trump or Bessent.",
       "Security problems treated as manageable alongside partnership; weaker evidence on a comprehensive military threat doctrine.",
       "Democratic orientation suggests a critical lean, but partnership is not evidence of approving CCP rule.",
-      "Cultural, educational and scientific exchange supports shared ground rather than cultural incompatibility."
+      "Cultural, educational and scientific exchange supports shared ground rather than cultural incompatibility. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "carneyTrade",
@@ -1413,7 +1413,7 @@ export const axisEstimates={
       -58,
       34,
       -46,
-      -28
+      -34
     ],
     "confidence": [
       "M",
@@ -1435,7 +1435,7 @@ export const axisEstimates={
       "Multilateral order and sustained dialogue outweigh personal bargaining, despite willingness to use economic leverage.",
       "Dependencies and coercion present significant risks, but are not framed as reasons for total decoupling.",
       "Explicit value differences suggest criticism of Party governance; precise domestic-policy positions remain uncertain.",
-      "Different political values do not imply an unbridgeable cultural divide; practical cooperation remains central."
+      "Different political values do not imply an unbridgeable cultural divide; practical cooperation remains central. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "macronGreece",
@@ -1456,7 +1456,7 @@ export const axisEstimates={
       -54,
       46,
       -48,
-      -24
+      -29
     ],
     "confidence": [
       "M",
@@ -1478,7 +1478,7 @@ export const axisEstimates={
       "Explicit alliances, international order and diplomacy indicate an institutional preference.",
       "Chinese sanctions circumvention and regional security risks matter, alongside continued economic partnership.",
       "Critical democratic orientation inferred; detailed views on China’s domestic arrangements are less directly evidenced.",
-      "Competition and different values coexist with partnership; no strong evidence of cultural fatalism."
+      "Competition and different values coexist with partnership; no strong evidence of cultural fatalism. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "merzVisit",
@@ -1498,7 +1498,7 @@ export const axisEstimates={
       -26,
       78,
       -58,
-      8
+      10
     ],
     "confidence": [
       "H",
@@ -1520,7 +1520,7 @@ export const axisEstimates={
       "Alliance coordination and crisis communication coexist with a firm stance; less transactional than Trump or Bessent.",
       "Chinese military activity near Japan and Taiwan raises serious security concerns; stronger threat assessment than Rudd or Merz.",
       "Criticism of repression supports a critical placement, without inventing answers on every CCP governance question.",
-      "National conservatism alone does not establish a deep China-West cultural divide; near-center low-confidence estimate."
+      "National conservatism alone does not establish a deep China-West cultural divide; near-center low-confidence estimate. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
     ],
     "sourceIds": [
       "takaichiSummit",
