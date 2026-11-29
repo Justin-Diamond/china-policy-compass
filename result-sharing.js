@@ -18,34 +18,43 @@ export async function saveImage(kind,data,toast){try{const canvas=drawImage(kind
 
 const homepage='https://justin-diamond.github.io/china-policy-compass/';
 export function drawShareCard(d){
- const canvas=document.createElement('canvas');canvas.width=1200;canvas.height=630;const g=canvas.getContext('2d');
+ const canvas=document.createElement('canvas');canvas.width=1600;canvas.height=1100;const g=canvas.getContext('2d');
  const rect=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
  const text=(s,x,y,size,color=ink,bold=false,family='Arial',align='left')=>{g.fillStyle=color;g.font=(bold?'bold ':'')+size+'px '+family;g.textAlign=align;g.fillText(String(s),x,y);};
  const line=(x,y,x2,y2,color)=>{g.beginPath();g.strokeStyle=color;g.lineWidth=1.5;g.moveTo(x,y);g.lineTo(x2,y2);g.stroke()};
  const fit=(s,x,y,w,size,color=ink,family='Arial')=>{g.font='bold '+size+'px '+family;while(g.measureText(s).width>w&&size>18){size--;g.font='bold '+size+'px '+family;}text(s,x,y,size,color,true,family)};
  const wrap=(s,w,size)=>{g.font='bold '+size+'px Georgia';let rows=[],row='';for(const word of s.split(' ')){if(row&&g.measureText(row+' '+word).width>w){rows.push(row);row=word;}else row+=(row?' ':'')+word;}if(row)rows.push(row);return rows;};
- rect(0,0,1200,630,'#fff9e9');rect(0,0,1200,14,red);
+ rect(0,0,1600,1100,'#fff9e9');rect(0,0,1600,14,red);
  text('MY CHINA POLICY COMPASS',60,65,24,red,true);const family=d.classification?.family;const color=d.families?.[family]?.color||muted;
  text((d.families?.[family]?.name||'POLICY PROFILE').toUpperCase(),60,120,23,color,true);
- let name=d.classification?.name||'Incomplete profile',size=65,rows=wrap(name,590,size);while(rows.length>2&&size>32){size-=2;rows=wrap(name,590,size);}rows.forEach((r,i)=>fit(r,60,190+i*(size+5),590,size,ink,'Georgia'));
- line(60,280,650,280,'#d7c6aa');text('CLOSEST MATCH',60,320,21,muted,true);
- if(d.first){fit(d.first.name,60,380,590,52);text(d.first.match.percent+'% similarity',60,435,40,color,true);}
+ let name=d.classification?.name||'Incomplete profile',size=65,rows=wrap(name,510,size);while(rows.length>2&&size>32){size-=2;rows=wrap(name,510,size);}rows.forEach((r,i)=>fit(r,60,190+i*(size+5),510,size,ink,'Georgia'));
+ line(60,280,570,280,'#d7c6aa');text('CLOSEST MATCH',60,320,21,muted,true);
+ if(d.first){fit(d.first.name,60,380,510,52);text(d.first.match.percent+'% similarity',60,435,40,color,true);}
  else{text('Not enough answers for comparison',60,380,27,muted,true);}
- const L=745,T=105,S=375;
+ const L=650,T=105,S=850;
  for(const [x,y,col] of [[0,0,'#fff2bf'],[S/2,0,'#deebfb'],[0,S/2,'#f8dddd'],[S/2,S/2,'#e0eedf']])rect(L+x,T+y,S/2,S/2,col);
  for(let i=0;i<=10;i++){line(L+i*S/10,T,L+i*S/10,T+S,i===5?'#8f7e6b':'#d9d0c4');line(L,T+i*S/10,L+S,T+i*S/10,i===5?'#8f7e6b':'#d9d0c4');}
  text('PROTECTIONIST',L+S/2,T-13,17,muted,true,'Arial','center');text('GLOBALIST',L+S/2,T+S+23,17,muted,true,'Arial','center');
  g.save();g.translate(L-15,T+S/2);g.rotate(-Math.PI/2);text('DOVISH',0,0,17,muted,true,'Arial','center');g.restore();g.save();g.translate(L+S+24,T+S/2);g.rotate(Math.PI/2);text('HAWKISH',0,0,17,muted,true,'Arial','center');g.restore();
+ const px=v=>L+S*(.5+.43*v/100),py=v=>T+S*(.5-.43*v/100);
+ const points=(d.figures||[]).filter(f=>Number.isFinite(f.scores.security?.value)&&Number.isFinite(f.scores.economy?.value)).map(f=>({name:f.name,x:px(f.scores.security.value),y:py(f.scores.economy.value)}));
+ const used=points.map(p=>({x:p.x-9,y:p.y-9,w:18,h:18}));
+ if(Number.isFinite(d.scores.security?.value)&&Number.isFinite(d.scores.economy?.value)){const x=px(d.scores.security.value),y=py(d.scores.economy.value);used.push({x:x-70,y:y-25,w:140,h:50});}
+ for(const p of points){g.beginPath();g.arc(p.x,p.y,6,0,Math.PI*2);g.fillStyle=muted;g.fill();}
+ for(const p of points){g.font='17px Arial';const w=g.measureText(p.name).width+10,h=24;let spot=null;
+ for(let distance=16;distance<=850&&!spot;distance+=16){for(const [dx,dy] of [[distance,-12],[-distance-w,-12],[-w/2,distance],[-w/2,-distance-h],[distance,distance],[-distance-w,-distance-h],[distance,-distance-h],[-distance-w,distance]]){const x=p.x+dx,y=p.y+dy;if(x>L+5&&x+w<L+S-5&&y>T+5&&y+h<T+S-5&&!used.some(r=>x<r.x+r.w+3&&x+w+3>r.x&&y<r.y+r.h+3&&y+h+3>r.y)){spot={x,y,w,h};break;}}}
+ if(spot){used.push(spot);line(p.x,p.y,spot.x+w/2,spot.y+h/2,'#a99c8b');rect(spot.x,spot.y,w,h,'#fffdf8');text(p.name,spot.x+5,spot.y+18,17,ink);}else{text(p.name,p.x+10,p.y-12,17,ink);}
+ }
  const u=d.scores.security?.value,v=d.scores.economy?.value;if(Number.isFinite(u)&&Number.isFinite(v)){const x=L+S*(.5+.43*u/100),y=T+S*(.5-.43*v/100);g.beginPath();g.arc(x,y,19,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();g.beginPath();g.arc(x,y,11,0,Math.PI*2);g.fillStyle=ink;g.fill();text('YOU',x> L+S-80?x-24:x+24,y+6,20,ink,true,'Arial',x>L+S-80?'right':'left');}
- const module=3,qrSize=appQR.length*module,qx=60,qy=487;
+ const module=3,qrSize=appQR.length*module,qx=60,qy=610;
  rect(qx,qy,qrSize,qrSize,'#ffffff');
  appQR.forEach((row,y)=>{for(let x=0;x<row.length;x++)if(row[x]==='1')rect(qx+x*module,qy+y*module,module,module,'#000000');});
- text('WHERE DO YOU STAND ON CHINA?',215,548,26,red,true);
- text(homepage.replace('https://',''),215,584,25,ink);
+ text('WHERE DO YOU STAND ON CHINA?',60,550,24,red,true);
+ text(homepage.replace('https://',''),60,585,21,ink);
  return canvas;
 }
 export function prepareShareCard(d){return new Promise(resolve=>{try{drawShareCard(d).toBlob(blob=>resolve(blob?new File([blob],'my-china-policy-compass.png',{type:'image/png'}):null),'image/png');}catch{resolve(null);}});}
-export async function shareCard(filePromise,toast){const file=await filePromise;const data={title:'My China Policy Compass',text:'Where do you stand on China? Take the quiz:',url:homepage};if(file&&navigator.canShare?.({...data,files:[file]})){try{await navigator.share({...data,files:[file]});return;}catch(e){if(e.name==='AbortError')return;}}
+export async function shareCard(filePromise,toast){const file=await filePromise;const data={title:'My China Policy Compass'};if(file&&navigator.canShare?.({...data,files:[file]})){try{await navigator.share({...data,files:[file]});return;}catch(e){if(e.name==='AbortError')return;}}
  if(file){const u=URL.createObjectURL(file),a=document.createElement('a');a.href=u;a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000);}
- try{await navigator.clipboard.writeText(homepage);toast(file?'Image downloaded. Quiz link copied.':'Quiz link copied.');}catch{window.prompt('Copy the quiz link:',homepage);}
+ toast(file?'Image downloaded.':'Unable to create image. Please try again.');
 }

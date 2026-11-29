@@ -2,7 +2,7 @@ import {prominentFigureIds,selectMapFigures} from './figure-selection.js?v=12';
 import {axes,questions as allQuestions,questionsForMode,shortQuestionIds,sections,choices} from './questions.js?v=29';
 import {figures,excludedProfiles,archivedFigures} from './figures.js?v=36';
 import {score,classify,families,subtypes,rankFigures,rankAxisProfiles,questionMatches,agreement,validAnswers} from './scoring.js?v=29';
-import {encodeResult,decodeResult,saveImage,shareResult,shareCard,prepareShareCard} from './result-sharing.js?v=38';
+import {encodeResult,decodeResult,saveImage,shareResult,shareCard,prepareShareCard} from './result-sharing.js?v=41';
 import {icon} from './icons.js?v=12';
 import {portraits} from './portraits.js?v=12';
 let mode=50,questions=questionsForMode(50);
@@ -92,7 +92,7 @@ function results(snapshot=null){if(!snapshot&&!completed()){main.innerHTML=`<sec
  document.querySelector('#share-result').onclick=()=>shareCard(cardFile,toast);
  document.querySelector('#copy').onclick=()=>shareResult(link(),toast,false);
  const imageData=()=>({scores:s,axes,mode:resultMode,classification:c,first,last,mapX,mapY,figures:selectMapFigures(profiles,mapScope,mapGroup),families,classify});
- const cardFile=prepareShareCard(imageData());
+ const cardFile=prepareShareCard({...imageData(),figures:profiles});
  for(const kind of ['map','axes','matches'])document.querySelector('#export-'+kind)?.addEventListener('click',()=>saveImage(kind,imageData(),toast));
  const retake=()=>restartQuiz('home');
  document.querySelector('#reset')?.addEventListener('click',retake);document.querySelector('#retake')?.addEventListener('click',retake);
