@@ -6,7 +6,7 @@ Macron moved down-left of Bessent; Rudd and Merz moved toward greater economic i
 
 | Axis | Before | After | Confidence | Reason |
 |---|---:|---:|---|---|
-| security | -12 | -30 | M | Engagement lean: reluctance to fight over Taiwan independence and willingness to negotiate security commitments receive greater weight than military leverage. Slightly more engagement-oriented than Bessent (-26), but less than Allison (-32) and Macron (-34). This is an editorial estimate, not a consistently dovish doctrine. |
+| security | -12 | -30 | M | Engagement lean: reluctance to fight over Taiwan independence and willingness to negotiate security commitments receive greater weight than military leverage. Slightly more engagement-oriented than Bessent (-26), but less than Allison (-32) and Macron (-38). This is an editorial estimate, not a consistently dovish doctrine. |
 | economy | 68 | 68 | M | Broad tariffs, below Navarro's decoupling endpoint |
 | order | 35 | 35 | M | US advantage but less alliance-centered than Biden |
 | values | -15 | -15 | L | Rights subordinated to bargaining, unlike Rubio |
@@ -412,7 +412,7 @@ Macron moved down-left of Bessent; Rudd and Merz moved toward greater economic i
 
 | Axis | Before | After | Confidence | Reason |
 |---|---:|---:|---|---|
-| security | -6 | -34 | M | Strategic autonomy, sustained dialogue and resistance to joining a US-led confrontation support an engagement lean slightly beyond Bessent. Indo-Pacific security commitments keep this well short of accommodationist extremes. |
+| security | -34 | -38 | M | Strategic autonomy, sustained dialogue and reluctance to join a US-led confrontation support a clearer engagement lean. Slightly more engagement-oriented than Trump (-30) and Bessent (-26); Indo-Pacific security commitments keep this well short of accommodationist extremes. |
 | economy | 32 | 18 | M | European preferences and selective EV safeguards coexist with opposition to broad tariffs and decoupling. Modestly protectionist, below Bessent and substantially below Trump. |
 | order | -48 | -48 | H | Explicit European strategic autonomy from both the US and China; substantially less US-primacy-oriented than Merz or Biden. |
 | values | 42 | 42 | M | Democratic differences and rights concerns coexist with engagement; less conditional than Rubio’s pressure orientation. |

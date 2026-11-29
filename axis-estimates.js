@@ -198,7 +198,7 @@ export const axisEstimates={
       "L"
     ],
     "reasons": [
-      "Engagement lean: reluctance to fight over Taiwan independence and willingness to negotiate security commitments receive greater weight than military leverage. Slightly more engagement-oriented than Bessent (-26), but less than Allison (-32) and Macron (-34). This is an editorial estimate, not a consistently dovish doctrine.",
+      "Engagement lean: reluctance to fight over Taiwan independence and willingness to negotiate security commitments receive greater weight than military leverage. Slightly more engagement-oriented than Bessent (-26), but less than Allison (-32) and Macron (-38). This is an editorial estimate, not a consistently dovish doctrine.",
       "Broad tariffs, below Navarro's decoupling endpoint",
       "US advantage but less alliance-centered than Biden",
       "Rights subordinated to bargaining, unlike Rubio",
@@ -1405,7 +1405,7 @@ export const axisEstimates={
       "Politicians"
     ],
     "values": [
-      -34,
+      -38,
       18,
       -48,
       42,
@@ -1427,7 +1427,7 @@ export const axisEstimates={
       "M"
     ],
     "reasons": [
-      "Strategic autonomy, sustained dialogue and resistance to joining a US-led confrontation support an engagement lean slightly beyond Bessent. Indo-Pacific security commitments keep this well short of accommodationist extremes.",
+      "Strategic autonomy, sustained dialogue and reluctance to join a US-led confrontation support a clearer engagement lean. Slightly more engagement-oriented than Trump (-30) and Bessent (-26); Indo-Pacific security commitments keep this well short of accommodationist extremes.",
       "European preferences and selective EV safeguards coexist with opposition to broad tariffs and decoupling. Modestly protectionist, below Bessent and substantially below Trump.",
       "Explicit European strategic autonomy from both the US and China; substantially less US-primacy-oriented than Merz or Biden.",
       "Democratic differences and rights concerns coexist with engagement; less conditional than Rubio’s pressure orientation.",

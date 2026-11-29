@@ -1,10 +1,10 @@
-import {prominentFigureIds,selectMapFigures} from './figure-selection.js?v=10';
-import {axes,questions as allQuestions,questionsForMode,shortQuestionIds,sections,choices} from './questions.js?v=10';
-import {figures,excludedProfiles,archivedFigures} from './figures.js?v=10';
-import {score,classify,families,subtypes,rankFigures,rankAxisProfiles,questionMatches,agreement,validAnswers} from './scoring.js?v=10';
-import {calibrationReview} from './calibration-review.js?v=10';
-import {icon} from './icons.js?v=10';
-import {portraits} from './portraits.js?v=10';
+import {prominentFigureIds,selectMapFigures} from './figure-selection.js?v=11';
+import {axes,questions as allQuestions,questionsForMode,shortQuestionIds,sections,choices} from './questions.js?v=11';
+import {figures,excludedProfiles,archivedFigures} from './figures.js?v=11';
+import {score,classify,families,subtypes,rankFigures,rankAxisProfiles,questionMatches,agreement,validAnswers} from './scoring.js?v=11';
+import {calibrationReview} from './calibration-review.js?v=11';
+import {icon} from './icons.js?v=11';
+import {portraits} from './portraits.js?v=11';
 let mode=50,questions=questionsForMode(50);
 const main=document.querySelector('#main'),dialog=document.querySelector('#profile');
 const storageKey='china-compass-v1';
@@ -85,7 +85,7 @@ function results(){if(!completed()){main.innerHTML=`<section class="page-head"><
 }
 
 // Configure a verified publication domain in data/config.js to enable Substack's native email form.
-async function renderSubscribe(){const {config}=await import('./config.js?v=10');const box=document.querySelector('#subscribe-box');if(!box)return;if(config.publicationUrl){const url=new URL(config.publicationUrl);box.innerHTML=`<h3>Subscribe</h3><a class="button primary" href="${esc(url.origin)}/subscribe" target="_blank" rel="noopener noreferrer">Subscribe on Substack ↗</a><p class="small muted">Signup opens on Substack. Your quiz answers stay here.</p>`;}else{box.innerHTML=`<p class="eyebrow">JUSTIN DIAMOND ON SUBSTACK</p><h3>A fresh perspective<br>in your inbox.</h3><p>Open Justin’s Substack profile to find his publication and subscribe with your email.</p><a class="button primary" href="${esc(config.profileUrl)}" target="_blank" rel="noopener noreferrer">Visit @justindiamondhq</a><p class="small muted">Subscription is completed on Substack.</p>`;}}
+async function renderSubscribe(){const {config}=await import('./config.js?v=11');const box=document.querySelector('#subscribe-box');if(!box)return;if(config.publicationUrl){const url=new URL(config.publicationUrl);box.innerHTML=`<h3>Subscribe</h3><a class="button primary" href="${esc(url.origin)}/subscribe" target="_blank" rel="noopener noreferrer">Subscribe on Substack ↗</a><p class="small muted">Signup opens on Substack. Your quiz answers stay here.</p>`;}else{box.innerHTML=`<p class="eyebrow">JUSTIN DIAMOND ON SUBSTACK</p><h3>A fresh perspective<br>in your inbox.</h3><p>Open Justin’s Substack profile to find his publication and subscribe with your email.</p><a class="button primary" href="${esc(config.profileUrl)}" target="_blank" rel="noopener noreferrer">Visit @justindiamondhq</a><p class="small muted">Subscription is completed on Substack.</p>`;}}
 function explore(){main.innerHTML=`<section class="page-head"><h1>Explore the figures</h1><p>Choose any two axes. Select a person to inspect their estimates and reasoning.</p></section><section class="explorer"><div class="filter-bar"><label>Find a figure<input id="search" type="search" placeholder="Name or role"></label></div><div class="explore-grid"><div class="panel" id="explore-map"></div><div class="figure-list" id="figure-list"></div></div><p class="interpretation-note">The security axis measures preferences for US policy toward China. Opposition to US containment does not imply opposition to Chinese military coercion. Each occupation filter can include people with more than one role.</p></section>`;document.querySelector('#search').addEventListener('input',filterFigures);filterFigures();}
 function filterFigures(){const query=document.querySelector('#search').value.toLowerCase();const searched=profiles.filter(f=>(f.name+' '+f.role).toLowerCase().includes(query)),filtered=selectMapFigures(searched,mapScope,mapGroup);document.querySelector('#explore-map').innerHTML=mapHTML(searched,completed()?score(answers,questions):null);document.querySelector('#figure-list').innerHTML=filtered.length?filtered.map(f=>`<button class="figure-row" data-profile="${f.id}">${photo(f)}<span><strong>${f.name}</strong><small>${classify(f.scores).name}</small><small>${axes.find(a=>a.id===mapX).name}: ${f.scores[mapX].value} · ${axes.find(a=>a.id===mapY).name}: ${f.scores[mapY].value}</small></span><span class="row-mark">+</span></button>`).join(''):'<p class="empty">No matching figures.</p>';bindProfiles();}
 function openProfile(id){const f=profiles.find(x=>x.id===id);if(!f)return;const c=classify(f.scores),portrait=portraits[f.id],match=agreement(answers,f.answers,questions);

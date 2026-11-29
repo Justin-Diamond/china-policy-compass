@@ -8,7 +8,7 @@ export const calibrationReview=[
         "before": -12,
         "after": -30,
         "confidence": "M",
-        "reason": "Engagement lean: reluctance to fight over Taiwan independence and willingness to negotiate security commitments receive greater weight than military leverage. Slightly more engagement-oriented than Bessent (-26), but less than Allison (-32) and Macron (-34). This is an editorial estimate, not a consistently dovish doctrine."
+        "reason": "Engagement lean: reluctance to fight over Taiwan independence and willingness to negotiate security commitments receive greater weight than military leverage. Slightly more engagement-oriented than Bessent (-26), but less than Allison (-32) and Macron (-38). This is an editorial estimate, not a consistently dovish doctrine."
       },
       {
         "axis": "economy",
@@ -2006,10 +2006,10 @@ export const calibrationReview=[
     "axes": [
       {
         "axis": "security",
-        "before": -6,
-        "after": -34,
+        "before": -34,
+        "after": -38,
         "confidence": "M",
-        "reason": "Strategic autonomy, sustained dialogue and resistance to joining a US-led confrontation support an engagement lean slightly beyond Bessent. Indo-Pacific security commitments keep this well short of accommodationist extremes."
+        "reason": "Strategic autonomy, sustained dialogue and reluctance to join a US-led confrontation support a clearer engagement lean. Slightly more engagement-oriented than Trump (-30) and Bessent (-26); Indo-Pacific security commitments keep this well short of accommodationist extremes."
       },
       {
         "axis": "economy",
