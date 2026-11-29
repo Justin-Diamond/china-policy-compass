@@ -1,12 +1,12 @@
 # Comparative calibration and commentator review
 
-Macron moved down-left of Bessent; Rudd and Merz moved toward greater economic integration. Shambaugh retained with lower economic confidence. Trump and Bessent unchanged. All four commentators rechecked against their own statements; guest answers are not attributed to interviewers. Exact numbers remain editorial judgments.
+Macron moved down-left of Bessent; Rudd and Merz moved toward greater economic integration. Shambaugh retained with lower economic confidence. Trump now sits slightly to the engagement side of Bessent. All four commentators rechecked against their own statements; guest answers are not attributed to interviewers. Exact numbers remain editorial judgments.
 
 ## Donald Trump
 
 | Axis | Before | After | Confidence | Reason |
 |---|---:|---:|---|---|
-| security | -12 | -12 | M | Slight engagement lean: 2026 Taiwan remarks resist a war over independence and treat arms sales as negotiable. Deterrence and military leverage remain counterweights, so this is a near-center estimate rather than a consistently dovish doctrine; more confrontational than Allison and Bessent, less than Rudd |
+| security | -12 | -30 | M | Engagement lean: reluctance to fight over Taiwan independence and willingness to negotiate security commitments receive greater weight than military leverage. Slightly more engagement-oriented than Bessent (-26), but less than Allison (-32) and Macron (-34). This is an editorial estimate, not a consistently dovish doctrine. |
 | economy | 68 | 68 | M | Broad tariffs, below Navarro's decoupling endpoint |
 | order | 35 | 35 | M | US advantage but less alliance-centered than Biden |
 | values | -15 | -15 | L | Rights subordinated to bargaining, unlike Rubio |
@@ -20,7 +20,7 @@ Macron moved down-left of Bessent; Rudd and Merz moved toward greater economic i
 
 | Axis | Before | After | Confidence | Reason |
 |---|---:|---:|---|---|
-| security | -26 | -26 | L | Engagement inferred from bilateral negotiation and joint risk management, not an established military doctrine. Between Trump and Allison; substantially less accommodating than Mahbubani. |
+| security | -26 | -26 | L | Engagement inferred from bilateral negotiation and joint risk management, not an established military doctrine. Slightly less engagement-oriented than Trump; substantially less accommodating than Mahbubani. |
 | economy | 25 | 25 | M | De-risking and negotiated commerce, far below Navarro |
 | order | 40 | 40 | M | Dollar-centered order, without treating every institution as essential |
 | values | -10 | -10 | M | Tentatively prioritizes economic management over conditionality |

@@ -6,9 +6,9 @@ export const calibrationReview=[
       {
         "axis": "security",
         "before": -12,
-        "after": -12,
+        "after": -30,
         "confidence": "M",
-        "reason": "Slight engagement lean: 2026 Taiwan remarks resist a war over independence and treat arms sales as negotiable. Deterrence and military leverage remain counterweights, so this is a near-center estimate rather than a consistently dovish doctrine; more confrontational than Allison and Bessent, less than Rudd"
+        "reason": "Engagement lean: reluctance to fight over Taiwan independence and willingness to negotiate security commitments receive greater weight than military leverage. Slightly more engagement-oriented than Bessent (-26), but less than Allison (-32) and Macron (-34). This is an editorial estimate, not a consistently dovish doctrine."
       },
       {
         "axis": "economy",
@@ -77,7 +77,7 @@ export const calibrationReview=[
         "before": -26,
         "after": -26,
         "confidence": "L",
-        "reason": "Engagement inferred from bilateral negotiation and joint risk management, not an established military doctrine. Between Trump and Allison; substantially less accommodating than Mahbubani."
+        "reason": "Engagement inferred from bilateral negotiation and joint risk management, not an established military doctrine. Slightly less engagement-oriented than Trump; substantially less accommodating than Mahbubani."
       },
       {
         "axis": "economy",

@@ -176,7 +176,7 @@ export const axisEstimates={
       "Politicians"
     ],
     "values": [
-      -12,
+      -30,
       68,
       35,
       -15,
@@ -198,7 +198,7 @@ export const axisEstimates={
       "L"
     ],
     "reasons": [
-      "Slight engagement lean: 2026 Taiwan remarks resist a war over independence and treat arms sales as negotiable. Deterrence and military leverage remain counterweights, so this is a near-center estimate rather than a consistently dovish doctrine; more confrontational than Allison and Bessent, less than Rudd",
+      "Engagement lean: reluctance to fight over Taiwan independence and willingness to negotiate security commitments receive greater weight than military leverage. Slightly more engagement-oriented than Bessent (-26), but less than Allison (-32) and Macron (-34). This is an editorial estimate, not a consistently dovish doctrine.",
       "Broad tariffs, below Navarro's decoupling endpoint",
       "US advantage but less alliance-centered than Biden",
       "Rights subordinated to bargaining, unlike Rubio",
@@ -245,7 +245,7 @@ export const axisEstimates={
       "L"
     ],
     "reasons": [
-      "Engagement inferred from bilateral negotiation and joint risk management, not an established military doctrine. Between Trump and Allison; substantially less accommodating than Mahbubani.",
+      "Engagement inferred from bilateral negotiation and joint risk management, not an established military doctrine. Slightly less engagement-oriented than Trump; substantially less accommodating than Mahbubani.",
       "De-risking and negotiated commerce, far below Navarro",
       "Dollar-centered order, without treating every institution as essential",
       "Tentatively prioritizes economic management over conditionality",

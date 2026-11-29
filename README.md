@@ -56,3 +56,5 @@ Current update: 32 profiles. Vance security +48; Rudd is +35. Broad commerce pre
 Roster update: Tanner Greer archived; Mark Carney, Emmanuel Macron, Friedrich Merz and Sanae Takaichi added. Trump and Bessent remain engagement/protectionist on the same scale used by every figure and user.
 
 Latest review: Macron (-34, +18), Bessent unchanged (-26, +25), Rudd (+35, -40), Merz (+26, -30), Shambaugh (+36, -8). Four commentator profiles checked against direct statements; see CALIBRATION_REVIEW.md for individual revisions.
+
+The map defaults to 16 prominent figures across professions. Choose All figures for the complete 32-person roster. Quiz comparisons always use all 32. Root files are authoritative; the source ZIP is the prior development snapshot.
