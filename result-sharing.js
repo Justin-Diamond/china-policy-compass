@@ -17,6 +17,21 @@ line(65,H-250,1335,H-250);text('Discover your China policy worldview',65,H-164,3
 export async function saveImage(kind,data,toast){try{const canvas=drawImage(kind,data);const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw Error('Image unavailable');const file=new File([blob],'china-policy-compass-'+kind+'.png',{type:'image/png'});if(navigator.canShare?.({files:[file]})&&/iPhone|iPad|Android/i.test(navigator.userAgent)){try{await navigator.share({files:[file],title:'China Policy Compass'});return;}catch(e){if(e.name==='AbortError')return;}}const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);toast('PNG ready to save.');}catch{toast('Unable to export image on this browser.');}}
 
 const homepage='https://justin-diamond.github.io/china-policy-compass/';
+// Reserve the full YOU marker/label and portrait borders before placing faces.
+export function layoutSharePortraits(points,{left,top,size,radius=31,userBox=null}){
+ const placed=[];
+ const fits=(x,y)=>x-radius>=left+4&&x+radius<=left+size-4&&y-radius>=top+4&&y+radius<=top+size-4
+  &&!placed.some(q=>Math.hypot(q.x-x,q.y-y)<radius*2+8)
+  &&!(userBox&&x+radius+8>userBox.x&&x-radius-8<userBox.x+userBox.w&&y+radius+8>userBox.y&&y-radius-8<userBox.y+userBox.h);
+ for(const p of points){let spot=null;
+  for(let distance=0;distance<=size&&!spot;distance+=12){const steps=distance?24:1;for(let i=0;i<steps;i++){const angle=i*Math.PI*2/steps,x=p.x+Math.cos(angle)*distance,y=p.y+Math.sin(angle)*distance;if(fits(x,y)){spot={x,y};break;}}}
+  // Exhaustive fallback finds clear space rather than putting a face back under YOU.
+  if(!spot){let best=Infinity;for(let y=top+radius+4;y<=top+size-radius-4;y+=8)for(let x=left+radius+4;x<=left+size-radius-4;x+=8){const distance=Math.hypot(x-p.x,y-p.y);if(distance<best&&fits(x,y)){spot={x,y};best=distance;}}}
+  if(!spot)throw Error('No clear space for share portrait');
+  placed.push({...spot,id:p.id});
+ }
+ return placed;
+}
 export function drawShareCard(d){
  const canvas=document.createElement('canvas');canvas.width=1600;canvas.height=1100;const g=canvas.getContext('2d');
  const rect=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
@@ -38,24 +53,21 @@ export function drawShareCard(d){
  g.save();g.translate(L-15,T+S/2);g.rotate(-Math.PI/2);text('DOVISH',0,0,17,muted,true,'Arial','center');g.restore();g.save();g.translate(L+S+24,T+S/2);g.rotate(Math.PI/2);text('HAWKISH',0,0,17,muted,true,'Arial','center');g.restore();
  const px=v=>L+S*(.5+.43*v/100),py=v=>T+S*(.5-.43*v/100);
  const points=(d.figures||[]).filter(f=>Number.isFinite(f.scores.security?.value)&&Number.isFinite(f.scores.economy?.value)).map(f=>({id:f.id,name:f.name,x:px(f.scores.security.value),y:py(f.scores.economy.value)}));
- const used=[],radius=28;
- const userX=px(d.scores.security?.value),userY=py(d.scores.economy?.value);
- const userLabelLeft=userX>L+S-80;
- const userBox=Number.isFinite(d.scores.security?.value)&&Number.isFinite(d.scores.economy?.value)?{x:userX-(userLabelLeft?80:25),y:userY-26,w:105,h:52}:null;
- for(const p of points){let spot=null;
- for(let distance=0;distance<=S&&!spot;distance+=12){const steps=distance?24:1;for(let i=0;i<steps;i++){const angle=i*Math.PI*2/steps,x=p.x+Math.cos(angle)*distance,y=p.y+Math.sin(angle)*distance;
- if(x-radius<L+4||x+radius>L+S-4||y-radius<T+4||y+radius>T+S-4)continue;
- if(used.some(q=>Math.hypot(q.x-x,q.y-y)<radius*2+8))continue;
- if(userBox&&x+radius>userBox.x&&x-radius<userBox.x+userBox.w&&y+radius>userBox.y&&y-radius<userBox.y+userBox.h)continue;
- spot={x,y};break;}}
- if(!spot)spot={x:p.x,y:p.y};used.push(spot);
- if(Math.hypot(spot.x-p.x,spot.y-p.y)>3){line(p.x,p.y,spot.x,spot.y,'#998a79');g.beginPath();g.arc(p.x,p.y,3,0,Math.PI*2);g.fillStyle=muted;g.fill();}
+ const radius=28,userX=px(d.scores.security?.value),userY=py(d.scores.economy?.value);
+ g.font='bold 20px Arial';const labelWidth=g.measureText('YOU').width;
+ const userLabelLeft=userX+24+labelWidth+8>L+S-4;
+ const hasUser=Number.isFinite(d.scores.security?.value)&&Number.isFinite(d.scores.economy?.value);
+ const userBox=hasUser?{x:userX-(userLabelLeft?32+labelWidth:23),y:userY-23,w:55+labelWidth,h:46}:null;
+ const positions=layoutSharePortraits(points,{left:L,top:T,size:S,radius:radius+3,userBox});
+ // Draw connectors beneath every portrait, never across a face.
+ points.forEach((p,i)=>{const spot=positions[i];if(Math.hypot(spot.x-p.x,spot.y-p.y)>3){line(p.x,p.y,spot.x,spot.y,'#998a79');g.beginPath();g.arc(p.x,p.y,3,0,Math.PI*2);g.fillStyle=muted;g.fill();}});
+ for(let i=0;i<points.length;i++){const p=points[i],spot=positions[i];
  g.beginPath();g.arc(spot.x,spot.y,radius+3,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();
  const portrait=d.portraitImages?.[p.id];
  if(portrait){const width=portrait.naturalWidth||portrait.width,height=portrait.naturalHeight||portrait.height,scale=Math.max(radius*2/width,radius*2/height);g.save();g.beginPath();g.arc(spot.x,spot.y,radius,0,Math.PI*2);g.clip();g.drawImage(portrait,spot.x-width*scale/2,spot.y-height*scale/2,width*scale,height*scale);g.restore();}
  else{text(p.name.split(' ').map(w=>w[0]).slice(0,2).join(''),spot.x,spot.y+7,19,muted,true,'Arial','center');}
  }
- const u=d.scores.security?.value,v=d.scores.economy?.value;if(Number.isFinite(u)&&Number.isFinite(v)){const x=L+S*(.5+.43*u/100),y=T+S*(.5-.43*v/100);g.beginPath();g.arc(x,y,19,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();g.beginPath();g.arc(x,y,11,0,Math.PI*2);g.fillStyle=ink;g.fill();text('YOU',x> L+S-80?x-24:x+24,y+6,20,ink,true,'Arial',x>L+S-80?'right':'left');}
+ if(hasUser){const x=userX,y=userY;rect(userLabelLeft?x-32-labelWidth:x+16,y-17,labelWidth+16,34,'#fffdf8');g.beginPath();g.arc(x,y,19,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();g.beginPath();g.arc(x,y,11,0,Math.PI*2);g.fillStyle=ink;g.fill();text('YOU',userLabelLeft?x-24:x+24,y+6,20,ink,true,'Arial',userLabelLeft?'right':'left');}
  const module=3,qrSize=appQR.length*module,qx=60,qy=610;
  rect(qx,qy,qrSize,qrSize,'#ffffff');
  appQR.forEach((row,y)=>{for(let x=0;x<row.length;x++)if(row[x]==='1')rect(qx+x*module,qy+y*module,module,module,'#000000');});
