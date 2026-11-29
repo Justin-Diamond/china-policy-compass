@@ -1,6 +1,6 @@
 import {additionalProfiles} from './additional-profiles.js?v=11';
 export {archivedFigures} from './archived-profiles.js?v=11';
-import {questions,axes} from './questions.js?v=19';
+import {questions,axes} from './questions.js?v=27';
 import {sources,auditedProfiles,excludedProfiles as earlierExcluded} from './evidence.js?v=11';
 import {axisEstimates,estimateSources} from './axis-estimates.js?v=11';
 export const excludedProfiles=earlierExcluded.filter(p=>!axisEstimates[p.id]);

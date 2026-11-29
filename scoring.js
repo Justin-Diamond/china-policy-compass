@@ -1,4 +1,4 @@
-import {axes,questions} from './questions.js?v=19';
+import {axes,questions} from './questions.js?v=27';
 export function score(answers,questionSet=questions){
  const out={};
  for(const axis of axes){let sum=0,den=0,possible=0;for(const q of questionSet){const w=q.weights[axis.id]||0;possible+=Math.abs(w);const a=answers[q.id];if(Number.isInteger(a)&&a>=-2&&a<=2){sum+=a*w;den+=2*Math.abs(w);}}

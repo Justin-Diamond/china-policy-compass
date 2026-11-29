@@ -33,7 +33,7 @@ export const questions = [
 ['t1',1,"The US should ban exports of advanced AI chips to China.",{technology:1,security:.25}],
 ['t2',1,"US developers should keep open-source software available to Chinese users.",{technology:-1}],
 ['t3',1,"Chinese students should be barred from advanced research at US universities if they could take that expertise back to China.",{"technology":1}],
-['t4',1,"Chinese students should generally be eligible for advanced scientific and technical research at US universities.",{"technology":-1}],
+['t4',1,"The US should restrict Chinese participation in critical mineral supply chains, even if doing so reduces domestic access to affordable critical minerals.",{"technology":0.5,"economy":1}],
 ['v1',2,"US diplomatic relations with China should be conditional on improvements in human rights in Xinjiang.",{"values":1}],
 ['v2',2,"The US should leave China’s domestic political system to the Chinese people.",{values:-1}],
 ['v3',2,"The US should fund groups promoting political freedom in China.",{values:1,security:.25}],
