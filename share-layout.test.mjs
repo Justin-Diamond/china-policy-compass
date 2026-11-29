@@ -24,3 +24,6 @@ test('all prominent portraits stay clear of YOU throughout the map',()=>{
  }
  assert.equal(positions.length,1697);
 });
+
+import {selectShareFigures} from './figure-selection.js';
+test('every closest match is included and visible when YOU has identical coordinates',()=>{for(const match of figures){const roster=selectShareFigures(figures,match);assert.equal(roster.length,16);assert.equal(roster[0].id,match.id);assert.equal(new Set(roster.map(f=>f.id)).size,16);const px=v=>650+850*(.5+.43*v/100),py=v=>105+850*(.5-.43*v/100);const x=px(match.scores.security.value),y=py(match.scores.economy.value),userBox={x:x-23,y:y-23,w:110,h:46};const points=roster.map(f=>({id:f.id,x:px(f.scores.security.value),y:py(f.scores.economy.value)}));const placed=layoutSharePortraits(points,{left:650,top:105,size:850,radius:31,userBox});assert.equal(placed[0].id,match.id);assert(Math.hypot(placed[0].x-x,placed[0].y-y)>60);}});

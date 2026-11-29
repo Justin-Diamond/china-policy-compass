@@ -1,8 +1,8 @@
-import {prominentFigureIds,selectMapFigures} from './figure-selection.js?v=48';
+import {prominentFigureIds,selectMapFigures,selectShareFigures} from './figure-selection.js?v=50';
 import {axes,questions as allQuestions,questionsForMode,shortQuestionIds,sections,choices} from './questions.js?v=29';
 import {figures,excludedProfiles,archivedFigures} from './figures.js?v=48';
 import {score,classify,families,subtypes,rankFigures,rankAxisProfiles,questionMatches,agreement,validAnswers} from './scoring.js?v=29';
-import {encodeResult,decodeResult,saveImage,shareResult,shareCard,prepareShareCard} from './result-sharing.js?v=46';
+import {encodeResult,decodeResult,saveImage,shareResult,shareCard,prepareShareCard} from './result-sharing.js?v=50';
 import {icon} from './icons.js?v=12';
 import {portraits as basePortraits} from './portraits.js?v=12';
 import {additionalPortraits} from './additional-portraits.js?v=47';
@@ -93,7 +93,7 @@ function results(snapshot=null){if(!snapshot&&!completed()){main.innerHTML=`<sec
  const link=()=>location.origin+location.pathname+'#shared/'+encodeResult({mode:resultMode,scores:s},axes);
  document.querySelector('#copy').onclick=()=>shareResult(link(),toast,false);
  const imageData=()=>({scores:s,axes,mode:resultMode,classification:c,first,last,mapX,mapY,figures:selectMapFigures(profiles,mapScope,mapGroup),families,classify});
- const prepareCard=()=>prepareShareCard({...imageData(),figures:selectMapFigures(profiles,'prominent','all'),portraitSources:portraits});
+ const prepareCard=()=>prepareShareCard({...imageData(),figures:selectShareFigures(profiles,first),portraitSources:portraits});
  const shareButton=main.querySelector('#share-result');
  const readyShareCard=()=>{shareButton.disabled=true;shareButton.textContent='Preparing image…';prepareCard().then(file=>{if(!shareButton.isConnected)return;shareButton.disabled=false;shareButton.textContent=file?'Share my result image':'Retry preparing image';shareButton.onclick=file?()=>shareCard(file,toast):readyShareCard;});};
  readyShareCard();

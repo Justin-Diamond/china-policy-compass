@@ -53,7 +53,7 @@ export function drawShareCard(d){
  text('PROTECTIONIST',L+S/2,T-13,17,muted,true,'Arial','center');text('GLOBALIST',L+S/2,T+S+23,17,muted,true,'Arial','center');
  g.save();g.translate(L-15,T+S/2);g.rotate(-Math.PI/2);text('DOVISH',0,0,17,muted,true,'Arial','center');g.restore();g.save();g.translate(L+S+24,T+S/2);g.rotate(Math.PI/2);text('HAWKISH',0,0,17,muted,true,'Arial','center');g.restore();
  const px=v=>L+S*(.5+.43*v/100),py=v=>T+S*(.5-.43*v/100);
- const points=(d.figures||[]).filter(f=>Number.isFinite(f.scores.security?.value)&&Number.isFinite(f.scores.economy?.value)).map(f=>({id:f.id,name:f.name,x:px(f.scores.security.value),y:py(f.scores.economy.value)}));
+ const points=(d.figures||[]).filter(f=>Number.isFinite(f.scores.security?.value)&&Number.isFinite(f.scores.economy?.value)).map(f=>({id:f.id,name:f.name,x:px(f.scores.security.value),y:py(f.scores.economy.value)})).sort((a,b)=>Number(b.id===d.first?.id)-Number(a.id===d.first?.id));
  const radius=28,userX=px(d.scores.security?.value),userY=py(d.scores.economy?.value);
  g.font='bold 20px Arial';const labelWidth=g.measureText('YOU').width;
  const userLabelLeft=userX+24+labelWidth+8>L+S-4;
@@ -64,6 +64,7 @@ export function drawShareCard(d){
  points.forEach((p,i)=>{const spot=positions[i];if(Math.hypot(spot.x-p.x,spot.y-p.y)>3){line(p.x,p.y,spot.x,spot.y,'#998a79');g.beginPath();g.arc(p.x,p.y,3,0,Math.PI*2);g.fillStyle=muted;g.fill();}});
  for(let i=0;i<points.length;i++){const p=points[i],spot=positions[i];
  g.beginPath();g.arc(spot.x,spot.y,radius+3,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();
+ if(p.id===d.first?.id){g.beginPath();g.arc(spot.x,spot.y,radius+3,0,Math.PI*2);g.strokeStyle=red;g.lineWidth=3;g.stroke();}
  const portrait=d.portraitImages?.[p.id];
  if(portrait){const width=portrait.naturalWidth||portrait.width,height=portrait.naturalHeight||portrait.height,scale=Math.max(radius*2/width,radius*2/height);g.save();g.beginPath();g.arc(spot.x,spot.y,radius,0,Math.PI*2);g.clip();g.drawImage(portrait,spot.x-width*scale/2,spot.y-height*scale/2,width*scale,height*scale);g.restore();}
  else{text(p.name.split(' ').map(w=>w[0]).slice(0,2).join(''),spot.x,spot.y+7,19,muted,true,'Arial','center');}
