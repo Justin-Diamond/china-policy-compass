@@ -61,10 +61,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": 5,
-        "after": 6,
-        "confidence": "L",
-        "reason": "Little basis for a fixed civilizational divide Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": 6,
+        "after": -20,
+        "confidence": "M",
+        "reason": "Welcomes Chinese students and rejects excluding them as insulting, although also gives financial reasons. Modest exchange-based lean; transactional diplomacy alone is not cultural affinity."
       }
     ]
   },
@@ -130,10 +130,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -25,
-        "after": -30,
-        "confidence": "L",
-        "reason": "Managed coexistence is more plausible than cultural incompatibility Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -30,
+        "after": -45,
+        "confidence": "M",
+        "reason": "Explicitly credits educational and personal links with improving understanding across different systems. Stronger evidence for bridge-building than the earlier trade-based rationale."
       }
     ]
   },
@@ -199,10 +199,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -20,
-        "after": -24,
+        "before": -24,
+        "after": -35,
         "confidence": "M",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Distinguishes the CCP from Chinese people. Universal rights criticism is compatible with shared human aspirations; this is a moderate lean, not an assumption of cultural convergence."
       }
     ]
   },
@@ -268,10 +268,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": 25,
-        "after": 30,
+        "before": 30,
+        "after": 0,
         "confidence": "L",
-        "reason": "Low-confidence divide estimate, not nationality-based Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Reviewed security and tariff statements do not establish a stable view of inherent US–Chinese cultural incompatibility. National conservatism and hostile rhetoric alone are insufficient. Zero is an uncertain placeholder, not a documented centrist belief."
       }
     ]
   },
@@ -337,10 +337,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": 25,
-        "after": 30,
+        "before": 30,
+        "after": 0,
         "confidence": "L",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "The reviewed case for economic decoupling concerns state behavior and trade. It does not substantiate a position on whether Chinese culture precludes mutual understanding. Zero marks insufficient axis-specific evidence."
       }
     ]
   },
@@ -406,10 +406,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -55,
-        "after": -66,
+        "before": -66,
+        "after": -15,
         "confidence": "L",
-        "reason": "Cross-border practical cooperation suggests limited cultural fatalism Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Commercial cooperation and accommodation over Taiwan do not justify an extreme shared-culture score. Retain only a tentative coexistence lean; direct evidence on cultural trust is limited."
       }
     ]
   },
@@ -475,10 +475,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -50,
-        "after": -60,
-        "confidence": "L",
-        "reason": "Tentative shared technological ground Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -60,
+        "after": -35,
+        "confidence": "M",
+        "reason": "Describes US and Chinese capabilities in comparable terms and advocates cooperation alongside competition. Supports a moderate shared-ground lean; neither his ancestry nor commercial interests establish cultural sameness."
       }
     ]
   },
@@ -544,10 +544,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -20,
-        "after": -24,
-        "confidence": "L",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -24,
+        "after": -50,
+        "confidence": "M",
+        "reason": "Supports educational, student, youth and cultural exchanges despite political competition. Concrete bridge-building supports shared ground, without implying that China will become liberal as it grows richer."
       }
     ]
   },
@@ -613,10 +613,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -15,
-        "after": -18,
-        "confidence": "L",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -18,
+        "after": -30,
+        "confidence": "M",
+        "reason": "Explicitly favors living alongside a China that is unlikely to transform into the US model. Coexistence supports a moderate negative score, but is not evidence of cultural convergence or easy trust."
       }
     ]
   },
@@ -682,10 +682,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -45,
-        "after": -54,
-        "confidence": "M",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -54,
+        "after": -65,
+        "confidence": "H",
+        "reason": "Explicitly separates disagreements with the government from Chinese people and endorses student and scholarly connections and shared aspirations. Strong shared-ground evidence despite his competitive security policy."
       }
     ]
   },
@@ -751,10 +751,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -28,
-        "after": -34,
-        "confidence": "L",
-        "reason": "Economic interdependence favors coexistence Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -34,
+        "after": -40,
+        "confidence": "M",
+        "reason": "Credits Chinese immigrants with enriching US innovation and frames the relationship as choices rather than predetermined destiny. Moderate shared-ground estimate; economic integration alone does not determine it."
       }
     ]
   },
@@ -820,10 +820,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -12,
-        "after": -14,
-        "confidence": "L",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -14,
+        "after": -60,
+        "confidence": "H",
+        "reason": "Uses Chinese May Fourth thinkers and Chinese democratic aspirations to argue that liberty is not alien to China. This directly challenges cultural incompatibility despite his very hawkish security views."
       }
     ]
   },
@@ -889,10 +889,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -18,
-        "after": -22,
-        "confidence": "L",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -22,
+        "after": -40,
+        "confidence": "M",
+        "reason": "Explicitly distinguishes the Party from Chinese people and describes the latter as victims of repression. Shared-rights orientation warrants a negative lean, not a claim that political trust is easy."
       }
     ]
   },
@@ -958,10 +958,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -48,
-        "after": -58,
+        "before": -58,
+        "after": -10,
         "confidence": "L",
-        "reason": "Structural rivalry does not require cultural incompatibility Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Explains rivalry through great-power incentives and rejects cultural exceptionalism as a guarantee of peace. Structural realism establishes neither cultural hostility nor strong faith in mutual understanding; the former -58 overstated the evidence."
       }
     ]
   },
@@ -1027,10 +1027,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -42,
-        "after": -50,
-        "confidence": "L",
-        "reason": "Potential cooperation despite different systems Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -50,
+        "after": 65,
+        "confidence": "H",
+        "reason": "Explicitly endorses enduring US–Chinese civilizational differences as an aggravating cause of rivalry. His support for avoiding war does not negate that cultural-divide argument; coexistence keeps this below an absolute endpoint."
       }
     ]
   },
@@ -1096,10 +1096,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -22,
-        "after": -26,
+        "before": -26,
+        "after": -35,
         "confidence": "M",
-        "reason": "Understanding China enables management despite ideological differences Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Emphasizes language and understanding China from within while taking ideological differences seriously. Moderate bridge-building, not cultural sameness or inevitable liberalization."
       }
     ]
   },
@@ -1165,10 +1165,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -12,
-        "after": -14,
-        "confidence": "L",
-        "reason": "Revised to separate criticism of the Party and ideology from claims about incompatible cultures. A modest editorial estimate; security hawkishness does not determine this axis. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -14,
+        "after": -10,
+        "confidence": "M",
+        "reason": "Explains failed engagement partly through American expectations of transforming China. This cautions against convergence assumptions, but does not establish an immutable cultural barrier; near-center mixed estimate."
       }
     ]
   },
@@ -1234,10 +1234,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -38,
-        "after": -46,
+        "before": -46,
+        "after": -30,
         "confidence": "M",
-        "reason": "Civilizational difference can coexist with shared interests Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Strongly emphasizes distinct civilizations yet explicitly argues they can live together peacefully. Mixed cultural pluralism fits a moderate coexistence lean, not either endpoint."
       }
     ]
   },
@@ -1303,10 +1303,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -18,
-        "after": -22,
+        "before": -22,
+        "after": -25,
         "confidence": "M",
-        "reason": "Distinct political systems and Chinese traditions coexist with explicit shared-ground diplomacy. System difference alone does not establish an irreconcilable cultural divide. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Publicly rejects civilizational clash and endorses mutual learning, while maintaining distinct Chinese traditions and political development. Score reflects stated pluralist doctrine, not an endorsement of implementation or liberal convergence."
       }
     ]
   },
@@ -1372,10 +1372,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -25,
-        "after": -30,
+        "before": -30,
+        "after": -40,
         "confidence": "M",
-        "reason": "Distinct political systems and Chinese traditions coexist with explicit shared-ground diplomacy. System difference alone does not establish an irreconcilable cultural divide. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Explicitly advocates dialogue, mutual learning and peaceful coexistence among different civilizations. A clear coexistence lean, moderated by insistence on distinct systems rather than shared liberal values."
       }
     ]
   },
@@ -1441,10 +1441,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -62,
-        "after": -74,
+        "before": -74,
+        "after": -20,
         "confidence": "M",
-        "reason": "People-to-people understanding weighs against cultural fatalism Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Promotes mutual understanding but also stresses deep cultural differences and doubts that greater knowledge produces political trust. The former -74 ignored this explicit skepticism."
       }
     ]
   },
@@ -1510,10 +1510,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": 85,
-        "after": 95,
+        "before": 95,
+        "after": 70,
         "confidence": "H",
-        "reason": "Strongest distinct-civilization anchor Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Treats China as a distinct civilization-state and argues Western adversarial political models could destabilize it. Strong cultural-divide anchor, but distinctiveness is not proof that peaceful coexistence is impossible; reduce the near-absolute 95."
       }
     ]
   },
@@ -1579,10 +1579,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -12,
-        "after": -14,
-        "confidence": "L",
-        "reason": "Cultural context matters without necessarily implying an unbridgeable divide Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -14,
+        "after": 15,
+        "confidence": "M",
+        "reason": "Explicitly emphasizes differences in cultural preferences and values while aiming to bridge misunderstandings. A slight divide lean captures both themes; explaining culture is not itself cultural fatalism."
       }
     ]
   },
@@ -1648,10 +1648,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": 8,
-        "after": 10,
+        "before": 10,
+        "after": -25,
         "confidence": "M",
-        "reason": "Regime criticism is not presumed cultural incompatibility Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Separates the appeal of Chinese culture from the Party’s lack of universally appealing political values. This supports a modest shared-ground lean; criticism of authoritarian institutions is not evidence of cultural incompatibility."
       }
     ]
   },
@@ -1717,10 +1717,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -38,
-        "after": -46,
-        "confidence": "M",
-        "reason": "Explicitly rejects Sinophobia and civilizational-war motives. Political and military competition is not treated as inherent cultural incompatibility. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -46,
+        "after": -55,
+        "confidence": "H",
+        "reason": "Explicitly rejects explanations based on fixed cultural traits and compares China’s development to other societies. Stronger shared-ground evidence than opposition to Sinophobia alone; he still rejects guaranteed liberalization."
       }
     ]
   },
@@ -1786,10 +1786,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -25,
-        "after": -30,
+        "before": -30,
+        "after": -10,
         "confidence": "L",
-        "reason": "Practical cross-border learning suggests shared ground, with limited explicit cultural-policy evidence. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Cross-border industrial learning supports only a tentative shared-ground inference. Technology-policy work and podcast guests’ cultural claims are insufficient to assign him a strong personal cultural doctrine."
       }
     ]
   },
@@ -1855,10 +1855,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -32,
-        "after": -38,
+        "before": -38,
+        "after": -10,
         "confidence": "L",
-        "reason": "Support for coexistence weighs against an unbridgeable cultural divide, despite emphasis on different systems. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "The reviewed interview supports coexistence and different systems, but offers limited direct evidence on cultural trust. Reduce the negative magnitude rather than equating support for China with cultural universalism."
       }
     ]
   },
@@ -1924,10 +1924,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -38,
-        "after": -46,
-        "confidence": "L",
-        "reason": "Emphasis on understanding China suggests common ground; a low-confidence estimate rather than a documented cultural doctrine. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -46,
+        "after": -50,
+        "confidence": "M",
+        "reason": "His own interview remarks object to reducing Chinese people, history and culture to a one-dimensional political entity. Supports understanding and a substantial shared-ground lean; guests’ views are not attributed to him."
       }
     ]
   },
@@ -1993,10 +1993,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -42,
-        "after": -50,
+        "before": -50,
+        "after": -55,
         "confidence": "M",
-        "reason": "Cultural, educational and scientific exchange supports shared ground rather than cultural incompatibility. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "Concrete support for student scholarships and cultural exchanges supplies direct bridge-building evidence. Strong coexistence lean, with no inference that political systems converge."
       }
     ]
   },
@@ -2062,10 +2062,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -28,
-        "after": -34,
-        "confidence": "M",
-        "reason": "Different political values do not imply an unbridgeable cultural divide; practical cooperation remains central. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -34,
+        "after": -65,
+        "confidence": "H",
+        "reason": "Explicitly advocates learning each other’s language, history and civilization and expanding student exchanges as protection against confrontation. Strong shared-ground evidence beyond diplomatic or trade pragmatism."
       }
     ]
   },
@@ -2131,10 +2131,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": -24,
-        "after": -29,
-        "confidence": "M",
-        "reason": "Competition and different values coexist with partnership; no strong evidence of cultural fatalism. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "before": -29,
+        "after": -10,
+        "confidence": "L",
+        "reason": "Partnership and dialogue coexist with political differences, but the reviewed visit account provides little direct cultural doctrine. Near-center tentative lean replaces an overconfident inference from commerce."
       }
     ]
   },
@@ -2200,10 +2200,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": 8,
-        "after": 10,
+        "before": 10,
+        "after": 0,
         "confidence": "L",
-        "reason": "National conservatism alone does not establish a deep China-West cultural divide; near-center low-confidence estimate. Cultural outlook uses a modest 20% editorial spread adjustment, capped at ±95; ordering and confidence are unchanged."
+        "reason": "The reviewed summit record addresses security and political disputes, not intrinsic US–Chinese cultural incompatibility. National conservatism or Japanese identity is not a basis for this score; zero marks insufficient evidence."
       }
     ]
   },
@@ -2269,10 +2269,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": null,
-        "after": -36,
+        "before": -36,
+        "after": -10,
         "confidence": "L",
-        "reason": "Diplomatic reassurance and workable coexistence weigh against cultural fatalism. Low-confidence estimate; security competition is not cultural incompatibility."
+        "reason": "Diplomatic reassurance and deterrence do not establish a theory of cultural compatibility. Retain only a tentative coexistence lean, with limited direct evidence on cultural questions."
       }
     ]
   },
@@ -2338,10 +2338,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": null,
+        "before": -60,
         "after": -60,
         "confidence": "M",
-        "reason": "Shared global interests and opposition to anti-Asian fearmongering support coexistence. Cultural differences are not treated as an inherent barrier."
+        "reason": "Shared global challenges and opposition to treating China as a zero-sum enemy support coexistence across political differences. Retain the substantial negative lean; it does not imply faith in automatic liberalization."
       }
     ]
   },
@@ -2407,10 +2407,10 @@ export const calibrationReview=[
       },
       {
         "axis": "civilization",
-        "before": null,
-        "after": -18,
+        "before": -18,
+        "after": 0,
         "confidence": "L",
-        "reason": "Political differences and national identity do not establish inherent cultural incompatibility. Low-confidence, modest coexistence lean."
+        "reason": "Defense of Taiwanese democracy and international partnerships is not evidence about inherent cultural compatibility. The reviewed security sources cannot locate him confidently on this axis; zero marks insufficient evidence."
       }
     ]
   }

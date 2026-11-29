@@ -1,3 +1,5 @@
+Latest cultural-axis placements supersede the historical cultural rows below: see [Cultural outlook review](CULTURAL_OUTLOOK_REVIEW.md).
+
 # Comparative calibration and commentator review
 
 Macron moved down-left of Bessent; Rudd and Merz moved toward greater economic integration. Shambaugh retained with lower economic confidence. Trump now sits slightly to the engagement side of Bessent. All four commentators rechecked against their own statements; guest answers are not attributed to interviewers. Exact numbers remain editorial judgments.
