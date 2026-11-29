@@ -89,7 +89,7 @@ export const questions = [
 ['r5',3,"A Chinese company’s purchase of a foreign port should be presumed to create a strategic risk even if the project initially has only commercial uses.",{"threat":1}],
 ['r6',3,"China's military buildup is primarily intended to deter foreign intervention rather than expand its territorial influence.",{"threat":-1}],
 ['r7',3,'China’s domestic economic and demographic problems substantially limit its ability to challenge the US over the long term.',{threat:-1}],
-['r8',3,"The US should pay substantially more for non-Chinese rare-earth supplies to reduce the risk that Beijing could interrupt critical deliveries.",{"threat":1,"economy":0.75}],
+['r8',3,"Given China's system of governance, even the expansion of its civilian maritime infrastructure should be viewed as a potential military threat to Taiwan.",{"threat":1}],
 ['r9',3,"Chinese advances in civilian technology should be welcomed as innovation rather than treated as threats.",{"threat":-1}],
 ['r10',3,"Chinese cyberattacks pose a serious threat to everyday life in the US.",{"threat":1}],
 ['c5',3,"US officials should take China’s experience of foreign intervention seriously when interpreting Beijing’s sensitivity to foreign pressure.",{"civilization":-0.5}],

@@ -1,7 +1,7 @@
 import {prominentFigureIds,selectMapFigures} from './figure-selection.js?v=12';
-import {axes,questions as allQuestions,questionsForMode,shortQuestionIds,sections,choices} from './questions.js?v=28';
-import {figures,excludedProfiles,archivedFigures} from './figures.js?v=28';
-import {score,classify,families,subtypes,rankFigures,rankAxisProfiles,questionMatches,agreement,validAnswers} from './scoring.js?v=28';
+import {axes,questions as allQuestions,questionsForMode,shortQuestionIds,sections,choices} from './questions.js?v=29';
+import {figures,excludedProfiles,archivedFigures} from './figures.js?v=29';
+import {score,classify,families,subtypes,rankFigures,rankAxisProfiles,questionMatches,agreement,validAnswers} from './scoring.js?v=29';
 import {encodeResult,decodeResult,saveImage,shareResult} from './result-sharing.js?v=18';
 import {icon} from './icons.js?v=12';
 import {portraits} from './portraits.js?v=12';
@@ -9,13 +9,13 @@ let mode=50,questions=questionsForMode(50);
 const main=document.querySelector('#main'),dialog=document.querySelector('#profile');
 const storageKey='china-compass-v1';
 let answers={},step=0,storageAvailable=true,reviewEditing=false,submittedMode=0;
-try{const saved=JSON.parse(localStorage.getItem(storageKey)||'{}');answers=validAnswers(saved.answers);submittedMode=[50,90].includes(saved.submittedMode)?saved.submittedMode:0;if(![16,17,19,27,28].includes(saved.questionRevision)){for(const id of ["c9","r10","d6","v8","v1","v5","v7","t8","e2","t5","e1","e8","s10","s2","o9","o10","e2","t2","t8","v6","v8","d7","d10","c8","s3", "o7", "e9", "v2", "d4", "d9", "r10", "c3", "c6", "c10"] .concat(["s1", "s2", "s5", "s7", "o6", "o7", "e1", "e3", "e4", "e5", "e8", "e9", "e10", "t1", "t3", "t4", "t5", "t6", "t10", "v1", "v3", "v4", "v5", "v10", "d6", "d8", "r9", "s3", "s6"]))delete answers[id];}if(![17,19,27,28].includes(saved.questionRevision)){delete answers.v5;delete answers.d1;}if(![19,27,28].includes(saved.questionRevision)){for(const id of ["t4","v1","d8","d9","c10","c9","d7","p3"])delete answers[id];}if(![27,28].includes(saved.questionRevision))delete answers.t4;if(saved.questionRevision!==28)delete answers.r6;mode=(saved.mode===80||saved.mode===90)?90:50;questions=questionsForMode(mode);if(submittedMode===mode&&!questions.every(q=>Object.hasOwn(answers,q.id)))submittedMode=0;step=saved.questionId&&questions.some(q=>q.id===saved.questionId)?questions.findIndex(q=>q.id===saved.questionId):Math.max(0,questions.findIndex(q=>!Object.hasOwn(answers,q.id)));}catch{storageAvailable=false;}
+try{const saved=JSON.parse(localStorage.getItem(storageKey)||'{}');answers=validAnswers(saved.answers);submittedMode=[50,90].includes(saved.submittedMode)?saved.submittedMode:0;if(![16,17,19,27,28,29].includes(saved.questionRevision)){for(const id of ["c9","r10","d6","v8","v1","v5","v7","t8","e2","t5","e1","e8","s10","s2","o9","o10","e2","t2","t8","v6","v8","d7","d10","c8","s3", "o7", "e9", "v2", "d4", "d9", "r10", "c3", "c6", "c10"] .concat(["s1", "s2", "s5", "s7", "o6", "o7", "e1", "e3", "e4", "e5", "e8", "e9", "e10", "t1", "t3", "t4", "t5", "t6", "t10", "v1", "v3", "v4", "v5", "v10", "d6", "d8", "r9", "s3", "s6"]))delete answers[id];}if(![17,19,27,28,29].includes(saved.questionRevision)){delete answers.v5;delete answers.d1;}if(![19,27,28,29].includes(saved.questionRevision)){for(const id of ["t4","v1","d8","d9","c10","c9","d7","p3"])delete answers[id];}if(![27,28,29].includes(saved.questionRevision))delete answers.t4;if(![28,29].includes(saved.questionRevision))delete answers.r6;if(saved.questionRevision!==29)delete answers.r8;mode=(saved.mode===80||saved.mode===90)?90:50;questions=questionsForMode(mode);if(submittedMode===mode&&!questions.every(q=>Object.hasOwn(answers,q.id)))submittedMode=0;step=saved.questionId&&questions.some(q=>q.id===saved.questionId)?questions.findIndex(q=>q.id===saved.questionId):Math.max(0,questions.findIndex(q=>!Object.hasOwn(answers,q.id)));}catch{storageAvailable=false;}
 let profiles=figures.map(f=>({...f})), displayedScores=null;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const btn=(text,href,cls='primary')=>`<a class="button ${cls}" href="${href}">${text}</a>`;
 const completed=()=>questions.every(q=>Object.hasOwn(answers,q.id));
 const count=()=>questions.filter(q=>Object.hasOwn(answers,q.id)).length;
-function persist(){try{localStorage.setItem(storageKey,JSON.stringify({answers,mode,submittedMode,questionRevision:28,questionId:questions[step]?.id}));}catch{storageAvailable=false;}}
+function persist(){try{localStorage.setItem(storageKey,JSON.stringify({answers,mode,submittedMode,questionRevision:29,questionId:questions[step]?.id}));}catch{storageAvailable=false;}}
 function toast(t){document.querySelector('#toast').textContent=t;setTimeout(()=>document.querySelector('#toast').textContent='',3500);}
 let mapX='security',mapY='economy',mapGroup='all',mapLabels=false,mapScope='prominent';
 const categories=['Politicians','Policymakers','Businesspeople','Academics','Diplomats','Commentators'];
