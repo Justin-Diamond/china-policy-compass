@@ -64,8 +64,20 @@ export function drawShareCard(d){
  return canvas;
 }
 const sharePortraitCache=new Map();
-function loadSharePortrait(src){if(!src)return Promise.resolve(null);if(sharePortraitCache.has(src))return sharePortraitCache.get(src);const pending=new Promise(resolve=>{const img=new Image();const timer=setTimeout(()=>resolve(null),10000);img.onload=()=>{clearTimeout(timer);resolve(img);};img.onerror=()=>{clearTimeout(timer);resolve(null);};img.src=src;});sharePortraitCache.set(src,pending);return pending;}
-export async function prepareShareCard(d){try{const portraitImages=Object.fromEntries(await Promise.all((d.figures||[]).map(async f=>[f.id,await loadSharePortrait(d.portraitSources?.[f.id]?.src)])));return await new Promise(resolve=>drawShareCard({...d,portraitImages}).toBlob(blob=>resolve(blob?new File([blob],'my-china-policy-compass.png',{type:'image/png'}):null),'image/png'));}catch{return null;}}
+function loadSharePortrait(src){
+ if(!src)return Promise.resolve(null);
+ if(sharePortraitCache.has(src))return sharePortraitCache.get(src);
+ const pending=new Promise(resolve=>{const img=new Image();const finish=value=>{clearTimeout(timer);img.onload=img.onerror=null;resolve(value);};const timer=setTimeout(()=>finish(null),10000);img.onload=()=>finish(img);img.onerror=()=>finish(null);img.src=src;});
+ sharePortraitCache.set(src,pending);
+ pending.then(image=>{if(!image&&sharePortraitCache.get(src)===pending)sharePortraitCache.delete(src);});
+ return pending;
+}
+export async function prepareShareCard(d){try{
+ const entries=await Promise.all((d.figures||[]).map(async f=>{const src=d.portraitSources?.[f.id]?.src;let image=await loadSharePortrait(src);if(!image)image=await loadSharePortrait(src);return [f.id,image];}));
+ if(entries.some(([,image])=>!image))return null;
+ const portraitImages=Object.fromEntries(entries);
+ return await new Promise(resolve=>drawShareCard({...d,portraitImages}).toBlob(blob=>resolve(blob?new File([blob],'my-china-policy-compass.png',{type:'image/png'}):null),'image/png'));
+ }catch{return null;}}
 export async function shareCard(filePromise,toast){const file=await filePromise;const data={title:'My China Policy Compass'};if(file&&navigator.canShare?.({...data,files:[file]})){try{await navigator.share({...data,files:[file]});return;}catch(e){if(e.name==='AbortError')return;}}
  if(file){const u=URL.createObjectURL(file),a=document.createElement('a');a.href=u;a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000);}
  toast(file?'Image downloaded.':'Unable to create image. Please try again.');
