@@ -44,3 +44,5 @@ test('Macron sits down-left of Bessent and managed competitors differ economical
 
 import {selectMapFigures,prominentFigureIds} from './figure-selection.js';
 test('map defaults to 16 prominent figures and can show all 32',()=>{assert.equal(new Set(prominentFigureIds).size,16);assert.equal(selectMapFigures(figures).length,16);assert.equal(selectMapFigures(figures,'all').length,32);assert.ok(selectMapFigures(figures,'prominent','Businesspeople').every(f=>f.categories.includes('Businesspeople')));});
+
+test('prominent selection includes Allison instead of Smith, with all professions available in full roster',()=>{const p=selectMapFigures(figures);assert.ok(p.some(f=>f.name==='Graham Allison'));assert.ok(!p.some(f=>f.name==='Noah Smith'));assert.ok(selectMapFigures(figures,'all').some(f=>f.name==='Noah Smith'));for(const category of new Set(figures.flatMap(f=>f.categories)))assert.deepEqual(selectMapFigures(figures,'all',category),figures.filter(f=>f.categories.includes(category)));});
