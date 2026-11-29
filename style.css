@@ -80,3 +80,5 @@ body.quiz-active .quiz-bottom .button{min-height:40px;padding:5px 14px}
 
 /* Image actions follow their associated result content. */
 .export-actions{justify-content:flex-end;margin:16px 0 0}.export-actions .button{font-size:13px}
+
+footer.site-footer{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0;margin-top:32px;border-top:1px solid var(--line)}.footer-identity,.footer-follow{display:flex;flex-direction:column;gap:9px}.footer-identity>a{font-weight:700;letter-spacing:1px;color:var(--ink)}.footer-follow>strong{font-size:14px;color:var(--ink)}.footer-socials{display:flex;flex-wrap:wrap;gap:8px}.footer-socials a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 13px;border:1px solid #d9c7ae;background:#fff9e9;border-radius:5px;color:#8e1723;font-size:13px;text-decoration:none}.footer-socials a:hover{background:#fff0bc}body.quiz-active footer.site-footer{display:flex!important;margin-top:24px}@media(max-width:760px){footer.site-footer{align-items:flex-start;flex-direction:column;gap:14px;padding:20px 0}.footer-socials a{min-height:40px}}
