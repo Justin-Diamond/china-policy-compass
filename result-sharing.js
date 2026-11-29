@@ -28,8 +28,8 @@ export function drawShareCard(d){
  text('MY CHINA POLICY COMPASS',60,65,24,red,true);const family=d.classification?.family;const color=d.families?.[family]?.color||muted;
  text((d.families?.[family]?.name||'POLICY PROFILE').toUpperCase(),60,120,23,color,true);
  let name=d.classification?.name||'Incomplete profile',size=65,rows=wrap(name,590,size);while(rows.length>2&&size>32){size-=2;rows=wrap(name,590,size);}rows.forEach((r,i)=>fit(r,60,190+i*(size+5),590,size,ink,'Georgia'));
- line(60,280,650,280,'#d7c6aa');text('CLOSEST OVERALL PROFILE',60,320,21,muted,true);
- if(d.first){fit(d.first.name,60,380,590,52);text(d.first.match.percent+'% similarity',60,435,40,color,true);text('Across '+d.first.match.dimensions+' policy dimensions',60,468,23,muted);}
+ line(60,280,650,280,'#d7c6aa');text('CLOSEST MATCH',60,320,21,muted,true);
+ if(d.first){fit(d.first.name,60,380,590,52);text(d.first.match.percent+'% similarity',60,435,40,color,true);}
  else{text('Not enough answers for comparison',60,380,27,muted,true);}
  const L=745,T=105,S=375;
  for(const [x,y,col] of [[0,0,'#fff2bf'],[S/2,0,'#deebfb'],[0,S/2,'#f8dddd'],[S/2,S/2,'#e0eedf']])rect(L+x,T+y,S/2,S/2,col);
@@ -37,7 +37,11 @@ export function drawShareCard(d){
  text('PROTECTIONIST',L+S/2,T-13,17,muted,true,'Arial','center');text('GLOBALIST',L+S/2,T+S+23,17,muted,true,'Arial','center');
  g.save();g.translate(L-15,T+S/2);g.rotate(-Math.PI/2);text('DOVISH',0,0,17,muted,true,'Arial','center');g.restore();g.save();g.translate(L+S+24,T+S/2);g.rotate(Math.PI/2);text('HAWKISH',0,0,17,muted,true,'Arial','center');g.restore();
  const u=d.scores.security?.value,v=d.scores.economy?.value;if(Number.isFinite(u)&&Number.isFinite(v)){const x=L+S*(.5+.43*u/100),y=T+S*(.5-.43*v/100);g.beginPath();g.arc(x,y,19,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();g.beginPath();g.arc(x,y,11,0,Math.PI*2);g.fillStyle=ink;g.fill();text('YOU',x> L+S-80?x-24:x+24,y+6,20,ink,true,'Arial',x>L+S-80?'right':'left');}
- line(60,512,1140,512,'#d7c6aa');text(d.mode+' questions · Approximate profile comparison',60,548,22,muted);rect(0,580,1200,50,red);text('WHERE DO YOU STAND ON CHINA?  TAKE THE QUIZ.',60,612,23,'#fff9e9',true);
+ const module=3,qrSize=appQR.length*module,qx=60,qy=487;
+ rect(qx,qy,qrSize,qrSize,'#ffffff');
+ appQR.forEach((row,y)=>{for(let x=0;x<row.length;x++)if(row[x]==='1')rect(qx+x*module,qy+y*module,module,module,'#000000');});
+ text('WHERE DO YOU STAND ON CHINA?',215,548,26,red,true);
+ text(homepage.replace('https://',''),215,584,25,ink);
  return canvas;
 }
 export function prepareShareCard(d){return new Promise(resolve=>{try{drawShareCard(d).toBlob(blob=>resolve(blob?new File([blob],'my-china-policy-compass.png',{type:'image/png'}):null),'image/png');}catch{resolve(null);}});}
