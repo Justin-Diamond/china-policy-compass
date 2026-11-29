@@ -91,7 +91,23 @@ export async function prepareShareCard(d){try{
  const portraitImages=Object.fromEntries(entries);
  return await new Promise(resolve=>drawShareCard({...d,portraitImages}).toBlob(blob=>resolve(blob?new File([blob],'my-china-policy-compass.png',{type:'image/png'}):null),'image/png'));
  }catch{return null;}}
-export async function shareCard(filePromise,toast){const file=await filePromise;const data={title:'My China Policy Compass'};if(file&&navigator.canShare?.({...data,files:[file]})){try{await navigator.share({...data,files:[file]});return;}catch(e){if(e.name==='AbortError')return;}}
- if(file){const u=URL.createObjectURL(file),a=document.createElement('a');a.href=u;a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000);}
- toast(file?'Image downloaded.':'Unable to create image. Please try again.');
+function canShareImage(file){try{return typeof navigator.share==='function'&&typeof navigator.canShare==='function'&&navigator.canShare({files:[file]});}catch{return false;}}
+function showImageActions(file,toast){
+ document.querySelector('.share-image-dialog')?.close();
+ const dialog=document.createElement('dialog');dialog.className='share-image-dialog';dialog.setAttribute('aria-labelledby','share-image-title');
+ const native=canShareImage(file),canCopy=typeof ClipboardItem!=='undefined'&&typeof navigator.clipboard?.write==='function';
+ dialog.innerHTML=`<h2 id="share-image-title">Share your result</h2><p>${native?'Choose an app or contact, or save the image.':'Save the image to attach in Messages or another app.'}</p><div class="share-image-actions">${native?'<button class="button primary" data-share>Share image…</button>':''}${canCopy?'<button class="button secondary" data-copy>Copy image</button>':''}<button class="button secondary" data-save>Save image</button><button class="button secondary" data-close>Cancel</button></div><p class="small muted" data-status role="status"></p>`;
+ document.body.append(dialog);
+ dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+ dialog.querySelector('[data-close]').onclick=()=>dialog.close();
+ dialog.querySelector('[data-share]')?.addEventListener('click',async()=>{try{await navigator.share({files:[file]});dialog.close();}catch(e){if(e.name!=='AbortError')dialog.querySelector('[data-status]').textContent='Sharing is unavailable here. You can save the image instead.';}});
+ dialog.querySelector('[data-copy]')?.addEventListener('click',async()=>{try{await navigator.clipboard.write([new ClipboardItem({[file.type]:file})]);toast('Image copied. Paste it into your message.');dialog.close();}catch{dialog.querySelector('[data-status]').textContent='Could not copy the image. You can save it instead.';}});
+ dialog.querySelector('[data-save]').onclick=()=>{const url=URL.createObjectURL(file),a=document.createElement('a');a.href=url;a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);dialog.close();toast('Image saved for sharing.');};
+ dialog.showModal();
+}
+// The image is prepared before the click, preserving the gesture required by mobile sharing.
+export async function shareCard(file,toast){
+ if(!file){toast('Unable to create image. Please try again.');return;}
+ if(canShareImage(file)){try{await navigator.share({files:[file]});return;}catch(e){if(e.name==='AbortError')return;}}
+ showImageActions(file,toast);
 }

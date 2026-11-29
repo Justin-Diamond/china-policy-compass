@@ -4,6 +4,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test scoring.test.mjs directional.test.mjs share-layout.test.mjs"
+    "test": "node --test scoring.test.mjs directional.test.mjs share-layout.test.mjs share-flow.test.mjs"
   }
 }
