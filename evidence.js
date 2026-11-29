@@ -158,6 +158,26 @@ export const sources={
     "title": "Xi report to the 20th Party Congress",
     "url": "https://english.court.gov.cn/2022-10/26/c_824652.htm",
     "date": "2022-10-16"
+  },
+  "trumpnss": {
+    "title": "Trump administration National Security Strategy",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf",
+    "date": "2025-11"
+  },
+  "rubiohearing": {
+    "title": "Rubio confirmation hearing and written answers",
+    "url": "https://www.foreign.senate.gov/imo/media/doc/6df93f4b-a83c-89ac-0fac-9b586715afd8/011525_Transcript_Nomination%20of%20Marco%20Rubio%20to%20be%20Secretary%20of%20State.pdf",
+    "date": "2025-01-15"
+  },
+  "rubioforced": {
+    "title": "Rubio-sponsored Uyghur Forced Labor Prevention Act",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-117s65is/pdf/BILLS-117s65is.pdf",
+    "date": "2021-01-27"
+  },
+  "bidennss": {
+    "title": "Biden administration National Security Strategy",
+    "url": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/10/Biden-Harris-Administrations-National-Security-Strategy-10.2022.pdf",
+    "date": "2022-10-12"
   }
 };
 export const auditedProfiles=[
@@ -230,6 +250,62 @@ export const auditedProfiles=[
         ],
         "note": "Shared North Korea denuclearization goal.",
         "status": "Editorial estimate"
+      },
+      "s1": {
+        "value": 1,
+        "sourceIds": [
+          "trumpnss"
+        ],
+        "note": "Administration seeks stronger Western Pacific presence.",
+        "status": "Editorial estimate"
+      },
+      "s5": {
+        "value": 1,
+        "sourceIds": [
+          "trumpnss"
+        ],
+        "note": "Naval deterrence to keep sea lanes open.",
+        "status": "Editorial estimate"
+      },
+      "s9": {
+        "value": 1,
+        "sourceIds": [
+          "trumpnss"
+        ],
+        "note": "Opposes unilateral status-quo changes.",
+        "status": "Editorial estimate"
+      },
+      "o4": {
+        "value": 2,
+        "sourceIds": [
+          "trumpnss"
+        ],
+        "note": "Alliances prevent regional domination.",
+        "status": "Editorial estimate"
+      },
+      "o10": {
+        "value": -2,
+        "sourceIds": [
+          "trumpnss"
+        ],
+        "note": "Explicitly preserves dollar reserve dominance.",
+        "status": "Editorial estimate"
+      },
+      "r3": {
+        "value": 1,
+        "sourceIds": [
+          "trumpnss"
+        ],
+        "note": "Strategic supply-chain vulnerabilities.",
+        "status": "Editorial estimate"
+      },
+      "c3": {
+        "value": -1,
+        "sourceIds": [
+          "trumpnss"
+        ],
+        "note": "Rejects liberalizing engagement assumptions.",
+        "status": "Editorial estimate"
       }
     }
   },
@@ -285,6 +361,94 @@ export const auditedProfiles=[
           "rubio"
         ],
         "note": "Official condemnation of abuses.",
+        "status": "Editorial estimate"
+      },
+      "s1": {
+        "value": 1,
+        "sourceIds": [
+          "rubiohearing"
+        ],
+        "note": "Prioritizes expanded regional security access.",
+        "status": "Editorial estimate"
+      },
+      "o4": {
+        "value": 1,
+        "sourceIds": [
+          "rubiohearing"
+        ],
+        "note": "Alliance balancing against Chinese coercion.",
+        "status": "Editorial estimate"
+      },
+      "o8": {
+        "value": 2,
+        "sourceIds": [
+          "rubiohearing"
+        ],
+        "note": "Opposes Beijing-dominated rulemaking institutions.",
+        "status": "Editorial estimate"
+      },
+      "e3": {
+        "value": 2,
+        "sourceIds": [
+          "rubiohearing"
+        ],
+        "note": "Explicit concern about medicine dependence.",
+        "status": "Editorial estimate"
+      },
+      "v10": {
+        "value": 2,
+        "sourceIds": [
+          "rubiohearing"
+        ],
+        "note": "Condemns Hong Kong repression.",
+        "status": "Editorial estimate"
+      },
+      "r1": {
+        "value": 2,
+        "sourceIds": [
+          "rubiohearing"
+        ],
+        "note": "Frames comprehensive adversarial challenge.",
+        "status": "Editorial estimate"
+      },
+      "r3": {
+        "value": 2,
+        "sourceIds": [
+          "rubiohearing"
+        ],
+        "note": "Dependency described as unacceptable risk.",
+        "status": "Editorial estimate"
+      },
+      "r5": {
+        "value": 1,
+        "sourceIds": [
+          "rubiohearing"
+        ],
+        "note": "Port investments viewed as dual-use risks.",
+        "status": "Editorial estimate"
+      },
+      "c3": {
+        "value": -1,
+        "sourceIds": [
+          "rubiohearing"
+        ],
+        "note": "Rejects convergence expectations.",
+        "status": "Editorial estimate"
+      },
+      "p1": {
+        "value": -1,
+        "sourceIds": [
+          "rubiohearing"
+        ],
+        "note": "Argues Party success harmed its people.",
+        "status": "Editorial estimate"
+      },
+      "v5": {
+        "value": 2,
+        "sourceIds": [
+          "rubioforced"
+        ],
+        "note": "Sponsored import prohibition for forced-labor goods.",
         "status": "Editorial estimate"
       }
     }
@@ -474,25 +638,25 @@ export const auditedProfiles=[
       "v1": {
         "value": 2,
         "sourceIds": [
-          "biden"
+          "bidennss"
         ],
-        "note": "Raises Xinjiang abuses.",
+        "note": "Strategy explicitly condemns Xinjiang abuses.",
         "status": "Editorial estimate"
       },
       "v10": {
         "value": 2,
         "sourceIds": [
-          "biden"
+          "bidennss"
         ],
-        "note": "Raises Hong Kong rights.",
+        "note": "Condemns dismantling Hong Kong freedoms.",
         "status": "Editorial estimate"
       },
       "s9": {
         "value": 1,
         "sourceIds": [
-          "biden"
+          "bidennss"
         ],
-        "note": "Opposes unilateral status-quo changes.",
+        "note": "Opposes unilateral status changes and independence.",
         "status": "Editorial estimate"
       },
       "d3": {
@@ -525,6 +689,30 @@ export const auditedProfiles=[
           "biden"
         ],
         "note": "Summit without prior broad concessions.",
+        "status": "Editorial estimate"
+      },
+      "r1": {
+        "value": 2,
+        "sourceIds": [
+          "bidennss"
+        ],
+        "note": "Administration identifies systemic revisionist challenge.",
+        "status": "Editorial estimate"
+      },
+      "o4": {
+        "value": 1,
+        "sourceIds": [
+          "bidennss"
+        ],
+        "note": "Allied balancing against regional coercion.",
+        "status": "Editorial estimate"
+      },
+      "c4": {
+        "value": 1,
+        "sourceIds": [
+          "bidennss"
+        ],
+        "note": "Strategy endorses peaceful coexistence.",
         "status": "Editorial estimate"
       }
     }

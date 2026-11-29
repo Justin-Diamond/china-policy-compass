@@ -14,7 +14,7 @@ No runtime dependencies, backend, keys, or account required. Run `npm test`, `np
 
 ## Evidence audit
 
-Version 4 replaces the earlier complete speculative matrices. Twenty retained profiles have 177 question-specific editorial estimates; unsupported cells are explicitly unknown. Twenty other profiles were omitted after the reviewed material did not support sufficiently specific comparisons. Prominent limited profiles, including Trump, remain inspectable. This is a curated evidence sample, not an exhaustive biography or verified survey of any figure.
+Version 4 replaces the earlier complete speculative matrices. Twenty retained profiles have 198 question-specific editorial estimates; unsupported cells are explicitly unknown. Twenty other profiles were omitted after the reviewed material did not support sufficiently specific comparisons. Prominent limited profiles, including Trump, remain inspectable. This is a curated evidence sample, not an exhaustive biography or verified survey of any figure.
 
 `data/evidence.js` is the authoritative editable evidence dataset. Every numeric estimate has a question ID, rationale, dated source, and source URL. `data/figures.js` expands remaining cells to null. Do not infer an answer from party, office, nationality, or commercial interests. A chip-license position does not establish a view on every advanced chip; a tariff is not an import ban; supporting Taiwan does not establish support after unilateral independence. In particular, proprietary AI distillation and the Tiananmen comparison remain unanswered for all figures in this audit.
 
