@@ -153,6 +153,21 @@ export const estimateSources={
     "title": "Takaichi clarifies Taiwan crisis and alliance stance",
     "url": "https://www.investing.com/news/world-news/japanus-alliance-would-crumble-if-tokyo-ignored-taiwan-crisis-pm-takaichi-says-4466361",
     "date": "2026-01-27"
+  },
+  "noahColdWar": {
+    "title": "Smith: why and how to resist Chinese power without war",
+    "url": "https://www.noahpinion.blog/p/why-the-us-should-fight-cold-war",
+    "date": "2023-05-08"
+  },
+  "chanFramework": {
+    "title": "Chan: targeted mitigation instead of blanket bans",
+    "url": "https://www.highcapacity.org/p/china-tech-risk-framework",
+    "date": "2026-07-10"
+  },
+  "schneiderDeterrence": {
+    "title": "Schneider: own remarks on deterrence as insurance",
+    "url": "https://www.chinatalk.media/p/how-to-break-beijing",
+    "date": "2025-04-15"
   }
 };
 export const axisEstimates={
@@ -796,8 +811,8 @@ export const axisEstimates={
       "Academics"
     ],
     "values": [
-      32,
-      -18,
+      35,
+      -40,
       42,
       45,
       40,
@@ -818,8 +833,8 @@ export const axisEstimates={
       "M"
     ],
     "reasons": [
-      "Retained: sustained deterrence and Taiwan status quo, paired with explicit red lines and dialogue. Less containment-oriented than Vance; more deterrence-oriented than Trump or Allison.",
-      "Preserves commerce with strategic safeguards",
+      "Sustained deterrence and Taiwan status quo, paired with explicit red lines and dialogue. More security-forward than Merz, below Vance and Schneider; not maximal containment.",
+      "Explicitly favors full and open competition across trade, investment, capital, technology and talent alongside security red lines. More economically open than Merz or Shambaugh, less unrestricted than Huang.",
       "Allied order with accommodation of some Chinese interests",
       "Critical but less conditional than Rubio",
       "Selective security restrictions, not full decoupling",
@@ -850,7 +865,7 @@ export const axisEstimates={
     ],
     "confidence": [
       "M",
-      "M",
+      "L",
       "M",
       "M",
       "M",
@@ -861,7 +876,7 @@ export const axisEstimates={
     ],
     "reasons": [
       "Enduring comprehensive competition with managed relations, short of maximal containment. Close to Rudd, below Vance and substantially below Pottinger.",
-      "Tentative selective restrictions with continued exchange",
+      "Retained provisionally: continued exchange with selective safeguards. His diagnosis of comprehensive rivalry is not evidence of advocating broad economic separation; detailed trade prescriptions remain less clear than Rudd’s.",
       "US competition without an unlimited primacy program",
       "Critical governance analysis supports moderate rights pressure",
       "Tentative competitive safeguards, below Sullivan",
@@ -1175,13 +1190,13 @@ export const axisEstimates={
     "values": [
       78,
       56,
-      72,
+      60,
       62,
       80,
       -42,
       84,
       -72,
-      -25
+      -38
     ],
     "confidence": [
       "H",
@@ -1192,23 +1207,24 @@ export const axisEstimates={
       "M",
       "M",
       "M",
-      "L"
+      "M"
     ],
     "reasons": [
-      "Explicit containment and allied deterrence advocacy; below Pottinger’s maximal competition posture.",
-      "Targeted barriers against Chinese high-tech imports, rather than Navarro’s economy-wide separation.",
-      "Allied US leadership and coordinated competition, not unilateral transactional dominance.",
+      "Retained after reviewing his own Cold War argument: restrain Chinese power through allied deterrence while avoiding great-power war. Below Pottinger; distinctly above Schneider.",
+      "Retained: substantial targeted barriers to Chinese high-tech exports and strategic resilience, while explicitly rejecting broad Trump-style tariffs and destruction of Chinese prosperity. Below Trump and Navarro.",
+      "Supports allied resistance to domination; explicitly rejects treating US-led order as inherently good. Reduced from 72 to distinguish coalition defense from unconditional US primacy.",
       "Liberal-democratic commitments suggest rights concern; specific trade conditionality is less directly evidenced.",
       "Explicitly supports advanced AI-chip export controls to preserve strategic advantages.",
       "Coalition coordination suggests an institutional preference over Trump-style bilateral bargains.",
       "China is presented as a major strategic competitor requiring a coordinated response.",
       "Critical liberal assessment of Party governance; precise domestic questionnaire responses remain unknown.",
-      "Opposition to civilizational bloc framing supports shared ground despite geopolitical competition."
+      "Explicitly rejects Sinophobia and civilizational-war motives. Political and military competition is not treated as inherent cultural incompatibility."
     ],
     "sourceIds": [
       "noahContain",
       "noahTrade",
-      "noahChips"
+      "noahChips",
+      "noahColdWar"
     ]
   },
   "figure-42": {
@@ -1229,29 +1245,30 @@ export const axisEstimates={
     ],
     "confidence": [
       "L",
-      "H",
+      "M",
       "L",
       "L",
       "M",
-      "L",
+      "M",
       "L",
       "L",
       "L"
     ],
     "reasons": [
       "Limited military evidence. Modest restraint inference from selective cooperation; not a documented Taiwan intervention stance.",
-      "Temporary targeted protection and US industrial capacity alongside Chinese investment; mild protection rather than broad decoupling.",
+      "Retained after reviewing his working paper: temporary targeted tariffs alongside Chinese investment and technology transfer. Mild protectionism, not broad decoupling; the precise net balance remains interpretive.",
       "US industrial competitiveness matters, but evidence does not establish a comprehensive primacy doctrine.",
       "Rights conditionality is weakly evidenced; small positive estimate is tentative, not a documented answer.",
-      "Risk-specific safeguards while preserving access to Chinese technology and investment; much less restrictive than Sullivan.",
-      "Cooperative investment and rules-based risk management suggest structured engagement rather than coercive deals.",
+      "Retained: transparent risk assessment, audits and data safeguards instead of blanket bans. His own framework also allows tariffs and quotas; substantially more open than Schneider or Smith.",
+      "His own framework calls for coordinated government action and allied collaboration. Supports an institutional lean on economic policy; broader military diplomacy remains less evidenced.",
       "Significant industrial and security risks can be managed; not evidence of a comprehensive existential threat view.",
       "Analysis of Chinese industrial success is not endorsement of one-party governance; weak directional estimate.",
       "Practical cross-border learning suggests shared ground, with limited explicit cultural-policy evidence."
     ],
     "sourceIds": [
       "chanRisk",
-      "chanIndustry"
+      "chanIndustry",
+      "chanFramework"
     ]
   },
   "figure-43": {
@@ -1261,10 +1278,10 @@ export const axisEstimates={
     ],
     "values": [
       -90,
-      -76,
+      -64,
       -88,
       -80,
-      -74,
+      -52,
       -48,
       -82,
       78,
@@ -1272,10 +1289,10 @@ export const axisEstimates={
     ],
     "confidence": [
       "H",
-      "H",
+      "M",
       "H",
       "M",
-      "M",
+      "L",
       "L",
       "M",
       "M",
@@ -1283,13 +1300,13 @@ export const axisEstimates={
     ],
     "reasons": [
       "Strong coexistence and opposition to US containment, close to Mahbubani and below conventional engagement pragmatists.",
-      "Support for cross-border commerce and opposition to economic blocs; below Kyle Chan on protection.",
+      "Cross-border commerce and rejection of rival blocs support strong integration. Reduced from -76: general coexistence advocacy does not establish opposition to every industrial safeguard.",
       "Explicit preference for multipolar balance over US hegemony.",
       "Rejects much Western rights-pressure framing; reflects his position, not verification of disputed factual claims.",
-      "Opposition to containment suggests technology openness; specific dual-use exceptions less clearly established.",
+      "Openness inferred from opposition to containment, with limited direct evidence about individual dual-use restrictions. Reduced from -74; less categorical than Huang’s explicit market-access position.",
       "Coexistence suggests institutional accommodation, though a complete diplomatic doctrine is not documented.",
       "Strongly disputes dominant China-threat narratives; not an independent validation of those disputed claims.",
-      "Favorable account of Chinese governance and development, below Zhang’s systematic China-model advocacy.",
+      "Retained: in his own interview he explicitly describes the CCP governing system as admirable and impressive. Favorable but below Zhang’s systematic China-model advocacy; not independent verification of his claims.",
       "Support for coexistence weighs against an unbridgeable cultural divide, despite emphasis on different systems."
     ],
     "sourceIds": [
@@ -1302,8 +1319,8 @@ export const axisEstimates={
       "Commentators"
     ],
     "values": [
-      44,
-      24,
+      54,
+      14,
       46,
       36,
       66,
@@ -1313,7 +1330,7 @@ export const axisEstimates={
       -38
     ],
     "confidence": [
-      "L",
+      "M",
       "L",
       "L",
       "L",
@@ -1324,11 +1341,11 @@ export const axisEstimates={
       "L"
     ],
     "reasons": [
-      "Provisional deterrence lean from his own Taiwan discussion framing. Guest recommendations are not treated as his positions; below Smith’s explicit containment advocacy.",
-      "Targeted strategic competition inferred from technology coverage, not a broad tariff or decoupling platform.",
+      "His own April 2025 remarks endorse deterrence as insurance against future Chinese aggression. Stronger evidence than interview framing alone: above Rudd and Vance, below Smith and military-containment hardliners.",
+      "Reduced from 24: support for chip controls does not establish broad tariff protectionism. His own remarks welcome Chinese prosperity; modest strategic safeguards remain a tentative economic estimate.",
       "Provisional allied-leadership lean; no comprehensive world-order platform established in the reviewed material.",
       "Tentative liberal-rights orientation; interviews do not establish specific sanctions commitments.",
-      "His positive assessment of strengthened 2025 chip controls supports selective restriction; his 2022 essay also stresses costs and uncertainty.",
+      "Retained: Schneider himself graded strengthened January 2025 chip controls positively. This uses his own assessment, not Greg Allen’s answers; below Smith’s stronger explicit denial advocacy.",
       "Provisional preference for coordinated policy and detailed institutional implementation over personal bargaining.",
       "Serious strategic-technology competition in his own framing; below explicit systemic-threat hardliners.",
       "Tentatively critical of Party rule, but specific domestic-governance beliefs are less evidenced than technology policy.",
@@ -1337,7 +1354,8 @@ export const axisEstimates={
     "sourceIds": [
       "schneiderChips",
       "schneiderCaution",
-      "schneiderTaiwan"
+      "schneiderTaiwan",
+      "schneiderDeterrence"
     ]
   },
   "figure-46": {
@@ -1387,8 +1405,8 @@ export const axisEstimates={
       "Politicians"
     ],
     "values": [
-      -6,
-      32,
+      -34,
+      18,
       -48,
       42,
       36,
@@ -1399,7 +1417,7 @@ export const axisEstimates={
     ],
     "confidence": [
       "M",
-      "H",
+      "M",
       "H",
       "M",
       "M",
@@ -1409,8 +1427,8 @@ export const axisEstimates={
       "M"
     ],
     "reasons": [
-      "Near-center engagement lean: strategic dialogue and opposition to bloc dependence coexist with Indo-Pacific security commitments. Less accommodating than Carney and Bessent.",
-      "European industrial preferences and action against subsidized EV competition, while rejecting broad decoupling; slightly more protective than Bessent, below Trump.",
+      "Strategic autonomy, sustained dialogue and resistance to joining a US-led confrontation support an engagement lean slightly beyond Bessent. Indo-Pacific security commitments keep this well short of accommodationist extremes.",
+      "European preferences and selective EV safeguards coexist with opposition to broad tariffs and decoupling. Modestly protectionist, below Bessent and substantially below Trump.",
       "Explicit European strategic autonomy from both the US and China; substantially less US-primacy-oriented than Merz or Biden.",
       "Democratic differences and rights concerns coexist with engagement; less conditional than Rubio’s pressure orientation.",
       "Reducing critical technology dependencies and targeted safeguards, not blanket technology separation.",
@@ -1431,7 +1449,7 @@ export const axisEstimates={
     ],
     "values": [
       26,
-      -12,
+      -30,
       26,
       38,
       44,
@@ -1453,7 +1471,7 @@ export const axisEstimates={
     ],
     "reasons": [
       "Alliances and Indo-Pacific security paired with dialogue: somewhat less security-forward than Rudd, more so than Macron or Bessent.",
-      "Continued open, fair trade with China and industrial safeguards; below Macron’s protectionism but above Carney’s recent opening.",
+      "Partnership, open and fair trade with China, and continued commercial ties warrant more integration than the previous estimate. Safeguards keep him less open than Rudd; more integrated than Macron.",
       "Allied rules-based order with stronger European and middle-power networks; not unconditional US primacy.",
       "Values-based partnerships and concerns about sanctions evasion suggest conditionality, but specific rights tradeoffs are less established.",
       "Critical-infrastructure resilience and secure networks support targeted restrictions; below Sullivan’s advanced-chip denial emphasis.",

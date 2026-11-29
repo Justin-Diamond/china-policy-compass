@@ -51,6 +51,8 @@ Automated tests cover scoring and data integrity. Earlier browser checks covered
 
 Security calibration update (November 29, 2026): Trump −12 and Bessent −26, with economics unchanged at +68 and +25. Both classify as Transactional Nationalists. Added October CRS Taiwan review and November Treasury gala remarks as context. These are editorial estimates, with lower confidence on Bessent’s military stance; the scale and user scoring are unchanged. Surname map labels use nearby collision-free positions, suppressing crowded labels until hover/focus.
 
-Current update: 32 profiles. Vance security +48; Rudd remains +32. Broad commerce preferences no longer imply extreme military accommodation. Ideological disagreement is separated from cultural incompatibility. New profiles carry explicit lower confidence where evidence is thin. This revision has not yet been deployed.
+Current update: 32 profiles. Vance security +48; Rudd is +35. Broad commerce preferences no longer imply extreme military accommodation. Ideological disagreement is separated from cultural incompatibility. New profiles carry explicit lower confidence where evidence is thin. 
 
 Roster update: Tanner Greer archived; Mark Carney, Emmanuel Macron, Friedrich Merz and Sanae Takaichi added. Trump and Bessent remain engagement/protectionist on the same scale used by every figure and user.
+
+Latest review: Macron (-34, +18), Bessent unchanged (-26, +25), Rudd (+35, -40), Merz (+26, -30), Shambaugh (+36, -8). Four commentator profiles checked against direct statements; see CALIBRATION_REVIEW.md for individual revisions.
