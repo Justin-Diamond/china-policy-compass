@@ -77,3 +77,6 @@ body.quiz-active .quiz-bottom .button{min-height:40px;padding:5px 14px}
 
 /* Keep primary quiz navigation at the right edge and restart accessible. */
 .quiz-active .quiz-bottom #submit-quiz{margin-left:auto}.quiz-active .quiz-top{align-items:center;gap:8px}.quiz-restart{border:0;background:transparent;color:var(--muted);font:inherit;font-size:12px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:4px;min-height:32px}.quiz-restart:hover{color:#b91f2c}@media(max-width:760px){body.quiz-active .quiz-bottom{max-width:none}body.quiz-active .quiz-bottom #submit-quiz{margin-left:auto}.quiz-restart{min-height:30px;font-size:12px}.quiz-active .quiz-top{gap:6px}}
+
+/* Image actions follow their associated result content. */
+.export-actions{justify-content:flex-end;margin:16px 0 0}.export-actions .button{font-size:13px}
