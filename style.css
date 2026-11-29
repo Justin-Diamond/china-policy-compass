@@ -72,3 +72,5 @@ body.quiz-active .quiz-bottom .button{min-height:40px;padding:5px 14px}
 
 /* Separate neutral navigation from explicit submission. */
 .quiz-active .quiz-bottom{justify-content:flex-start;gap:8px}.quiz-active .quiz-bottom #submit-quiz{margin-left:auto}.quiz-active .quiz-bottom #back,.quiz-active .quiz-bottom #next{min-width:84px}.quiz-active .quiz-bottom #next:disabled{opacity:.45;cursor:default}@media(max-width:760px){body.quiz-active .quiz-bottom #back,body.quiz-active .quiz-bottom #next{min-width:70px;padding-inline:10px}body.quiz-active .quiz-bottom #submit-quiz{padding-inline:12px}body.quiz-active .quiz-bottom .button{font-size:13px}}
+
+.quiz-active .quiz-bottom #submit-quiz{margin-left:0;min-width:100px}.quiz-active .quiz-bottom #back{min-width:100px}@media(max-width:760px){body.quiz-active .quiz-bottom #back,body.quiz-active .quiz-bottom #submit-quiz{min-width:88px}}
