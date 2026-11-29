@@ -46,6 +46,7 @@ export function drawShareCard(d){
  line(60,280,570,280,'#d7c6aa');text('CLOSEST MATCH',60,320,21,muted,true);
  if(d.first){fit(d.first.name,60,380,510,52);text(d.first.match.percent+'% similarity',60,435,40,color,true);}
  else{text('Not enough answers for comparison',60,380,27,muted,true);}
+ if(d.last){line(60,470,570,470,'#d7c6aa');text('FURTHEST PROFILE',60,510,21,muted,true);fit(d.last.name,60,570,510,52);text(d.last.match.percent+'% similarity',60,625,40,muted,true);}
  const L=650,T=105,S=850;
  for(const [x,y,col] of [[0,0,'#fff2bf'],[S/2,0,'#deebfb'],[0,S/2,'#f8dddd'],[S/2,S/2,'#e0eedf']])rect(L+x,T+y,S/2,S/2,col);
  for(let i=0;i<=10;i++){line(L+i*S/10,T,L+i*S/10,T+S,i===5?'#8f7e6b':'#d9d0c4');line(L,T+i*S/10,L+S,T+i*S/10,i===5?'#8f7e6b':'#d9d0c4');}
@@ -68,11 +69,11 @@ export function drawShareCard(d){
  else{text(p.name.split(' ').map(w=>w[0]).slice(0,2).join(''),spot.x,spot.y+7,19,muted,true,'Arial','center');}
  }
  if(hasUser){const x=userX,y=userY;rect(userLabelLeft?x-32-labelWidth:x+16,y-17,labelWidth+16,34,'#fffdf8');g.beginPath();g.arc(x,y,19,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();g.beginPath();g.arc(x,y,11,0,Math.PI*2);g.fillStyle=ink;g.fill();text('YOU',userLabelLeft?x-24:x+24,y+6,20,ink,true,'Arial',userLabelLeft?'right':'left');}
- const module=3,qrSize=appQR.length*module,qx=60,qy=610;
+ const module=3,qrSize=appQR.length*module,qx=60,qy=800;
  rect(qx,qy,qrSize,qrSize,'#ffffff');
  appQR.forEach((row,y)=>{for(let x=0;x<row.length;x++)if(row[x]==='1')rect(qx+x*module,qy+y*module,module,module,'#000000');});
- text('WHERE DO YOU STAND ON CHINA?',60,550,24,red,true);
- text(homepage.replace('https://',''),60,585,21,ink);
+ text('WHERE DO YOU STAND ON CHINA?',60,740,24,red,true);
+ text(homepage.replace('https://',''),60,775,21,ink);
  return canvas;
 }
 const sharePortraitCache=new Map();
