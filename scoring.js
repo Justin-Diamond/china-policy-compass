@@ -12,7 +12,7 @@ export const subtypes={
  red:[['Security-first Hawk','Favor containment and economic restriction without a dominant secondary approach.'],['Rights-focused Hawk','Combine containment and economic restriction with pressure over rights and democracy.'],['Primacy Hawk','Combine containment and economic restriction with a strong preference for US-led order.'],['Transactional Hawk','Combine containment and economic restriction with bargaining and conditional engagement.'],['Diplomatic Hawk','Combine containment and economic restriction with continuing talks and institutional cooperation.']],
  gray:[['Mixed-position Centrist','Near the map center on security and economics. This does not imply neutrality on other dimensions.']]
 };
-export function classify(s){const x=s.security.value,y=s.economy.value;if(x===null||y===null)return null;let family=Math.hypot(x,y)<=22?'gray':x<0?(y<0?'green':'orange'):(y<0?'blue':'red');const v=k=>s[k].value??0;let i=0;
+export function classify(s){const x=s.security.value,y=s.economy.value;if(x===null||y===null||s.security.coverage<15||s.economy.coverage<15)return null;let family=Math.hypot(x,y)<=22?'gray':x<0?(y<0?'green':'orange'):(y<0?'blue':'red');if(s.security.coverage<30||s.economy.coverage<30)return {family,name:families[family].name,description:'Tentative family: fewer than 30% of the available weights are evidenced on a main axis.',provisional:true};const required=['order','values','diplomacy','technology'];if(required.some(k=>s[k].coverage<30))return {family,name:families[family].name,description:'The main axes support this family; there is too little secondary-axis evidence for a subtype.',provisional:true};const v=k=>s[k].value;let i=0;
  if(family==='green')i=v('order')<-35&&v('values')<-25?2:v('diplomacy')<-30?1:0;
  if(family==='blue')i=v('values')>35?2:v('technology')>45?0:1;
  if(family==='orange')i=v('diplomacy')>30?2:v('order')<0?1:0;
@@ -26,8 +26,8 @@ export function agreement(user,figure,questionSet=questions){
  if(!compared.length)return null;
  const distance=compared.reduce((sum,q)=>sum+Math.abs(user[q.id]-figure[q.id]),0);
  const raw=100*(1-distance/(4*compared.length));
- return {percent:Math.round(raw),raw,compared:compared.length,exact:compared.filter(q=>user[q.id]===figure[q.id]).length};
+ const dimensions=new Set(compared.map(q=>q.primaryAxis)).size;const answered=questionSet.filter(q=>Number.isInteger(user[q.id])).length;return {percent:Math.round(raw),raw,compared:compared.length,dimensions,coverage:Math.round(100*compared.length/answered),eligible:compared.length>=10&&dimensions>=4,exact:compared.filter(q=>user[q.id]===figure[q.id]).length};
 }
 export function rankFigures(user,figures,questionSet=questions){
- return figures.map(f=>({...f,match:agreement(user,f.answers,questionSet)})).filter(f=>f.match).sort((a,b)=>b.match.raw-a.match.raw||a.name.localeCompare(b.name)).map((f,i,list)=>({...f,rank:list.findIndex(x=>x.match.raw===f.match.raw)+1}));
+ return figures.map(f=>({...f,match:agreement(user,f.answers,questionSet)})).filter(f=>f.match?.eligible).sort((a,b)=>b.match.raw-a.match.raw||a.name.localeCompare(b.name)).map((f,i,list)=>({...f,rank:list.findIndex(x=>x.match.raw===f.match.raw)+1}));
 }
