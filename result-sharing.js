@@ -37,13 +37,23 @@ export function drawShareCard(d){
  text('PROTECTIONIST',L+S/2,T-13,17,muted,true,'Arial','center');text('GLOBALIST',L+S/2,T+S+23,17,muted,true,'Arial','center');
  g.save();g.translate(L-15,T+S/2);g.rotate(-Math.PI/2);text('DOVISH',0,0,17,muted,true,'Arial','center');g.restore();g.save();g.translate(L+S+24,T+S/2);g.rotate(Math.PI/2);text('HAWKISH',0,0,17,muted,true,'Arial','center');g.restore();
  const px=v=>L+S*(.5+.43*v/100),py=v=>T+S*(.5-.43*v/100);
- const points=(d.figures||[]).filter(f=>Number.isFinite(f.scores.security?.value)&&Number.isFinite(f.scores.economy?.value)).map(f=>({name:f.name,x:px(f.scores.security.value),y:py(f.scores.economy.value)}));
- const used=points.map(p=>({x:p.x-9,y:p.y-9,w:18,h:18}));
- if(Number.isFinite(d.scores.security?.value)&&Number.isFinite(d.scores.economy?.value)){const x=px(d.scores.security.value),y=py(d.scores.economy.value);used.push({x:x-70,y:y-25,w:140,h:50});}
- for(const p of points){g.beginPath();g.arc(p.x,p.y,6,0,Math.PI*2);g.fillStyle=muted;g.fill();}
- for(const p of points){g.font='17px Arial';const w=g.measureText(p.name).width+10,h=24;let spot=null;
- for(let distance=16;distance<=850&&!spot;distance+=16){for(const [dx,dy] of [[distance,-12],[-distance-w,-12],[-w/2,distance],[-w/2,-distance-h],[distance,distance],[-distance-w,-distance-h],[distance,-distance-h],[-distance-w,distance]]){const x=p.x+dx,y=p.y+dy;if(x>L+5&&x+w<L+S-5&&y>T+5&&y+h<T+S-5&&!used.some(r=>x<r.x+r.w+3&&x+w+3>r.x&&y<r.y+r.h+3&&y+h+3>r.y)){spot={x,y,w,h};break;}}}
- if(spot){used.push(spot);line(p.x,p.y,spot.x+w/2,spot.y+h/2,'#a99c8b');rect(spot.x,spot.y,w,h,'#fffdf8');text(p.name,spot.x+5,spot.y+18,17,ink);}else{text(p.name,p.x+10,p.y-12,17,ink);}
+ const points=(d.figures||[]).filter(f=>Number.isFinite(f.scores.security?.value)&&Number.isFinite(f.scores.economy?.value)).map(f=>({id:f.id,name:f.name,x:px(f.scores.security.value),y:py(f.scores.economy.value)}));
+ const used=[],radius=28;
+ const userX=px(d.scores.security?.value),userY=py(d.scores.economy?.value);
+ const userLabelLeft=userX>L+S-80;
+ const userBox=Number.isFinite(d.scores.security?.value)&&Number.isFinite(d.scores.economy?.value)?{x:userX-(userLabelLeft?80:25),y:userY-26,w:105,h:52}:null;
+ for(const p of points){let spot=null;
+ for(let distance=0;distance<=S&&!spot;distance+=12){const steps=distance?24:1;for(let i=0;i<steps;i++){const angle=i*Math.PI*2/steps,x=p.x+Math.cos(angle)*distance,y=p.y+Math.sin(angle)*distance;
+ if(x-radius<L+4||x+radius>L+S-4||y-radius<T+4||y+radius>T+S-4)continue;
+ if(used.some(q=>Math.hypot(q.x-x,q.y-y)<radius*2+8))continue;
+ if(userBox&&x+radius>userBox.x&&x-radius<userBox.x+userBox.w&&y+radius>userBox.y&&y-radius<userBox.y+userBox.h)continue;
+ spot={x,y};break;}}
+ if(!spot)spot={x:p.x,y:p.y};used.push(spot);
+ if(Math.hypot(spot.x-p.x,spot.y-p.y)>3){line(p.x,p.y,spot.x,spot.y,'#998a79');g.beginPath();g.arc(p.x,p.y,3,0,Math.PI*2);g.fillStyle=muted;g.fill();}
+ g.beginPath();g.arc(spot.x,spot.y,radius+3,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();
+ const portrait=d.portraitImages?.[p.id];
+ if(portrait){const width=portrait.naturalWidth||portrait.width,height=portrait.naturalHeight||portrait.height,scale=Math.max(radius*2/width,radius*2/height);g.save();g.beginPath();g.arc(spot.x,spot.y,radius,0,Math.PI*2);g.clip();g.drawImage(portrait,spot.x-width*scale/2,spot.y-height*scale/2,width*scale,height*scale);g.restore();}
+ else{text(p.name.split(' ').map(w=>w[0]).slice(0,2).join(''),spot.x,spot.y+7,19,muted,true,'Arial','center');}
  }
  const u=d.scores.security?.value,v=d.scores.economy?.value;if(Number.isFinite(u)&&Number.isFinite(v)){const x=L+S*(.5+.43*u/100),y=T+S*(.5-.43*v/100);g.beginPath();g.arc(x,y,19,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();g.beginPath();g.arc(x,y,11,0,Math.PI*2);g.fillStyle=ink;g.fill();text('YOU',x> L+S-80?x-24:x+24,y+6,20,ink,true,'Arial',x>L+S-80?'right':'left');}
  const module=3,qrSize=appQR.length*module,qx=60,qy=610;
@@ -53,7 +63,9 @@ export function drawShareCard(d){
  text(homepage.replace('https://',''),60,585,21,ink);
  return canvas;
 }
-export function prepareShareCard(d){return new Promise(resolve=>{try{drawShareCard(d).toBlob(blob=>resolve(blob?new File([blob],'my-china-policy-compass.png',{type:'image/png'}):null),'image/png');}catch{resolve(null);}});}
+const sharePortraitCache=new Map();
+function loadSharePortrait(src){if(!src)return Promise.resolve(null);if(sharePortraitCache.has(src))return sharePortraitCache.get(src);const pending=new Promise(resolve=>{const img=new Image();const timer=setTimeout(()=>resolve(null),10000);img.onload=()=>{clearTimeout(timer);resolve(img);};img.onerror=()=>{clearTimeout(timer);resolve(null);};img.src=src;});sharePortraitCache.set(src,pending);return pending;}
+export async function prepareShareCard(d){try{const portraitImages=Object.fromEntries(await Promise.all((d.figures||[]).map(async f=>[f.id,await loadSharePortrait(d.portraitSources?.[f.id]?.src)])));return await new Promise(resolve=>drawShareCard({...d,portraitImages}).toBlob(blob=>resolve(blob?new File([blob],'my-china-policy-compass.png',{type:'image/png'}):null),'image/png'));}catch{return null;}}
 export async function shareCard(filePromise,toast){const file=await filePromise;const data={title:'My China Policy Compass'};if(file&&navigator.canShare?.({...data,files:[file]})){try{await navigator.share({...data,files:[file]});return;}catch(e){if(e.name==='AbortError')return;}}
  if(file){const u=URL.createObjectURL(file),a=document.createElement('a');a.href=u;a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000);}
  toast(file?'Image downloaded.':'Unable to create image. Please try again.');
