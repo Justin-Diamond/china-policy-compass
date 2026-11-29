@@ -15,3 +15,33 @@ if(kind==='map'){const X=d.axes.find(a=>a.id===d.mapX),Y=d.axes.find(a=>a.id===d
 if(kind==='matches'){[d.first,d.last].forEach((f,i)=>{if(!f)return;const x=65+i*650;g.fillStyle=i?'#fce8e8':'#fff1be';g.fillRect(x,255,620,385);text(i?'FURTHEST PROFILE':'CLOSEST PROFILE',x+30,310,24,muted,true);text(f.name,x+30,390,40,ink,true);text(f.match.percent+'%',x+30,490,74,ink,true);text('Profile similarity · '+f.match.dimensions+' axes',x+30,540,25,muted);text(d.classify(f.scores)?.name||'Approximate profile',x+30,590,23,muted);});text('Comparative estimates, not measured agreement.',65,710,25,muted);}
 line(65,H-250,1335,H-250);text('Discover your China policy worldview',65,H-164,32,ink,true);text('Scan to take the quiz',65,H-120,27,red,true);text('justin-diamond.github.io/china-policy-compass/',65,H-77,23,muted);const module=5,qrSize=appQR.length*module,qx=1335-qrSize,qy=H-225;g.fillStyle='#ffffff';g.fillRect(qx,qy,qrSize,qrSize);g.fillStyle='#000000';appQR.forEach((row,y)=>{for(let x=0;x<row.length;x++)if(row[x]==='1')g.fillRect(qx+x*module,qy+y*module,module,module);});return canvas;}
 export async function saveImage(kind,data,toast){try{const canvas=drawImage(kind,data);const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw Error('Image unavailable');const file=new File([blob],'china-policy-compass-'+kind+'.png',{type:'image/png'});if(navigator.canShare?.({files:[file]})&&/iPhone|iPad|Android/i.test(navigator.userAgent)){try{await navigator.share({files:[file],title:'China Policy Compass'});return;}catch(e){if(e.name==='AbortError')return;}}const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);toast('PNG ready to save.');}catch{toast('Unable to export image on this browser.');}}
+
+const homepage='https://justin-diamond.github.io/china-policy-compass/';
+export function drawShareCard(d){
+ const canvas=document.createElement('canvas');canvas.width=1200;canvas.height=630;const g=canvas.getContext('2d');
+ const rect=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
+ const text=(s,x,y,size,color=ink,bold=false,family='Arial',align='left')=>{g.fillStyle=color;g.font=(bold?'bold ':'')+size+'px '+family;g.textAlign=align;g.fillText(String(s),x,y);};
+ const line=(x,y,x2,y2,color)=>{g.beginPath();g.strokeStyle=color;g.lineWidth=1.5;g.moveTo(x,y);g.lineTo(x2,y2);g.stroke()};
+ const fit=(s,x,y,w,size,color=ink,family='Arial')=>{g.font='bold '+size+'px '+family;while(g.measureText(s).width>w&&size>18){size--;g.font='bold '+size+'px '+family;}text(s,x,y,size,color,true,family)};
+ const wrap=(s,w,size)=>{g.font='bold '+size+'px Georgia';let rows=[],row='';for(const word of s.split(' ')){if(row&&g.measureText(row+' '+word).width>w){rows.push(row);row=word;}else row+=(row?' ':'')+word;}if(row)rows.push(row);return rows;};
+ rect(0,0,1200,630,'#fff9e9');rect(0,0,1200,14,red);
+ text('MY CHINA POLICY COMPASS',60,65,24,red,true);const family=d.classification?.family;const color=d.families?.[family]?.color||muted;
+ text((d.families?.[family]?.name||'POLICY PROFILE').toUpperCase(),60,120,23,color,true);
+ let name=d.classification?.name||'Incomplete profile',size=65,rows=wrap(name,590,size);while(rows.length>2&&size>32){size-=2;rows=wrap(name,590,size);}rows.forEach((r,i)=>fit(r,60,190+i*(size+5),590,size,ink,'Georgia'));
+ line(60,280,650,280,'#d7c6aa');text('CLOSEST OVERALL PROFILE',60,320,21,muted,true);
+ if(d.first){fit(d.first.name,60,380,590,52);text(d.first.match.percent+'% similarity',60,435,40,color,true);text('Across '+d.first.match.dimensions+' policy dimensions',60,468,23,muted);}
+ else{text('Not enough answers for comparison',60,380,27,muted,true);}
+ const L=745,T=105,S=375;
+ for(const [x,y,col] of [[0,0,'#fff2bf'],[S/2,0,'#deebfb'],[0,S/2,'#f8dddd'],[S/2,S/2,'#e0eedf']])rect(L+x,T+y,S/2,S/2,col);
+ for(let i=0;i<=10;i++){line(L+i*S/10,T,L+i*S/10,T+S,i===5?'#8f7e6b':'#d9d0c4');line(L,T+i*S/10,L+S,T+i*S/10,i===5?'#8f7e6b':'#d9d0c4');}
+ text('PROTECTIONIST',L+S/2,T-13,17,muted,true,'Arial','center');text('GLOBALIST',L+S/2,T+S+23,17,muted,true,'Arial','center');
+ g.save();g.translate(L-15,T+S/2);g.rotate(-Math.PI/2);text('DOVISH',0,0,17,muted,true,'Arial','center');g.restore();g.save();g.translate(L+S+24,T+S/2);g.rotate(Math.PI/2);text('HAWKISH',0,0,17,muted,true,'Arial','center');g.restore();
+ const u=d.scores.security?.value,v=d.scores.economy?.value;if(Number.isFinite(u)&&Number.isFinite(v)){const x=L+S*(.5+.43*u/100),y=T+S*(.5-.43*v/100);g.beginPath();g.arc(x,y,19,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();g.beginPath();g.arc(x,y,11,0,Math.PI*2);g.fillStyle=ink;g.fill();text('YOU',x> L+S-80?x-24:x+24,y+6,20,ink,true,'Arial',x>L+S-80?'right':'left');}
+ line(60,512,1140,512,'#d7c6aa');text(d.mode+' questions · Approximate profile comparison',60,548,22,muted);rect(0,580,1200,50,red);text('WHERE DO YOU STAND ON CHINA?  TAKE THE QUIZ.',60,612,23,'#fff9e9',true);
+ return canvas;
+}
+export function prepareShareCard(d){return new Promise(resolve=>{try{drawShareCard(d).toBlob(blob=>resolve(blob?new File([blob],'my-china-policy-compass.png',{type:'image/png'}):null),'image/png');}catch{resolve(null);}});}
+export async function shareCard(filePromise,toast){const file=await filePromise;const data={title:'My China Policy Compass',text:'Where do you stand on China? Take the quiz:',url:homepage};if(file&&navigator.canShare?.({...data,files:[file]})){try{await navigator.share({...data,files:[file]});return;}catch(e){if(e.name==='AbortError')return;}}
+ if(file){const u=URL.createObjectURL(file),a=document.createElement('a');a.href=u;a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000);}
+ try{await navigator.clipboard.writeText(homepage);toast(file?'Image downloaded. Quiz link copied.':'Quiz link copied.');}catch{window.prompt('Copy the quiz link:',homepage);}
+}
