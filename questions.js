@@ -87,7 +87,7 @@ export const questions = [
 ['d9',2,"The US should resolve disputes over detained Americans through dedicated diplomatic channels rather than tying their release to trade concessions.",{"diplomacy":-1}],
 ['d10',2,"The US should accept mediation by a neutral country when direct talks with China stall.",{"diplomacy":-1}],
 ['r5',3,"A Chinese company’s purchase of a foreign port should be presumed to create a strategic risk even if the project initially has only commercial uses.",{"threat":1}],
-['r6',3,"A collision between US and Chinese aircraft is more likely to trigger an unintended conflict than a deliberate Chinese decision to start a wider war.",{"threat":-1}],
+['r6',3,"China's military buildup is primarily intended to deter foreign intervention rather than expand its territorial influence.",{"threat":-1}],
 ['r7',3,'China’s domestic economic and demographic problems substantially limit its ability to challenge the US over the long term.',{threat:-1}],
 ['r8',3,"The US should pay substantially more for non-Chinese rare-earth supplies to reduce the risk that Beijing could interrupt critical deliveries.",{"threat":1,"economy":0.75}],
 ['r9',3,"Chinese advances in civilian technology should be welcomed as innovation rather than treated as threats.",{"threat":-1}],

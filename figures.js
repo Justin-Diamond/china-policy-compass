@@ -1,13 +1,13 @@
 import {additionalProfiles} from './additional-profiles.js?v=11';
 export {archivedFigures} from './archived-profiles.js?v=11';
-import {questions,axes} from './questions.js?v=27';
+import {questions,axes} from './questions.js?v=28';
 import {sources,auditedProfiles,excludedProfiles as earlierExcluded} from './evidence.js?v=11';
 import {axisEstimates,estimateSources} from './axis-estimates.js?v=11';
 export const excludedProfiles=earlierExcluded.filter(p=>!axisEstimates[p.id]);
 const contextSources={...sources,...estimateSources};
 const roster=[...auditedProfiles,...earlierExcluded,...additionalProfiles].filter(p=>axisEstimates[p.id]).sort((a,b)=>Number(a.id.split('-')[1])-Number(b.id.split('-')[1]));
 export const figures=roster.map(p=>{
- const records=Object.fromEntries(Object.entries(p.records||{}).filter(([id])=>!["v5","d1","t4","v1","d8","d9","c10","c9","d7","p3"].includes(id))),estimate=axisEstimates[p.id],keys=[...new Set([...Object.values(records).flatMap(r=>r.sourceIds),...estimate.sourceIds])];
+ const records=Object.fromEntries(Object.entries(p.records||{}).filter(([id])=>!["v5","d1","t4","v1","d8","d9","c10","c9","d7","p3","r6"].includes(id))),estimate=axisEstimates[p.id],keys=[...new Set([...Object.values(records).flatMap(r=>r.sourceIds),...estimate.sourceIds])];
  return {...p,categories:estimate.categories,records,answers:Object.fromEntries(questions.map(q=>[q.id,records[q.id]?.value??null])),
  answerConfidence:Object.fromEntries(questions.map(q=>[q.id,records[q.id]?'Sourced estimate':'Unknown'])),
  scores:Object.fromEntries(axes.map((a,i)=>[a.id,{value:estimate.values[i],coverage:100,estimated:true,confidence:{H:'Higher',M:'Medium',L:'Lower'}[estimate.confidence[i]],reason:estimate.reasons[i]}])),
