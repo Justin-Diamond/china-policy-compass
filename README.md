@@ -12,7 +12,7 @@ A complete static China-policy quiz and interactive public-figure comparison, bu
 
 - 50-question standard test of broad policy positions and optional 90-question full test with 40 additional questions (10 anchored to each of nine axes), across five sections. Concrete scenarios cover EV imports, students, Xinjiang, Taiwan and chip controls.
 - Multi-axis question weights; distinct neutral and missing responses.
-- Four quadrant families, three subgroups each, plus Pragmatic Centrist.
+- Four quadrant families and fifteen policy subtypes, including a Mixed-position Centrist.
 - Interactive 40-person map, including David Shambaugh and exactly ten Chinese/China-born voices.
 - Portraits, axis icons, 90 simulated answers per figure, profile notes, per-answer confidence, and source links.
 - Local progress saving, nine-axis results, most/least agreement cards, all 40 figures ranked by answer agreement, question-by-question comparisons, JSON export, and answer reset.
@@ -67,7 +67,7 @@ Substack documentation: https://support.substack.com/hc/en-us/articles/360041759
 
 The compact answer strings in `figures.js` contain nine ten-character blocks, in this order: security, international order, economy, technology, values, diplomacy, threat, civilization, domestic politics. `0` means strongly disagree; `1` disagree; `2` neutral; `3` agree; `4` strongly agree. User unsure answers are excluded from both numerator and denominator. Every figure has a simulated answer; unsupported specific scenarios are marked Speculative.
 
-Every figure response is an editorial estimate, not a quotation or a survey response. Sources establish broad positions, not direct answers to every item. Public-figure confidence is qualitative and applies to the profile overall. Dataset limitations are disclosed in the site, including sparse evidence and older source material. Kissinger is a historical comparison. The 30 non-Chinese entries are a representative implementation roster: the full earlier 30-person roster was not recoverable from prior context.
+Every figure response is an editorial estimate, not a quotation or a survey response. Sources establish broad positions, not direct answers to every item. Public-figure confidence is qualitative and applies to the profile overall. Dataset limitations are disclosed in the site, including sparse evidence and older source material. Kissinger is a historical comparison. The comparison roster includes policymakers, business leaders, scholars, and a historical figure.
 
 Foreign-policy questions use a US-policy frame; the separate domestic-politics section asks about China’s own governance. Chinese figures are mapped by their inferred recommendations for US policy, not by whether they are hawkish toward the United States. Thus, Chinese nationalism and opposition to US containment can coexist with a left-side placement. This makes shared positions interpretable as preferred policies, not shared motives, ideology, or national loyalty. The ten-voice Chinese grouping includes China-born scholars abroad; it is not a citizenship classification.
 
@@ -75,9 +75,9 @@ The site explains the normalization formula, coverage, all classification thresh
 
 ## Validation completed
 
-- 16 Node tests cover scoring, normalization, missing data, cross-axis weights, both question lengths, 40 complete answer matrices, question agreement and ranking.
+- 17 Node tests cover scoring, normalization, missing data, cross-axis weights, both question lengths, 40 complete answer matrices, question agreement and ranking.
 - Browser checks completed both test lengths, preserved answers when switching lengths, and verified full rankings and question comparison filters.
-- Actual GitHub deployment has not been performed.
+- Published repository uses branch-based GitHub Pages deployment from main / root.
 
 GitHub documentation: https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
 
