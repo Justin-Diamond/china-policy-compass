@@ -1,11 +1,15 @@
-import {questions} from './questions.js';
-import {sources,auditedProfiles,excludedProfiles} from './evidence.js';
-export {excludedProfiles};
-export const figures=auditedProfiles.map(p=>{
- const records=p.records,keys=[...new Set(Object.values(records).flatMap(r=>r.sourceIds))];
- return {...p,answers:Object.fromEntries(questions.map(q=>[q.id,records[q.id]?.value??null])),
+import {questions,axes} from './questions.js?v=5';
+import {sources,auditedProfiles,excludedProfiles as earlierExcluded} from './evidence.js?v=5';
+import {axisEstimates,estimateSources} from './axis-estimates.js?v=5';
+export const excludedProfiles=earlierExcluded.filter(p=>!axisEstimates[p.id]);
+const contextSources={...sources,...estimateSources};
+const roster=[...auditedProfiles,...earlierExcluded.filter(p=>axisEstimates[p.id])].sort((a,b)=>Number(a.id.split('-')[1])-Number(b.id.split('-')[1]));
+export const figures=roster.map(p=>{
+ const records=p.records||{},estimate=axisEstimates[p.id],keys=[...new Set([...Object.values(records).flatMap(r=>r.sourceIds),...estimate.sourceIds])];
+ return {...p,categories:estimate.categories,records,answers:Object.fromEntries(questions.map(q=>[q.id,records[q.id]?.value??null])),
  answerConfidence:Object.fromEntries(questions.map(q=>[q.id,records[q.id]?'Sourced estimate':'Unknown'])),
- sources:keys.map(k=>({...sources[k],id:k})),reviewed:'2026-11-29',confidence:'Evidence varies',
- note:`${Object.keys(records).length} of 90 questions have sourced editorial estimates. Other answers are deliberately unknown. Source dates describe the evidence, not a guarantee of current views.`,
- basis:'No figure took this quiz. Every numeric response is an editorial interpretation of the linked evidence. Public rhetoric may differ from private beliefs or conduct. Limited profiles are excluded from headline rankings and map placements when coverage is insufficient.'};
+ scores:Object.fromEntries(axes.map((a,i)=>[a.id,{value:estimate.values[i],coverage:100,estimated:true,confidence:{H:'Higher',M:'Medium',L:'Lower'}[estimate.confidence[i]],reason:estimate.reasons[i]}])),
+ sources:keys.map(k=>({...contextSources[k],id:k})),reviewed:'2026-11-29',
+ note:'Axis positions are editorial estimates of broad policy orientation. Exact numbers are a calibration aid, not measured beliefs.',
+ basis:`${Object.keys(records).length} question-specific estimates are preserved separately. They do not generate these axis positions. Confidence varies by dimension; inspect the rationale below. Context sources inform the broad portrait, not every numeric placement.`};
 });

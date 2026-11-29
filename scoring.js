@@ -1,4 +1,4 @@
-import {axes,questions} from './questions.js';
+import {axes,questions} from './questions.js?v=5';
 export function score(answers,questionSet=questions){
  const out={};
  for(const axis of axes){let sum=0,den=0,possible=0;for(const q of questionSet){const w=q.weights[axis.id]||0;possible+=Math.abs(w);const a=answers[q.id];if(Number.isInteger(a)&&a>=-2&&a<=2){sum+=a*w;den+=2*Math.abs(w);}}
@@ -12,11 +12,11 @@ export const subtypes={
  red:[['Security-first Hawk','Favor containment and economic restriction without a dominant secondary approach.'],['Rights-focused Hawk','Combine containment and economic restriction with pressure over rights and democracy.'],['Primacy Hawk','Combine containment and economic restriction with a strong preference for US-led order.'],['Transactional Hawk','Combine containment and economic restriction with bargaining and conditional engagement.'],['Diplomatic Hawk','Combine containment and economic restriction with continuing talks and institutional cooperation.']],
  gray:[['Mixed-position Centrist','Near the map center on security and economics. This does not imply neutrality on other dimensions.']]
 };
-export function classify(s){const x=s.security.value,y=s.economy.value;if(x===null||y===null||s.security.coverage<15||s.economy.coverage<15)return null;let family=Math.hypot(x,y)<=22?'gray':x<0?(y<0?'green':'orange'):(y<0?'blue':'red');if(s.security.coverage<30||s.economy.coverage<30)return {family,name:families[family].name,description:'Tentative family: fewer than 30% of the available weights are evidenced on a main axis.',provisional:true};const required=['order','values','diplomacy','technology'];if(required.some(k=>s[k].coverage<30))return {family,name:families[family].name,description:'The main axes support this family; there is too little secondary-axis evidence for a subtype.',provisional:true};const v=k=>s[k].value;let i=0;
- if(family==='green')i=v('order')<-35&&v('values')<-25?2:v('diplomacy')<-30?1:0;
- if(family==='blue')i=v('values')>35?2:v('technology')>45?0:1;
+export function classify(s){const x=s.security.value,y=s.economy.value;if(x===null||y===null||s.security.coverage<15||s.economy.coverage<15)return null;let family=x<0?(y<0?'green':'orange'):(y<0?'blue':'red');if(s.security.coverage<30||s.economy.coverage<30)return {family,name:families[family].name,description:'Tentative family: fewer than 30% of the available weights are evidenced on a main axis.',provisional:true};const required=['order','values','diplomacy','technology'];if(required.some(k=>s[k].coverage<30))return {family,name:families[family].name,description:'The main axes support this family; there is too little secondary-axis evidence for a subtype.',provisional:true};const v=k=>s[k].value;let i=0;
+ if(family==='green')i=v('order')<-60&&v('values')<-45?2:v('diplomacy')<-30?1:0;
+ if(family==='blue')i=v('values')>65?2:v('technology')>45?0:1;
  if(family==='orange')i=v('diplomacy')>30?2:v('order')<0?1:0;
- if(family==='red')i=v('values')>45?1:v('diplomacy')>30?3:v('diplomacy')<-30?4:v('order')>55?2:0;
+ if(family==='red')i=v('values')>65?1:v('diplomacy')>30?3:v('diplomacy')<-30?4:v('order')>55?2:0;
  return {family,name:subtypes[family][i][0],description:subtypes[family][i][1]};}
 export function similarity(a,b){const common=axes.filter(x=>a[x.id].value!==null&&b[x.id].value!==null&&a[x.id].coverage>=35&&b[x.id].coverage>=35);if(common.length<4)return null;let distance=Math.sqrt(common.reduce((sum,x)=>sum+(a[x.id].value-b[x.id].value)**2,0)/common.length);return {percent:Math.round(100-distance/2),dimensions:common.length};}
 export function validAnswers(input){const clean={};if(!input||typeof input!=='object')return clean;for(const q of questions){const v=input[q.id];if(v===null||(Number.isInteger(v)&&v>=-2&&v<=2))clean[q.id]=v;}return clean;}
@@ -30,4 +30,16 @@ export function agreement(user,figure,questionSet=questions){
 }
 export function rankFigures(user,figures,questionSet=questions){
  return figures.map(f=>({...f,match:agreement(user,f.answers,questionSet)})).filter(f=>f.match?.eligible).sort((a,b)=>b.match.raw-a.match.raw||a.name.localeCompare(b.name)).map((f,i,list)=>({...f,rank:list.findIndex(x=>x.match.raw===f.match.raw)+1}));
+}
+
+// Axis estimates are a separate comparison layer; they never fill answer cells.
+export function rankAxisProfiles(userScores,profiles){
+ const usable=axes.filter(a=>Number.isFinite(userScores[a.id]?.value)&&userScores[a.id].coverage>=35);
+ if(usable.length<4)return [];
+ const list=profiles.map(f=>{const raw=100-usable.reduce((sum,a)=>sum+Math.abs(userScores[a.id].value-f.scores[a.id].value),0)/(2*usable.length);return {...f,match:{raw,percent:Math.round(raw),dimensions:usable.length,kind:'axis'}};}).sort((a,b)=>b.match.raw-a.match.raw||a.name.localeCompare(b.name));
+ return list.map((f,i)=>({...f,rank:list.findIndex(x=>Math.abs(x.match.raw-f.match.raw)<1e-9)+1}));
+}
+export function questionMatches(answers,figures,qid,limit=3){
+ const value=answers[qid];if(!Number.isInteger(value))return [];
+ return figures.filter(f=>f.records[qid]&&f.records[qid].value===value).slice(0,limit);
 }

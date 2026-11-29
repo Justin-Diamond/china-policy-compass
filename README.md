@@ -6,45 +6,45 @@ To update this root deployment, edit the root modules directly (and regenerate C
 
 # China Policy Compass
 
-Justin Diamond’s static China-policy quiz: 50 core questions or a full 90 (ten anchors for each of nine axes, including the added domestic-politics axis). Multi-axis weights let one question measure several dimensions.
+Justin Diamond’s static China-policy quiz: 50 core questions or 90 questions across nine axes. Questions can affect multiple dimensions. Published at https://justin-diamond.github.io/china-policy-compass/.
 
-## Run and publish
+## Version 5
 
-No runtime dependencies, backend, keys, or account required. Run `npm test`, `npm run build`, and serve `dist/` with any static HTTP server. For the current GitHub repository, `node scripts/build-github-flat.mjs` produces the flat `publish/` files served from `main` / root. Hash routes and relative URLs support GitHub Pages project paths.
+Red/yellow theme, individual unclustered map points, outside axis labels, any pair of nine axes, and overlapping occupation filters. Generic landing-page sections removed. The origin has no centrist circle or special region.
 
-## Evidence audit
+All 26 figures have nine independently authored axis estimates, each with confidence and reasoning. This includes the 20 previously retained figures plus John Mearsheimer, Graham Allison, David Shambaugh, Wang Jisi, Zheng Yongnian, and Keyu Jin. These broad estimates do not come from the sparse question-answer matrix. Context sources inform the portrait; they do not verify exact numeric scores. Lower-confidence extrapolations are explicitly identified.
 
-Version 4 replaces the earlier complete speculative matrices. Twenty retained profiles have 198 question-specific editorial estimates; unsupported cells are explicitly unknown. Twenty other profiles were omitted after the reviewed material did not support sufficiently specific comparisons. Prominent limited profiles, including Trump, remain inspectable. This is a curated evidence sample, not an exhaustive biography or verified survey of any figure.
+The 198 source-linked question estimates remain intact in `data/evidence.js`. Unsupported answers stay null. The new estimates never fabricate additional question answers. Review pages show up to three exact sourced matches, with portraits and access to evidence.
 
-`data/evidence.js` is the authoritative editable evidence dataset. Every numeric estimate has a question ID, rationale, dated source, and source URL. `data/figures.js` expands remaining cells to null. Do not infer an answer from party, office, nationality, or commercial interests. A chip-license position does not establish a view on every advanced chip; a tariff is not an import ban; supporting Taiwan does not establish support after unilateral independence. In particular, proprietary AI distillation and the Tiananmen comparison remain unanswered for all figures in this audit.
+## Scoring
 
-Sources span different years. Their dates are shown in each question’s evidence link. An editorial estimate reflects the cited public position, not necessarily current private beliefs or conduct. Government claims are evidence of the speaker’s position, not independent verification of the claim.
+User axis score = 100 × sum(answer × signed weight) / (2 × sum(abs(answered weight))). Neutral is zero; unsure is excluded. Coverage is answered weight divided by available weight.
 
-## Scoring and comparisons
+Headline profile similarity = 100 − mean absolute axis distance / 2, using equal weights across the same available dimensions for every figure. At least four user axes with 35% coverage are required. Exact ties share a rank. Small numerical differences are not reliable distinctions. Individual-question agreement is retained separately and labelled accordingly.
 
-Axis score = 100 × sum(answer × signed weight) / (2 × sum(abs(answered weight))). Answers range from −2 to +2. Neutral is zero; unsure and unknown are excluded. Every question counts once in agreement even if it affects several axes.
+The default map is security horizontally and economy vertically. Other axis pairs do not change classification or ranking. Points use actual coordinates with no grouping, averaging, or jitter; the accessible figure list resolves overlapping targets. Dot colors retain the original family meaning: engagement/integration red, containment/separation blue, containment/integration green, engagement/separation yellow. The main-axis signs determine family, with zero assigned to the positive side as a display convention. There is no centrist region. Secondary scores select 14 subtypes.
 
-Agreement = 100 × (1 − mean absolute answer difference / 4). Headline ranking requires at least ten shared answers across four primary dimensions. Each figure has a different evidenced subset, so ordering can reflect topic coverage as well as disagreement. Counts are displayed. This editorial threshold does not make the ranking statistically representative. Limited profiles remain accessible outside the ranking.
+Security describes preferences for US policy toward China, not a figure’s universal willingness to use force. Chinese figures’ opposition to US containment does not imply opposition to Chinese military coercion. Domestic-governance approval is distinct from cultural outlook and foreign-policy preferences.
 
-Map positions require 15% weighted coverage on both main axes; below 30% on either, placement is provisional. A subtype additionally requires 30% on order, rights, diplomacy, and technology. Unknown axes are never imputed as neutral. Nearby points are grouped; opening a group shows exact individual coordinates. Unplottable profiles remain in the accessible list.
+## Calibration
 
-The map uses US-policy preferences: engagement/integration red; containment/separation blue; containment/integration green; engagement/separation yellow. Opposition to US containment does not imply opposition to Chinese coercion. Domestic governance is a separate dimension and does not determine foreign-policy archetypes. Fifteen subtypes are interpretive descriptions, not validated psychological types.
+Every profile contains nine separate rationales. Automated ordering checks cover all nine dimensions, including Pottinger > Rubio > Biden > Trump > Rudd > Allison > Mahbubani on security; Navarro > Vance > Trump > Sullivan > Yellen > Huang on economic separation. These are editorial hypotheses, not empirical ground truth. Mearsheimer’s containment view is separated from his opposition to rights intervention; Huang’s commercial openness does not establish a military doctrine.
 
-## UI and privacy
+## Run and deploy
 
-Results put the strongest and weakest eligible matches first, followed by the map, nine icon-labelled axis charts, full ranking, limited profiles, and optional X/Substack links. Touch controls, responsive layouts, safe-area spacing, readable form fonts, keyboard navigation, and scrollable dialogs support narrow screens. Physical iOS/Android devices have not been tested.
+No runtime dependencies or backend. Run `npm test`, `npm run build`, then `node scripts/build-github-flat.mjs`. Serve `dist/` for the organized project or `publish/` for the flat GitHub Pages layout. The current repo serves `main` / root. Published module URLs carry a version parameter to avoid stale mixed releases.
 
-Answers stay in local browser storage. JSON exports download locally. There is no analytics or answer-collection endpoint. Optional Substack signup is handled by Substack and does not receive quiz answers. Publication: https://justindiamondhq.substack.com/ ; X: https://x.com/Justindiamondhq . No test subscriptions are submitted.
+`China_Policy_Compass_Source.zip` contains the organized editable source. `responsive-check.html` is an unlinked developer fixture; its buttons explicitly generate synthetic answers. No analytics or answer collection. Progress and result downloads stay in the browser; optional Substack signup is separate.
 
-## Files and editing
+## Editing
 
-- `data/questions.js`: stable question IDs, wording, signed weights, core subset.
-- `data/evidence.js`: sourced estimates and omitted roster.
-- `assets/scoring.js`: normalization, coverage, classification, ranking.
+- `data/questions.js`: wording, weights, core question IDs.
+- `data/axis-estimates.js`: broad estimates, confidence, occupation groups, reasoning and context source references.
+- `data/evidence.js`: preserved per-question evidence. Do not overwrite with axis guesses.
+- `data/figures.js`: joins these independent data layers.
+- `assets/scoring.js`: scores, ranking, exact question matches and classification.
 - `assets/app.js`, `assets/style.css`: UI.
-- `tests/scoring.test.mjs`: 19 tests for mathematical behavior, missing data, eligibility, both modes, and evidence integrity.
-- `scripts/export-data.mjs`: regenerates question and figure CSVs. Blank cells mean unknown. CSV edits are not imported automatically.
-- `PHOTO_CREDITS.md`: portrait provenance and licenses.
-- `responsive-check.html`: developer-only layout fixture, not linked in the visitor flow; generates synthetic answers only when explicitly selected.
+- `scripts/export-data.mjs`: generates question, estimate and evidence CSVs. Editing CSV files alone does not modify the application.
+- `PHOTO_CREDITS.md`: portrait licenses and attribution.
 
-When changing question meaning, review its weights and every estimate attached to that ID. Do not reuse evidence for a materially different proposition. All public-figure answers are editorial simulations, not quotations. The site is an exploration tool and has not been psychometrically validated.
+24 automated tests pass. Browser checks cover both test lengths, incomplete results, all 26 map points and ranking rows, axis swaps, occupation filtering, profile reasoning, and question badges. Responsive layouts checked from 320 to 1280 pixels; physical iOS and Android devices were not tested.
