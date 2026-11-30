@@ -62,6 +62,7 @@ export function drawShareCard(d){
  const positions=layoutSharePortraits(points,{left:L,top:T,size:S,radius:radius+3,userBox});
  // Draw connectors beneath every portrait, never across a face.
  points.forEach((p,i)=>{const spot=positions[i];if(Math.hypot(spot.x-p.x,spot.y-p.y)>3){line(p.x,p.y,spot.x,spot.y,'#998a79');g.beginPath();g.arc(p.x,p.y,3,0,Math.PI*2);g.fillStyle=muted;g.fill();}});
+ if(hasUser){const x=userX,y=userY;rect(userLabelLeft?x-32-labelWidth:x+16,y-17,labelWidth+16,34,'#fffdf8');g.beginPath();g.arc(x,y,19,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();g.beginPath();g.arc(x,y,11,0,Math.PI*2);g.fillStyle=ink;g.fill();text('YOU',userLabelLeft?x-24:x+24,y+6,20,ink,true,'Arial',userLabelLeft?'right':'left');}
  for(let i=0;i<points.length;i++){const p=points[i],spot=positions[i];
  g.beginPath();g.arc(spot.x,spot.y,radius+3,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();
  if(p.id===d.first?.id){g.beginPath();g.arc(spot.x,spot.y,radius+3,0,Math.PI*2);g.strokeStyle=red;g.lineWidth=3;g.stroke();}
@@ -69,7 +70,7 @@ export function drawShareCard(d){
  if(portrait){const width=portrait.naturalWidth||portrait.width,height=portrait.naturalHeight||portrait.height,scale=Math.max(radius*2/width,radius*2/height);g.save();g.beginPath();g.arc(spot.x,spot.y,radius,0,Math.PI*2);g.clip();g.drawImage(portrait,spot.x-width*scale/2,spot.y-height*scale/2,width*scale,height*scale);g.restore();}
  else{text(p.name.split(' ').map(w=>w[0]).slice(0,2).join(''),spot.x,spot.y+7,19,muted,true,'Arial','center');}
  }
- if(hasUser){const x=userX,y=userY;rect(userLabelLeft?x-32-labelWidth:x+16,y-17,labelWidth+16,34,'#fffdf8');g.beginPath();g.arc(x,y,19,0,Math.PI*2);g.fillStyle='#fffdf8';g.fill();g.beginPath();g.arc(x,y,11,0,Math.PI*2);g.fillStyle=ink;g.fill();text('YOU',userLabelLeft?x-24:x+24,y+6,20,ink,true,'Arial',userLabelLeft?'right':'left');}
+
  const module=3,qrSize=appQR.length*module,qx=60,qy=800;
  rect(qx,qy,qrSize,qrSize,'#ffffff');
  appQR.forEach((row,y)=>{for(let x=0;x<row.length;x++)if(row[x]==='1')rect(qx+x*module,qy+y*module,module,module,'#000000');});
@@ -81,7 +82,7 @@ const sharePortraitCache=new Map();
 function loadSharePortrait(src){
  if(!src)return Promise.resolve(null);
  if(sharePortraitCache.has(src))return sharePortraitCache.get(src);
- const pending=new Promise(resolve=>{const img=new Image();const finish=value=>{clearTimeout(timer);img.onload=img.onerror=null;resolve(value);};const timer=setTimeout(()=>finish(null),10000);img.onload=()=>finish(img);img.onerror=()=>finish(null);img.src=src;});
+ const pending=new Promise(resolve=>{const img=new Image();const finish=value=>{clearTimeout(timer);img.onload=img.onerror=null;resolve(value);};const timer=setTimeout(()=>finish(null),10000);img.onload=async()=>{try{if(typeof img.decode==='function')await img.decode();if(!img.naturalWidth||!img.naturalHeight)throw Error('Empty portrait');const tile=document.createElement('canvas');tile.width=160;tile.height=160;const ctx=tile.getContext('2d'),side=Math.min(img.naturalWidth,img.naturalHeight);ctx.drawImage(img,(img.naturalWidth-side)/2,(img.naturalHeight-side)/2,side,side,0,0,160,160);finish(tile);}catch{finish(null);}};img.onerror=()=>finish(null);img.src=src;});
  sharePortraitCache.set(src,pending);
  pending.then(image=>{if(!image&&sharePortraitCache.get(src)===pending)sharePortraitCache.delete(src);});
  return pending;

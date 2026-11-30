@@ -2,7 +2,7 @@ import {prominentFigureIds,selectMapFigures,selectShareFigures} from './figure-s
 import {axes,questions as allQuestions,questionsForMode,shortQuestionIds,sections,choices} from './questions.js?v=29';
 import {figures,excludedProfiles,archivedFigures} from './figures.js?v=48';
 import {score,classify,families,subtypes,rankFigures,rankAxisProfiles,questionMatches,agreement,validAnswers} from './scoring.js?v=29';
-import {encodeResult,decodeResult,saveImage,shareResult,shareCard,prepareShareCard} from './result-sharing.js?v=50';
+import {encodeResult,decodeResult,saveImage,shareResult,shareCard,prepareShareCard} from './result-sharing.js?v=51';
 import {icon} from './icons.js?v=12';
 import {portraits as basePortraits} from './portraits.js?v=12';
 import {additionalPortraits} from './additional-portraits.js?v=47';
